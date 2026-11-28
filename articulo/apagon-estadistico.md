@@ -8,7 +8,7 @@ Hace más de tres meses que no tenemos datos nuevos del mercado laboral ecuatori
 
 Este retraso alimenta una explicación cínica: ¿hay algo que esconder en esos datos? Con la nueva fecha, el país llegará a las seccionales del 29 de noviembre sin cifras actualizadas de empleo ni de pobreza.
 
-En este artículo pongo a prueba esa explicación con la evidencia disponible. Parto de la navaja de Hanlon: no atribuyas a la malicia lo que se explica mejor por el desorden \[a\]. Lo que encuentro es una mezcla, parte explicación técnica y parte explicación cínica: un retraso que le cae muy bien al gobierno y, a la vez, una inoperancia peligrosísima. Para separar una cosa de la otra, sigo la pista de la información que el propio INEC y el Banco Mundial tienen publicada.
+En este artículo pongo a prueba esa explicación con la evidencia disponible. Parto de la navaja de Hanlon: no atribuyas a la malicia lo que se explica mejor por el desorden \[a\]. Lo que encuentro es un cambio de plan en el INEC y un atraso que dejó al país sin cifras recientes antes de las seccionales. Para entender qué pasó, sigo la pista de los documentos del INEC y del Banco Mundial.
 
 ## ¿Y qué pasa si no hay datos?&#32;
 
@@ -63,17 +63,17 @@ Un cambio tan grande deja huellas, y las seguí en los documentos de compras del
 1. **Noviembre 2024 a noviembre 2025.** El INEC levanta la ENEMDU y la ENCIET en paralelo, como hizo Colombia \[23\].
 2. **Junio 2025.** Contrata por USD 26.666,67 a la estadística colombiana Hanwen Zhang, que dirigió el empalme de pobreza del DANE, para empalmar la ENEMDU con la ENCIET, la encuesta que, según los términos de referencia, la reemplazaría en el futuro. Según el INEC, buscó a alguien de afuera porque nadie en el instituto tenía experiencia comprobada en un empalme de esa magnitud \[24\].
 3. **Agosto 2025.** Dos meses después, el Banco Mundial anota que aún no está decidido si la ENCIET reemplazará a la ENEMDU \[23\].
-4. **Diciembre 2025.** El INEC levanta la ENCIET con el cuestionario de la ENEMDU y el marco de 2022, mientras la ENEMDU sigue con el marco de 2010. La comparación muestra que el marco nuevo, por sí solo, "genera cambios en los niveles" de empleo, pobreza y desigualdad, e impide "la comparación directa" con las cifras anteriores \[25\].
+4. **Diciembre 2025.** El INEC levanta la ENCIET con el cuestionario de la ENEMDU y el marco de 2022, mientras la ENEMDU sigue con el marco de 2010. Con las mismas preguntas y el mismo período, los dos diseños dieron niveles distintos de empleo, pobreza y desigualdad. El INEC advirtió que no se podían comparar directamente las cifras de ambos diseños \[25\].
 5. **Febrero y marzo de 2026.** El Banco Mundial dice que el cambio es "no solo técnico sino también político-institucional" y pide al INEC un informe que justifique "la transición entre encuestas, o la modificación de la actual encuesta" \[21\]. Ese informe no se ha publicado.
-6. **30 de marzo de 2026.** El INEC adjudicó a Hanwen Zhang, por USD 20.000 más impuestos, la consultoría para reconstruir las series de la propia ENEMDU con el marco de 2022, de diciembre de 2014 a marzo de 2026 \[26\]. El informe de necesidad aclara que el primer contrato no estaba enfocado en esa reconstrucción \[25\].
-7. **20 de abril de 2026.** El INEC y la consultora terminaron el segundo contrato por mutuo acuerdo. Lo habían firmado el 2 de abril, pero el INEC reprogramó el operativo de la ENEMDU para retomar el marco del Censo 2010 a partir del 11 de abril. No hubo actividades contractuales, entregables ni pagos \[31\].
+6. **30 de marzo de 2026.** El INEC adjudica por USD 20.000 más impuestos a Hanwen Zhang el proceso EC-INEC-533831-CS-INDV, para reconstruir las series de la propia ENEMDU con el marco de 2022, de diciembre de 2014 a marzo de 2026 \[32\] \[26\]. Para entonces, el INEC había decidido migrar la ENEMDU al marco nuevo, y su informe de necesidad aclara que el primer contrato no estaba enfocado en esa reconstrucción \[25\].
+7. **20 de abril de 2026.** El INEC y Hanwen Zhang dan por terminado el segundo contrato por mutuo acuerdo. El acta dice que el INEC decidió retomar el diseño basado en el censo de 2010, por lo que ya no necesitaba reconstruir las series por el cambio de marco. No hubo entregables ni pagos \[31\].
 8. **22 de junio de 2026.** Sale el informe de mayo \[1\]. Desde entonces, nada.
 
-Los dos contratos respondían a encargos distintos. El primero buscaba unir la ENEMDU con una ENCIET llamada a sucederla; el segundo buscaba reconstruir la propia ENEMDU con el marco nuevo. No es claro por qué sigue adelante la ENCIET, ni si el primer empalme llegó a entregarse: los documentos revisados no lo dicen.
+Los dos contratos, entonces, respondían a encargos distintos. El primero buscaba unir la ENEMDU con una ENCIET llamada a sucederla; el segundo estaba destinado a reconstruir la propia ENEMDU con el marco nuevo. No está claro si el primer empalme llegó a entregarse: los documentos revisados no lo dicen. La segunda consultoría no llegó a ejecutarse, según confirmó Zhang.
 
-El segundo contrato no permite establecer una conexión con el apagón. Sus términos de referencia preveían entregas \[27\], pero la consultoría no llegó a ejecutarse \[31\]. Esas fechas no demuestran que la reconstrucción estuviera en marcha ni explican el retraso de las cifras de junio.
+El segundo contrato no permite establecer una conexión con el apagón. Sus términos de referencia fijaban un cronograma para la reconstrucción de enero a marzo de 2026, pero la consultoría no llegó a ejecutarse. Por eso, las fechas previstas de entrega no demuestran que la reconstrucción estuviera en marcha ni permiten atribuirles el retraso de las cifras de junio \[27\] \[31\].
 
-Los documentos muestran que el INEC sabía, al menos desde marzo de 2026, que el cambio de marco rompería la comparabilidad de sus series \[25\]. El apagón es la consecuencia visible de un problema que ya estaba en marcha.
+El INEC ya había medido cuánto podían cambiar los indicadores con el nuevo diseño. En abril decidió retomar el anterior. La metodología de mayo describe el marco basado en la cartografía de 2010, con una actualización de viviendas en áreas amanzanadas a partir del precenso de 2022 para rotar la muestra. Las zonas dispersas no se actualizaron. [Metodología de mayo, pp. 8–10](https://www.ecuadorencifras.gob.ec/documentos/web-inec/EMPLEO/2026/Mayo_2026/202605_Disenio_Muestral_ENEMDU.pdf#page=8).
 
 ## El atraso no es solo de la ENEMDU
 
@@ -85,17 +85,15 @@ Las explicaciones, además, son desiguales. Las operaciones menores que se atras
 
 Las fechas, por último, siguen un patrón. El 27 de marzo de 2026 el CNE adelantó las elecciones seccionales del 14 de febrero de 2027 al 29 de noviembre de 2026, alegando las lluvias previstas por El Niño \[6\]. El INEC anunció la nueva fecha de la ENEMDU entre fines de septiembre y comienzos de octubre, seis meses después y cuando ya se sabía cuándo se votaba \[8\]. Con el calendario actual, esas operaciones y la ENEMDU quedan del otro lado de la elección. Ninguna de estas fechas prueba una intención, pero juntas piden una explicación, y queda por separar lo que explica el desorden de lo que sigue sin explicación.
 
-## El desorden lo explica casi todo, menos el silencio
+## El cambio de plan deja una pregunta abierta
 
-¿Qué está pasando en el INEC, entonces? La navaja de Hanlon explica buena parte de la historia. El INEC está en medio de una transición real y necesaria que rompe sus series de empleo y pobreza. Tuvo que contratar afuera porque nadie adentro cumplía el perfil para hacerla, y a marzo de 2026 el Banco Mundial todavía le pedía un informe que justificara su estrategia.
+¿Qué está pasando en el INEC, entonces? El instituto probó el nuevo marco, preparó la migración y en abril decidió retomar el diseño anterior. El Banco Mundial ya le había pedido que justificara su estrategia.
 
 Además, la transición cae sobre un instituto golpeado. La pandemia ya desordenó la ENEMDU en 2020 \[9\]. La plata no alcanza: el techo presupuestario del proyecto para 2026 es de unos USD 6,5 millones, frente a USD 7,6 millones de gasto proyectado \[21\]. Y la inseguridad hace cada vez más difícil entrevistar a la gente en sus casas \[21\]. Todo eso es desorden, y explica por qué aquí un cambio como el de Colombia cuesta más.
 
-Pero la navaja tiene un límite. El cambio de marco no explica por qué también se atrasaron el empleo del IESS y las defunciones, que no dependen del censo. Tampoco explica por qué el INEC no publica cifras durante la transición. Si ya levantó la encuesta con el marco nuevo, podría publicar esas cifras con una advertencia, como hizo Colombia, o al menos explicar el cambio. Y, sobre todo, no explica el silencio público: un aviso de dos líneas, sin motivo, para la estadística más importante del país y en pleno año electoral.
+Los documentos que revisé no establecen qué marco se usó desde junio ni por qué se retrasó la publicación. Tampoco vinculan el cambio de muestra con los atrasos de los registros de afiliación y defunciones. El calendario sigue sin explicar por qué se movieron esas fechas.
 
-En mi opinión, hay un poco de las dos cosas: un instituto desbordado por una transición mal planificada, y una demora que, conveniente o no, nadie en el Estado parece haberse preocupado por evitar o explicar.
-
-Creo que lo mínimo que el INEC le debe al país es una explicación. El instituto puede aclarar si dispone de datos de esos meses y con qué marco los levantó, qué pasó con el primer empalme y dónde está el informe que le pidió el Banco Mundial. El 22 de diciembre, si se cumple el calendario, sabremos qué pasó con el empleo en 2026 y, si el INEC publica los microdatos, también se podrá calcular la pobreza. Si nada cambia antes, iremos a votar el 29 de noviembre sin saberlo.
+Creo que lo mínimo que el INEC le debe al país es una explicación. El instituto puede aclarar si levantó los datos, con qué marco lo hizo y dónde está el informe que le pidió el Banco Mundial. El 22 de diciembre, si se cumple el calendario, sabremos qué pasó con el empleo en 2026 y, si el INEC publica los microdatos, también se podrá calcular la pobreza. Si nada cambia antes, iremos a votar el 29 de noviembre sin saberlo.
 
 ## Notas
 
@@ -112,6 +110,8 @@ Creo que lo mínimo que el INEC le debe al país es una explicación. El institu
 *Para este artículo usé EcuDataMCP \[30\], un servidor de código abierto que conecta asistentes de inteligencia artificial con fuentes oficiales de Ecuador, para buscar boletines, calendarios y documentos del INEC y de otras instituciones. La herramienta me ayudó a encontrar las fuentes; la lectura, la verificación y el análisis son míos. Los datos y el código de este artículo están en [GitHub](https://github.com/dsanchezp18/apagon-estadistico-inec-2026).*
 
 > Nota de corrección, 24 de noviembre de 2026. Se retiró el Gráfico 2 porque el archivo recuperado no reproduce el recuento original. Las dos convocatorias enlazadas documentan la búsqueda de personal, no el trabajo de campo ni la existencia de datos. El Gráfico 4 muestra la terminación del segundo contrato en lugar de sus fechas previstas de entrega. Esta actualización recoge la corrección del 21 de octubre en El Quantificador. [Ver artículo corregido](https://elquantificador.org/post/economia/2026-10-09-apagon-estadistico-inec/).
+
+> **Actualización, 27 de noviembre de 2026.** Esta actualización incorpora la decisión del INEC de retomar el diseño basado en el censo de 2010, consignada en el acta de abril, y la actualización parcial de viviendas descrita en la metodología de mayo. Se ajustó el texto para distinguir el cambio de marco que el INEC probó del diseño que documentó para mayo. Sigue sin establecerse la causa del atraso. [Acta de abril, sección 8](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Adquisiciones/Procesos_adquisiciones_Banco_Mundial/2026/enemdu-enciet-533831/2.1_acta_de_terminacion_de_contrato.pdf#page=5) · [Metodología de mayo](https://www.ecuadorencifras.gob.ec/documentos/web-inec/EMPLEO/2026/Mayo_2026/202605_Disenio_Muestral_ENEMDU.pdf#page=8).
 
 ## Referencias
 
@@ -176,3 +176,5 @@ Creo que lo mínimo que el INEC le debe al país es una explicación. El institu
 &#91;30\] Figueroa, L., y Sánchez-Pazmiño, D. (2026). *EcuDataMCP* \[Software\]. GitHub. <https://github.com/DweskZ/EcuDataMCP>
 
 &#91;31\] Instituto Nacional de Estadística y Censos. (2026, 20 de abril). Acta de terminación por mutuo acuerdo del contrato de servicios de consultoría para reconstrucción de series de mercado laboral, pobreza y desigualdad por cambio de marco muestral ENEMDU - C2 - ENCIET (EC-INEC-533831-CS-INDV). <https://www.ecuadorencifras.gob.ec/documentos/web-inec/Adquisiciones/Procesos_adquisiciones_Banco_Mundial/2026/enemdu-enciet-533831/2.1_acta_de_terminacion_de_contrato.pdf>
+
+&#91;32\] Instituto Nacional de Estadística y Censos. (2026, 30 de marzo). *Resolución No. 020-COMPRAS-DIREJ-2026* (EC-INEC-533831-CS-INDV). <https://www.ecuadorencifras.gob.ec/documentos/web-inec/Adquisiciones/Procesos_adquisiciones_Banco_Mundial/2026/enemdu-enciet-533831/55_RESOLUCION_020_ADJ.pdf>

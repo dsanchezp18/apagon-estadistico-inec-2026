@@ -2,7 +2,9 @@
 
 Repositorio público del artículo de [El Quantificador](https://github.com/elquantificador) "Apagón estadístico: ¿qué está pasando en el INEC en 2026?", de Daniel Sánchez-Pazmiño (octubre de 2026).
 
-Desde junio de 2026, Ecuador no tiene cifras oficiales nuevas de empleo. El artículo revisa la información pública del INEC y del Banco Mundial para separar qué parte del retraso se explica por el cambio de marco muestral (del censo de 2010 al de 2022) y por la transición de la ENEMDU a la ENCIET, y qué parte queda sin explicar. Aquí encuentras los datos de los cuatro gráficos, el código para reproducirlos y las fuentes.
+Al publicarse el artículo, Ecuador no tenía cifras oficiales nuevas de empleo desde junio de 2026. El artículo revisa los documentos del INEC y del Banco Mundial sobre el cambio de marco que se probó, la decisión de retomar el diseño de 2010 y el atraso cuya causa aún no establecen las fuentes. Aquí se pueden reproducir los gráficos publicados.
+
+[Artículo actualizado](https://elquantificador.org/post/economia/2026-10-09-apagon-estadistico-inec/) · [PDF de El Quantificador](https://elquantificador.org/revista/articulos/2026-10-09-apagon.pdf)
 
 ## Estructura
 
