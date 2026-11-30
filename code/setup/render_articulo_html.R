@@ -3,8 +3,8 @@
 # Author: Daniel Sanchez
 # Purpose: Convierte el artículo en un HTML autocontenido con las
 #          figuras publicadas y sus fuentes, sin alterar el original.
-# Inputs:  articulo/apagon-estadistico.md, articulo/estilo.css, figuras/*.png
-# Outputs: articulo/apagon-estadistico.html
+# Inputs:  documentation/archive/articulo/apagon-estadistico.md, documentation/archive/articulo/estilo.css, outputs/graphs/*.png
+# Outputs: documentation/archive/articulo/apagon-estadistico.html
 # ============================================================
 
 # 0. Setup ----
@@ -16,7 +16,7 @@ quarto_path <- Sys.which("quarto")
 
 # 1. Read inputs ----
 
-articulo <- readLines("articulo/apagon-estadistico.md", encoding = "UTF-8")
+articulo <- readLines("documentation/archive/articulo/apagon-estadistico.md", encoding = "UTF-8")
 
 # 2. Check inputs ----
 
@@ -40,7 +40,7 @@ numero_figura <- titulo_figura |>
 
 stopifnot(!anyNA(numero_figura), !anyDuplicated(numero_figura))
 
-ruta_figura <- paste0("figuras/grafico", numero_figura, ".png")
+ruta_figura <- paste0("outputs/graphs/grafico", numero_figura, ".png")
 stopifnot(all(file.exists(ruta_figura)))
 
 fuente_figura <- articulo[posicion_figura] |>
@@ -67,13 +67,13 @@ estado <- system2(
     "pandoc", shQuote(markdown_temporal),
     "-f", "markdown-implicit_figures", "-t", "html5", "--standalone",
     "--embed-resources",
-    "--css", "articulo/estilo.css",
+    "--css", "documentation/archive/articulo/estilo.css",
     "--metadata", "lang=es",
     "--metadata", shQuote(paste0("pagetitle=", titulo)),
-    "-o", "articulo/apagon-estadistico.html"
+    "-o", "documentation/archive/articulo/apagon-estadistico.html"
   )
 )
 stopifnot(estado == 0L)
 
-message("HTML guardado en articulo/apagon-estadistico.html")
+message("HTML guardado en documentation/archive/articulo/apagon-estadistico.html")
 sessionInfo()

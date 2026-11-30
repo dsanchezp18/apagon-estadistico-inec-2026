@@ -3,8 +3,8 @@
 # Author: Daniel Sanchez
 # Purpose: Gráfico de pesas (dumbbell), un punto por censo y una escala
 #          propia desde cero en cada fila, nacional, censos de 2010 y 2022
-# Inputs:  data/grafico3_censos.csv
-# Outputs: figuras/grafico3.png, figuras/grafico3.svg
+# Inputs:  data/raw/grafico3_censos.csv
+# Outputs: outputs/graphs/grafico3.png, outputs/graphs/grafico3.svg
 # ============================================================
 
 # 0. Setup ----
@@ -16,7 +16,7 @@ library(readr)
 library(stringr)
 library(tidyr)
 
-source("R/tema.R")
+source("code/functions/tema.R")
 
 # Esta figura lleva seis filas, así que es más alta que el lienzo estándar
 
@@ -24,7 +24,7 @@ alto_grafico3 <- 7.5
 
 # 1. Read inputs ----
 
-censos <- read_csv("data/grafico3_censos.csv", show_col_types = FALSE)
+censos <- read_csv("data/raw/grafico3_censos.csv", show_col_types = FALSE)
 
 # 3. Prepare data ----
 
@@ -125,17 +125,17 @@ grafico3 <- ggplot() +
 # 6. Write outputs ----
 
 ggsave(
-  "figuras/grafico3.png",
+  "outputs/graphs/grafico3.png",
   grafico3,
   device = ragg::agg_png,
   width = lienzo_ancho, height = alto_grafico3, units = "in", dpi = 300
 )
 
 ggsave(
-  "figuras/grafico3.svg",
+  "outputs/graphs/grafico3.svg",
   grafico3,
   device = svglite::svglite,
   width = lienzo_ancho, height = alto_grafico3, units = "in"
 )
 
-message("Gráfico 3 guardado en figuras/")
+message("Gráfico 3 guardado en outputs/graphs/")

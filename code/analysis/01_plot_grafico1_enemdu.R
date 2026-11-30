@@ -3,8 +3,8 @@
 # Author: Daniel Sanchez
 # Purpose: Barras horizontales en dos bloques (empleo y pobreza), nacional,
 #          mayo de 2026 y diciembre de 2025
-# Inputs:  data/grafico1_enemdu.csv
-# Outputs: figuras/grafico1.png, figuras/grafico1.svg
+# Inputs:  data/raw/grafico1_enemdu.csv
+# Outputs: outputs/graphs/grafico1.png, outputs/graphs/grafico1.svg
 # ============================================================
 
 # 0. Setup ----
@@ -14,11 +14,11 @@ library(forcats)
 library(ggplot2)
 library(readr)
 
-source("R/tema.R")
+source("code/functions/tema.R")
 
 # 1. Read inputs ----
 
-enemdu <- read_csv("data/grafico1_enemdu.csv", show_col_types = FALSE)
+enemdu <- read_csv("data/raw/grafico1_enemdu.csv", show_col_types = FALSE)
 
 # 3. Prepare data ----
 
@@ -60,17 +60,17 @@ grafico1 <- ggplot(enemdu, aes(x = valor, y = indicador)) +
 # 6. Write outputs ----
 
 ggsave(
-  "figuras/grafico1.png",
+  "outputs/graphs/grafico1.png",
   grafico1,
   device = ragg::agg_png,
   width = lienzo_ancho, height = lienzo_alto, units = "in", dpi = 300
 )
 
 ggsave(
-  "figuras/grafico1.svg",
+  "outputs/graphs/grafico1.svg",
   grafico1,
   device = svglite::svglite,
   width = lienzo_ancho, height = lienzo_alto, units = "in"
 )
 
-message("Gráfico 1 guardado en figuras/")
+message("Gráfico 1 guardado en outputs/graphs/")

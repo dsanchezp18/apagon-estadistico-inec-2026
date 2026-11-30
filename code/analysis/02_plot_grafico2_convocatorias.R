@@ -3,8 +3,8 @@
 # Author: Daniel Sanchez
 # Purpose: Barras horizontales con la ENEMDU destacada y su porcentaje del
 #          total, 10 de septiembre a 8 de octubre de 2026
-# Inputs:  data/grafico2_convocatorias.csv
-# Outputs: figuras/grafico2.png, figuras/grafico2.svg
+# Inputs:  data/raw/grafico2_convocatorias.csv
+# Outputs: outputs/graphs/grafico2.png, outputs/graphs/grafico2.svg
 # ============================================================
 
 # 0. Setup ----
@@ -14,11 +14,11 @@ library(forcats)
 library(ggplot2)
 library(readr)
 
-source("R/tema.R")
+source("code/functions/tema.R")
 
 # 1. Read inputs ----
 
-convocatorias <- read_csv("data/grafico2_convocatorias.csv", show_col_types = FALSE)
+convocatorias <- read_csv("data/raw/grafico2_convocatorias.csv", show_col_types = FALSE)
 
 # 3. Prepare data ----
 
@@ -60,17 +60,17 @@ grafico2 <- ggplot(convocatorias, aes(x = puestos, y = operacion, fill = destaca
 # 6. Write outputs ----
 
 ggsave(
-  "figuras/grafico2.png",
+  "outputs/graphs/grafico2.png",
   grafico2,
   device = ragg::agg_png,
   width = lienzo_ancho, height = lienzo_alto, units = "in", dpi = 300
 )
 
 ggsave(
-  "figuras/grafico2.svg",
+  "outputs/graphs/grafico2.svg",
   grafico2,
   device = svglite::svglite,
   width = lienzo_ancho, height = lienzo_alto, units = "in"
 )
 
-message("Gráfico 2 guardado en figuras/")
+message("Gráfico 2 guardado en outputs/graphs/")

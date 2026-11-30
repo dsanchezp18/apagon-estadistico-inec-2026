@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Si usas este material, cítalo con estos datos."
+title: "Apagón estadístico: ¿qué está pasando en el INEC en 2026?"
+type: dataset
+authors:
+  - family-names: "Sánchez Pazmiño"
+    given-names: "Daniel"
+repository-code: "https://github.com/dsanchezp18/apagon-estadistico-inec-2026"
+license: MIT
+# MIT corresponde al código; consulta LICENSE-content para texto y figuras.

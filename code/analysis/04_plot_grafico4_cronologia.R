@@ -3,8 +3,8 @@
 # Author: Daniel Sanchez
 # Purpose: Barras de rango para los periodos y rombos para las fechas
 #          puntuales, noviembre de 2024 a diciembre de 2026
-# Inputs:  data/grafico4_cronologia.csv
-# Outputs: figuras/grafico4.png, figuras/grafico4.svg
+# Inputs:  data/raw/grafico4_cronologia.csv
+# Outputs: outputs/graphs/grafico4.png, outputs/graphs/grafico4.svg
 # ============================================================
 
 # 0. Setup ----
@@ -15,7 +15,7 @@ library(lubridate)
 library(readr)
 library(tibble)
 
-source("R/tema.R")
+source("code/functions/tema.R")
 
 # Desde esta fecha la fecha del hito va a la izquierda de la marca
 
@@ -24,7 +24,7 @@ fecha_corte_fecha <- ymd("2026-06-01")
 # 1. Read inputs ----
 
 cronologia <- read_csv(
-  "data/grafico4_cronologia.csv",
+  "data/raw/grafico4_cronologia.csv",
   col_types = cols(hito = col_character(), inicio = col_date(), fin = col_date())
 )
 
@@ -127,17 +127,17 @@ grafico4 <- ggplot() +
 # 6. Write outputs ----
 
 ggsave(
-  "figuras/grafico4.png",
+  "outputs/graphs/grafico4.png",
   grafico4,
   device = ragg::agg_png,
   width = lienzo_ancho, height = lienzo_alto, units = "in", dpi = 300
 )
 
 ggsave(
-  "figuras/grafico4.svg",
+  "outputs/graphs/grafico4.svg",
   grafico4,
   device = svglite::svglite,
   width = lienzo_ancho, height = lienzo_alto, units = "in"
 )
 
-message("Gráfico 4 guardado en figuras/")
+message("Gráfico 4 guardado en outputs/graphs/")

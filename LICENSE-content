@@ -1,0 +1,21 @@
+# Licencia del contenido
+
+Este repositorio ya tenía una licencia propia antes de adoptar la plantilla de
+El Quantificador. Según `LICENSE`, el texto del artículo y las figuras se
+publican bajo la licencia Creative Commons Atribución 4.0 Internacional
+(CC BY 4.0).
+
+- Texto legal: https://creativecommons.org/licenses/by/4.0/legalcode.es
+- Resumen: https://creativecommons.org/licenses/by/4.0/deed.es
+
+`LICENSE` nombra las carpetas anteriores a la reestructuración: el texto del
+artículo (`articulo/`, ahora `documentation/archive/articulo/`) y las figuras
+(`figuras/`, ahora `outputs/graphs/`).
+
+## Qué no cubre
+
+- **Código.** Se rige por la licencia MIT del archivo `LICENSE`.
+- **Datos de terceros.** Los documentos de `data/raw/` del INEC conservan los
+  términos de quien los publica. Ver `DATA-NOTICE.md`.
+- **Nombre y logotipos.** "El Quantificador", "LIDE" y su identidad visual no
+  están cubiertos por ninguna licencia abierta.
