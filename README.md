@@ -106,7 +106,7 @@ front matter que necesita `index.md` están en
 ## Licencias y cómo citar
 
 - **Código:** [MIT](LICENSE).
-- **Texto, figuras y tablas:** [CC BY 4.0](LICENSE-content), según `LICENSE`.
+- **Texto, figuras y tablas:** [CC BY-NC 4.0](LICENSE-content).
 - **Estilo de citas `article/citation-es.csl`:** CC BY-SA 3.0; sus créditos
   y licencia están en el archivo.
 - **Datos de terceros:** conservan los términos de su fuente

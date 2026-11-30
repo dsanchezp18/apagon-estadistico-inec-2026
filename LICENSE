@@ -1,14 +1,3 @@
-Este repositorio tiene dos licencias:
-
-1. Código (carpeta R/): licencia MIT, texto abajo.
-2. Texto del artículo (carpeta articulo/) y figuras (carpeta figuras/): licencia
-   Creative Commons Atribución 4.0 Internacional (CC BY 4.0).
-   Texto legal: https://creativecommons.org/licenses/by/4.0/legalcode.es
-
-Los documentos de data/raw/ pertenecen al INEC y conservan sus propias condiciones.
-
-------------------------------------------------------------------------
-
 MIT License
 
 Copyright (c) 2026 Daniel Sánchez-Pazmiño y El Quantificador

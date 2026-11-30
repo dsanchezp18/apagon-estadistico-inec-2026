@@ -88,9 +88,11 @@ conservó la versión publicada en `outputs/graphs/`.
 
 ## Licencia
 
-Este repositorio conserva su `LICENSE` original: MIT para el código y CC BY
-4.0 para el texto y las figuras (no CC BY-NC 4.0 como la plantilla). Ver
-`LICENSE-content`.
+Como el resto de El Quantificador, el código se publica bajo licencia MIT
+(`LICENSE`) y el texto, las figuras y las tablas bajo CC BY-NC 4.0
+(`LICENSE-content`). Hasta noviembre de 2026 el texto y las figuras se
+publicaban bajo CC BY 4.0; las copias obtenidas antes de ese cambio conservan
+esa licencia.
 
 ## README anterior
 
