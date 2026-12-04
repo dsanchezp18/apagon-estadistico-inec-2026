@@ -4,17 +4,18 @@
 # Purpose: Escribir un JSON por gráfico del artículo para la versión
 #          interactiva (Observable Plot) en elquantificador.org. Los valores
 #          salen de los mismos CSV que dibujan los gráficos de R. El
-#          Gráfico 4, la cronología de publicaciones, se queda como imagen
-#          y no tiene JSON; el Gráfico 2 ya no se publica.
+#          Gráfico 2 ya no se publica.
 # Inputs:  data/raw/grafico1_enemdu.csv
 #          data/raw/grafico3_censos.csv
-# Outputs: outputs/observable/grafico1.json y grafico3.json
+#          data/raw/grafico4_cronologia.csv
+# Outputs: outputs/observable/grafico1.json, grafico3.json y grafico4.json
 # ============================================================
 
 # 0. Setup ----
 
 library(dplyr)
 library(jsonlite)
+library(lubridate)
 library(purrr)
 library(readr)
 library(stringr)
@@ -38,6 +39,10 @@ nombres_grupo <- c(
 
 enemdu <- read_csv("data/raw/grafico1_enemdu.csv", show_col_types = FALSE)
 censos <- read_csv("data/raw/grafico3_censos.csv", show_col_types = FALSE)
+cronologia <- read_csv(
+  "data/raw/grafico4_cronologia.csv",
+  col_types = cols(hito = col_character(), inicio = col_date(), fin = col_date())
+)
 
 # 2. Gráfico 1: mercado laboral y pobreza ----
 
@@ -136,9 +141,64 @@ grafico3_json <- list(
   data = grafico3_data
 )
 
-# 4. Write outputs ----
+# 4. Gráfico 4: cronología del apagón ----
 
-charts <- list(grafico1 = grafico1_json, grafico3 = grafico3_json)
+# Las etiquetas de fecha son las de 04_plot_grafico4_cronologia.R. Los
+# periodos cuentan su último día completo, así que la barra termina un día
+# después de la fecha final. Desde junio de 2026 la fecha va a la
+# izquierda de la marca, como en el gráfico de R.
+
+grafico4_data <- cronologia |>
+  mutate(
+    destacado = hito == "Apagón de publicaciones",
+    fecha_inicio = paste(day(inicio), meses_abreviados[month(inicio)], year(inicio)),
+    fecha_fin = paste(day(fin), meses_abreviados[month(fin)], year(fin)),
+    fecha_inicio_corta = paste(day(inicio), meses_abreviados[month(inicio)]),
+    etiqueta_fecha = case_when(
+      inicio >= fin ~ fecha_inicio,
+      year(inicio) == year(fin) ~ paste0(fecha_inicio_corta, " a ", fecha_fin),
+      .default = paste0(fecha_inicio, " a ", fecha_fin)
+    ),
+    fin_barra = if_else(inicio < fin, fin + 1, fin)
+  ) |>
+  transmute(
+    hito,
+    inicio = format(inicio),
+    fin = format(fin),
+    fin_barra = format(fin_barra),
+    etiqueta_fecha,
+    destacado
+  )
+
+grafico4_json <- list(
+  id = "apagon-estadistico-inec-2026-grafico4",
+  kind = "timeline",
+  config = list(
+    label = "hito",
+    start = "inicio",
+    end = "fin",
+    end_exclusive = "fin_barra",
+    date_label = "etiqueta_fecha",
+    highlight = "destacado",
+    color = color_base,
+    highlight_color = color_acento,
+    label_side_after = "2026-06-01",
+    x_domain = c("2024-10-15", "2027-01-15"),
+    x_ticks = format(seq(ymd("2024-11-01"), ymd("2026-11-01"), by = "6 months")),
+    x_ticks_compact = c("2024-11-01", "2025-11-01", "2026-11-01"),
+    grid = format(seq(ymd("2024-11-01"), ymd("2027-01-01"), by = "3 months"))
+  ),
+  source_script = script_path,
+  data = grafico4_data
+)
+
+# 5. Write outputs ----
+
+charts <- list(
+  grafico1 = grafico1_json,
+  grafico3 = grafico3_json,
+  grafico4 = grafico4_json
+)
 
 iwalk(
   charts,

@@ -1,0 +1,94 @@
+{
+  "id": "apagon-estadistico-inec-2026-grafico4",
+  "kind": "timeline",
+  "config": {
+    "label": "hito",
+    "start": "inicio",
+    "end": "fin",
+    "end_exclusive": "fin_barra",
+    "date_label": "etiqueta_fecha",
+    "highlight": "destacado",
+    "color": "#6FA8DC",
+    "highlight_color": "#C84040",
+    "label_side_after": "2026-06-01",
+    "x_domain": ["2024-10-15", "2027-01-15"],
+    "x_ticks": ["2024-11-01", "2025-05-01", "2025-11-01", "2026-05-01", "2026-11-01"],
+    "x_ticks_compact": ["2024-11-01", "2025-11-01", "2026-11-01"],
+    "grid": ["2024-11-01", "2025-02-01", "2025-05-01", "2025-08-01", "2025-11-01", "2026-02-01", "2026-05-01", "2026-08-01", "2026-11-01"]
+  },
+  "source_script": "code/analysis/05_export_observable_json.R",
+  "data": [
+    {
+      "hito": "ENEMDU y ENCIET en paralelo",
+      "inicio": "2024-11-01",
+      "fin": "2025-11-30",
+      "fin_barra": "2025-12-01",
+      "etiqueta_fecha": "1 nov 2024 a 30 nov 2025",
+      "destacado": false
+    },
+    {
+      "hito": "Primer contrato de empalme",
+      "inicio": "2025-07-19",
+      "fin": "2025-11-30",
+      "fin_barra": "2025-12-01",
+      "etiqueta_fecha": "19 jul a 30 nov 2025",
+      "destacado": false
+    },
+    {
+      "hito": "Experimento: solo cambia el marco",
+      "inicio": "2025-12-01",
+      "fin": "2025-12-01",
+      "fin_barra": "2025-12-01",
+      "etiqueta_fecha": "1 dic 2025",
+      "destacado": false
+    },
+    {
+      "hito": "Misión del Banco Mundial",
+      "inicio": "2026-02-23",
+      "fin": "2026-03-05",
+      "fin_barra": "2026-03-06",
+      "etiqueta_fecha": "23 feb a 5 mar 2026",
+      "destacado": false
+    },
+    {
+      "hito": "Terminación del segundo contrato",
+      "inicio": "2026-04-20",
+      "fin": "2026-04-20",
+      "fin_barra": "2026-04-20",
+      "etiqueta_fecha": "20 abr 2026",
+      "destacado": false
+    },
+    {
+      "hito": "Sale mayo, el último dato",
+      "inicio": "2026-06-22",
+      "fin": "2026-06-22",
+      "fin_barra": "2026-06-22",
+      "etiqueta_fecha": "22 jun 2026",
+      "destacado": false
+    },
+    {
+      "hito": "Apagón de publicaciones",
+      "inicio": "2026-07-22",
+      "fin": "2026-12-22",
+      "fin_barra": "2026-12-23",
+      "etiqueta_fecha": "22 jul a 22 dic 2026",
+      "destacado": true
+    },
+    {
+      "hito": "Elecciones seccionales",
+      "inicio": "2026-11-29",
+      "fin": "2026-11-29",
+      "fin_barra": "2026-11-29",
+      "etiqueta_fecha": "29 nov 2026",
+      "destacado": false
+    },
+    {
+      "hito": "Publicación prometida",
+      "inicio": "2026-12-22",
+      "fin": "2026-12-22",
+      "fin_barra": "2026-12-22",
+      "etiqueta_fecha": "22 dic 2026",
+      "destacado": false
+    }
+  ]
+}
