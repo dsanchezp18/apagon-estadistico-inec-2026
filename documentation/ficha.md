@@ -104,7 +104,7 @@ conservado sin cambios de contenido para no perder información. Las rutas
 
 ### Apagón estadístico: ¿qué está pasando en el INEC en 2026?
 
-Repositorio público del artículo de [El Quantificador](https://github.com/elquantificador) "Apagón estadístico: ¿qué está pasando en el INEC en 2026?", de Daniel Sánchez-Pazmiño (octubre de 2026).
+Repositorio público del artículo de [El Quantificador](https://github.com/elquantificador) "Apagón estadístico: ¿qué está pasando en el INEC en 2026?", de Daniel Sánchez Pazmiño (octubre de 2026).
 
 Al publicarse el artículo, Ecuador no tenía cifras oficiales nuevas de empleo desde junio de 2026. El artículo revisa los documentos del INEC y del Banco Mundial sobre el cambio de marco que se probó, la decisión de retomar el diseño de 2010 y el atraso cuya causa aún no establecen las fuentes. Aquí se pueden reproducir los gráficos publicados.
 
@@ -240,7 +240,7 @@ La numeración es la del artículo.
 
 ##### Software
 
-[33] Figueroa, L., y Sánchez-Pazmiño, D. (2026). *EcuDataMCP* \[Software\]. GitHub. <https://github.com/DweskZ/EcuDataMCP>
+[33] Figueroa, L., y Sánchez Pazmiño, D. (2026). *EcuDataMCP* \[Software\]. GitHub. <https://github.com/DweskZ/EcuDataMCP>
 
 #### Cómo se hizo
 
