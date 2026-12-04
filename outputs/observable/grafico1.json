@@ -1,0 +1,92 @@
+{
+  "id": "apagon-estadistico-inec-2026-grafico1",
+  "kind": "horizontal-bar",
+  "config": {
+    "panel": "grupo",
+    "panel_order": ["Mercado laboral, mayo de 2026", "Pobreza por ingresos, diciembre de 2025"],
+    "category": "indicador",
+    "series": "serie",
+    "value": "valor",
+    "value_format": "percent_points",
+    "label": "etiqueta",
+    "x_label": "Porcentaje (%)",
+    "x_domain": [0, 65],
+    "x_ticks": [0, 20, 40, 60],
+    "x_ticks_compact": [0, 30, 60],
+    "margin_left": 230,
+    "hide_legend": true,
+    "palette": {
+      "Porcentaje": "#357098"
+    },
+    "tip_pointer": "y",
+    "tip_fields": [
+      {
+        "field": "indicador",
+        "label": "Indicador"
+      },
+      {
+        "field": "etiqueta",
+        "label": "Porcentaje"
+      }
+    ]
+  },
+  "source_script": "code/analysis/05_export_observable_json.R",
+  "data": [
+    {
+      "grupo": "Mercado laboral, mayo de 2026",
+      "indicador": "Desempleo",
+      "serie": "Porcentaje",
+      "valor": 3.1,
+      "etiqueta": "3,1 %"
+    },
+    {
+      "grupo": "Mercado laboral, mayo de 2026",
+      "indicador": "Subempleo",
+      "serie": "Porcentaje",
+      "valor": 18.3,
+      "etiqueta": "18,3 %"
+    },
+    {
+      "grupo": "Mercado laboral, mayo de 2026",
+      "indicador": "Empleo adecuado",
+      "serie": "Porcentaje",
+      "valor": 36.6,
+      "etiqueta": "36,6 %"
+    },
+    {
+      "grupo": "Mercado laboral, mayo de 2026",
+      "indicador": "Ocupados en el sector informal",
+      "serie": "Porcentaje",
+      "valor": 52.8,
+      "etiqueta": "52,8 %"
+    },
+    {
+      "grupo": "Pobreza por ingresos, diciembre de 2025",
+      "indicador": "Pobreza extrema",
+      "serie": "Porcentaje",
+      "valor": 8.3,
+      "etiqueta": "8,3 %"
+    },
+    {
+      "grupo": "Pobreza por ingresos, diciembre de 2025",
+      "indicador": "Pobreza por ingresos",
+      "serie": "Porcentaje",
+      "valor": 21.4,
+      "etiqueta": "21,4 %"
+    },
+    {
+      "grupo": "Pobreza por ingresos, diciembre de 2025",
+      "indicador": "Pobreza urbana",
+      "serie": "Porcentaje",
+      "valor": 13.8,
+      "etiqueta": "13,8 %"
+    },
+    {
+      "grupo": "Pobreza por ingresos, diciembre de 2025",
+      "indicador": "Pobreza rural",
+      "serie": "Porcentaje",
+      "valor": 37.6,
+      "etiqueta": "37,6 %"
+    }
+  ]
+}
