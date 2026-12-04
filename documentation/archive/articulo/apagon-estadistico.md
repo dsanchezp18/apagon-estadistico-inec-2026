@@ -173,7 +173,7 @@ Creo que lo mínimo que el INEC le debe al país es una explicación. El institu
 
 &#91;29\] Instituto Nacional de Estadística y Censos. (2026, 24 de marzo). *Acta Nro. 005: Negociación* (EC-INEC-533831-CS-INDV). <https://www.ecuadorencifras.gob.ec/documentos/web-inec/Adquisiciones/Procesos_adquisiciones_Banco_Mundial/2026/enemdu-enciet-533831/48_Acta_005.pdf>
 
-&#91;30\] Figueroa, L., y Sánchez-Pazmiño, D. (2026). *EcuDataMCP* \[Software\]. GitHub. <https://github.com/DweskZ/EcuDataMCP>
+&#91;30\] Figueroa, L., y Sánchez Pazmiño, D. (2026). *EcuDataMCP* \[Software\]. GitHub. <https://github.com/DweskZ/EcuDataMCP>
 
 &#91;31\] Instituto Nacional de Estadística y Censos. (2026, 20 de abril). Acta de terminación por mutuo acuerdo del contrato de servicios de consultoría para reconstrucción de series de mercado laboral, pobreza y desigualdad por cambio de marco muestral ENEMDU - C2 - ENCIET (EC-INEC-533831-CS-INDV). <https://www.ecuadorencifras.gob.ec/documentos/web-inec/Adquisiciones/Procesos_adquisiciones_Banco_Mundial/2026/enemdu-enciet-533831/2.1_acta_de_terminacion_de_contrato.pdf>
 
