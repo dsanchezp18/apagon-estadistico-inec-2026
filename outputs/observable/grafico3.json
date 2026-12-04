@@ -1,0 +1,132 @@
+{
+  "id": "apagon-estadistico-inec-2026-grafico3",
+  "kind": "dumbbell",
+  "config": {
+    "category": "indicador",
+    "series": "censo",
+    "x": "posicion",
+    "label": "etiqueta",
+    "label_side": "lado",
+    "highlight": "2022",
+    "link_color": "#6C7A80",
+    "category_order": ["Población (millones)", "Edad mediana (años)", "Personas por hogar", "Hogares de una persona", "Hogares de dos personas", "Viviendas que son departamento"],
+    "series_order": ["2010", "2022"],
+    "palette": {
+      "2010": "#6C7A80",
+      "2022": "#C84040"
+    },
+    "tip_fields": [
+      {
+        "field": "indicador",
+        "label": "Indicador"
+      },
+      {
+        "field": "censo",
+        "label": "Censo"
+      },
+      {
+        "field": "etiqueta",
+        "label": "Valor"
+      }
+    ]
+  },
+  "source_script": "code/analysis/05_export_observable_json.R",
+  "data": [
+    {
+      "indicador": "Población (millones)",
+      "censo": "2010",
+      "valor": 14.5,
+      "posicion": 0.6355,
+      "etiqueta": "14,5 millones",
+      "lado": "end"
+    },
+    {
+      "indicador": "Población (millones)",
+      "censo": "2022",
+      "valor": 16.9,
+      "posicion": 0.7407,
+      "etiqueta": "16,9 millones",
+      "lado": "start"
+    },
+    {
+      "indicador": "Edad mediana (años)",
+      "censo": "2010",
+      "valor": 24,
+      "posicion": 0.613,
+      "etiqueta": "24 años",
+      "lado": "end"
+    },
+    {
+      "indicador": "Edad mediana (años)",
+      "censo": "2022",
+      "valor": 29,
+      "posicion": 0.7407,
+      "etiqueta": "29 años",
+      "lado": "start"
+    },
+    {
+      "indicador": "Personas por hogar",
+      "censo": "2010",
+      "valor": 3.8,
+      "posicion": 0.7407,
+      "etiqueta": "3,8 personas",
+      "lado": "start"
+    },
+    {
+      "indicador": "Personas por hogar",
+      "censo": "2022",
+      "valor": 3.2,
+      "posicion": 0.6238,
+      "etiqueta": "3,2 personas",
+      "lado": "end"
+    },
+    {
+      "indicador": "Hogares de una persona",
+      "censo": "2010",
+      "valor": 12.1,
+      "posicion": 0.5367,
+      "etiqueta": "12,1 %",
+      "lado": "end"
+    },
+    {
+      "indicador": "Hogares de una persona",
+      "censo": "2022",
+      "valor": 16.7,
+      "posicion": 0.7407,
+      "etiqueta": "16,7 %",
+      "lado": "start"
+    },
+    {
+      "indicador": "Hogares de dos personas",
+      "censo": "2010",
+      "valor": 15.9,
+      "posicion": 0.5831,
+      "etiqueta": "15,9 %",
+      "lado": "end"
+    },
+    {
+      "indicador": "Hogares de dos personas",
+      "censo": "2022",
+      "valor": 20.2,
+      "posicion": 0.7407,
+      "etiqueta": "20,2 %",
+      "lado": "start"
+    },
+    {
+      "indicador": "Viviendas que son departamento",
+      "censo": "2010",
+      "valor": 11.9,
+      "posicion": 0.4178,
+      "etiqueta": "11,9 %",
+      "lado": "end"
+    },
+    {
+      "indicador": "Viviendas que son departamento",
+      "censo": "2022",
+      "valor": 21.1,
+      "posicion": 0.7407,
+      "etiqueta": "21,1 %",
+      "lado": "start"
+    }
+  ]
+}

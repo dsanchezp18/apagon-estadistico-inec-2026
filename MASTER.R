@@ -19,7 +19,8 @@ pipeline_scripts <- c(
   "code/analysis/01_plot_grafico1_enemdu.R",
   "code/analysis/02_plot_grafico2_convocatorias.R",
   "code/analysis/03_plot_grafico3_censos.R",
-  "code/analysis/04_plot_grafico4_cronologia.R"
+  "code/analysis/04_plot_grafico4_cronologia.R",
+  "code/analysis/05_export_observable_json.R"
 )
 
 # 1. Run the pipeline ----
