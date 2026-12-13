@@ -25,7 +25,9 @@ python code/pdf/build_pdf.py . --site ../quantificador
   `revista/build/content/<edición>/<slug>/img/` del sitio, después de
   `make extract graficos` en `revista/`. Cada imagen que tenga ahí su
   `<imagen>-web.pdf` se reemplaza por ese PDF vectorial, como en la revista; las
-  demás quedan con la imagen de R.
+  demás quedan con la imagen de R. El PDF publicado se construye con
+  `--graficos`; sin la bandera sale con las imágenes de R y es distinto. Al
+  publicar, anota la bandera y el commit del sitio en el mensaje del commit.
 
 ```text
 python code/pdf/build_pdf.py . --site ../quantificador   --graficos ../quantificador/revista/build/content/<edición>/<slug>/img

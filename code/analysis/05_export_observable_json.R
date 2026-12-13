@@ -1,6 +1,6 @@
 # ============================================================
 # Exportar los datos de los gráficos interactivos
-# Author: Daniel Sánchez Pazmiño
+# Author: Daniel Sanchez
 # Purpose: Escribir un JSON por gráfico del artículo para la versión
 #          interactiva (Observable Plot) en elquantificador.org. Los valores
 #          salen de los mismos CSV que dibujan los gráficos de R. El
@@ -93,7 +93,7 @@ grafico1_json <- list(
 
 grafico3_data <-
   censos |>
-  mutate(tope = pmax(censo_2010, censo_2022, na.rm = TRUE) * 1.35) |>
+  mutate(tope = pmax(censo_2010, censo_2022) * 1.35) |>
   pivot_longer(
     cols = c(censo_2010, censo_2022),
     names_to = "censo",
@@ -101,7 +101,7 @@ grafico3_data <-
     values_to = "valor"
   ) |>
   mutate(
-    es_menor = rank(valor) == 1,
+    es_menor = valor == min(valor),
     .by = indicador
   ) |>
   transmute(
@@ -151,13 +151,13 @@ grafico3_json <- list(
 grafico4_data <- cronologia |>
   mutate(
     destacado = hito == "Apagón de publicaciones",
-    fecha_inicio = paste(day(inicio), meses_abreviados[month(inicio)], year(inicio)),
-    fecha_fin = paste(day(fin), meses_abreviados[month(fin)], year(fin)),
-    fecha_inicio_corta = paste(day(inicio), meses_abreviados[month(inicio)]),
+    fecha_inicio = str_c(day(inicio), " ", meses_abreviados[month(inicio)], " ", year(inicio)),
+    fecha_fin = str_c(day(fin), " ", meses_abreviados[month(fin)], " ", year(fin)),
+    fecha_inicio_corta = str_c(day(inicio), " ", meses_abreviados[month(inicio)]),
     etiqueta_fecha = case_when(
       inicio >= fin ~ fecha_inicio,
-      year(inicio) == year(fin) ~ paste0(fecha_inicio_corta, " a ", fecha_fin),
-      .default = paste0(fecha_inicio, " a ", fecha_fin)
+      year(inicio) == year(fin) ~ str_c(fecha_inicio_corta, " a ", fecha_fin),
+      .default = str_c(fecha_inicio, " a ", fecha_fin)
     ),
     fin_barra = if_else(inicio < fin, fin + 1, fin)
   ) |>

@@ -135,8 +135,11 @@ local function figure_blocks(blocks)
         -- Si build_pdf.py copió el gráfico dibujado desde los datos del sitio
         -- (--graficos), se usa ese PDF vectorial en lugar de la imagen de R.
         local src = image.src
-        local web = src:gsub("%.%w+$", "-web.pdf")
-        local web_file = io.open(article_dir .. "/" .. web, "rb")
+        local web = nil
+        if src:match("%.%w+$") then
+          web = src:gsub("%.%w+$", "-web.pdf")
+        end
+        local web_file = web and io.open(article_dir .. "/" .. web, "rb")
         local is_web = false
         if web_file then
           web_file:close()
