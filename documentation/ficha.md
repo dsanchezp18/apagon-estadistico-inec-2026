@@ -79,8 +79,9 @@ conservó la versión publicada en `outputs/graphs/`.
   vivienda, censos de 2010 y 2022.
 - `outputs/graphs/grafico4.png` y `.svg`: línea de tiempo de la transición de
   la ENEMDU a la ENCIET.
-- `outputs/graphs/grafico5.png` y `.svg`: porcentaje de los empleos creados
-  por tipo de empleo (2025 con los datos actuales). Para 2026, copia el
+- `outputs/graphs/grafico5.png` y `.svg`: cambio en el número de empleos por
+  tipo de empleo, de diciembre a diciembre (2024 a 2025 con los datos
+  actuales), en miles de personas: ganancias en azul y pérdidas en rojo. Para 2026, copia el
   tabulado nuevo del INEC a `data/raw/`, cambia `input_path` en el script de
   limpieza y `anio_grafico` en el del gráfico. No está en el artículo
   publicado.

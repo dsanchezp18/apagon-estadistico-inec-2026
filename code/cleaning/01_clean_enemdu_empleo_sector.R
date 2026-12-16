@@ -59,7 +59,8 @@ encabezados <- tibble(
     serial = suppressWarnings(as.numeric(periodo)),
     fecha = as.Date(serial, origin = "1899-12-30"),
     anio = case_when(
-      str_detect(periodo, "^dic-[0-9]{2}$") ~ 2000L + as.integer(str_sub(periodo, 5, 6)),
+      str_detect(periodo, "^dic-[0-9]{2}$") ~
+        2000L + as.integer(str_sub(periodo, 5, 6)),
       month(fecha) == 12 ~ year(fecha)
     )
   ) |>

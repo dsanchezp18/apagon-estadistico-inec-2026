@@ -41,7 +41,11 @@ enemdu <- read_csv("data/raw/grafico1_enemdu.csv", show_col_types = FALSE)
 censos <- read_csv("data/raw/grafico3_censos.csv", show_col_types = FALSE)
 cronologia <- read_csv(
   "data/raw/grafico4_cronologia.csv",
-  col_types = cols(hito = col_character(), inicio = col_date(), fin = col_date())
+  col_types = cols(
+    hito = col_character(),
+    inicio = col_date(),
+    fin = col_date()
+  )
 )
 
 # 2. Gráfico 1: mercado laboral y pobreza ----
@@ -151,9 +155,11 @@ grafico3_json <- list(
 grafico4_data <- cronologia |>
   mutate(
     destacado = hito == "Apagón de publicaciones",
-    fecha_inicio = str_c(day(inicio), " ", meses_abreviados[month(inicio)], " ", year(inicio)),
-    fecha_fin = str_c(day(fin), " ", meses_abreviados[month(fin)], " ", year(fin)),
-    fecha_inicio_corta = str_c(day(inicio), " ", meses_abreviados[month(inicio)]),
+    mes_inicio = meses_abreviados[month(inicio)],
+    mes_fin = meses_abreviados[month(fin)],
+    fecha_inicio = str_c(day(inicio), " ", mes_inicio, " ", year(inicio)),
+    fecha_fin = str_c(day(fin), " ", mes_fin, " ", year(fin)),
+    fecha_inicio_corta = str_c(day(inicio), " ", mes_inicio),
     etiqueta_fecha = case_when(
       inicio >= fin ~ fecha_inicio,
       year(inicio) == year(fin) ~ str_c(fecha_inicio_corta, " a ", fecha_fin),
@@ -184,7 +190,9 @@ grafico4_json <- list(
     highlight_color = color_acento,
     label_side_after = "2026-06-01",
     x_domain = c("2024-10-15", "2027-01-15"),
-    x_ticks = format(seq(ymd("2024-11-01"), ymd("2026-11-01"), by = "6 months")),
+    x_ticks = format(
+      seq(ymd("2024-11-01"), ymd("2026-11-01"), by = "6 months")
+    ),
     x_ticks_compact = c("2024-11-01", "2025-11-01", "2026-11-01"),
     grid = format(seq(ymd("2024-11-01"), ymd("2027-01-01"), by = "3 months"))
   ),
@@ -202,14 +210,16 @@ charts <- list(
 
 iwalk(
   charts,
-  \(chart, name) write_json(
-    chart,
-    file.path(output_dir, str_c(name, ".json")),
-    auto_unbox = TRUE,
-    digits = NA,
-    pretty = TRUE,
-    dataframe = "rows"
-  )
+  \(chart, name) {
+    write_json(
+      chart,
+      file.path(output_dir, str_c(name, ".json")),
+      auto_unbox = TRUE,
+      digits = NA,
+      pretty = TRUE,
+      dataframe = "rows"
+    )
+  }
 )
 
 message("JSON de los gráficos interactivos escritos en ", output_dir)

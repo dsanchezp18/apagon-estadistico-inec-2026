@@ -1,10 +1,12 @@
 # ============================================================
-# Gráfico 5. Empleos creados por tipo de empleo
+# Gráfico 5. Cambio del empleo por tipo de empleo
 # Author: Daniel Sanchez
-# Purpose: Barras horizontales con el porcentaje de los empleos creados en un
-#   año (diciembre contra diciembre) que le corresponde a cada tipo de empleo.
-#   Para otro año, se cambia anio_grafico (por ejemplo, 2026 cuando el INEC
-#   publique diciembre de 2026).
+# Purpose: Barras horizontales divergentes con el cambio en el número de
+#   empleos de cada tipo de empleo entre dos diciembres. Las ganancias van
+#   en azul a la derecha y las pérdidas en rojo a la izquierda, para que se
+#   vea a la vez el empleo formal creado y el informal perdido. Para otro
+#   año, se cambia anio_grafico (por ejemplo, 2026 cuando el INEC publique
+#   diciembre de 2026).
 # Inputs:  data/intermediate/enemdu_empleo_sector_creacion.rds
 # Outputs: outputs/graphs/grafico5.png, outputs/graphs/grafico5.svg
 # ============================================================
@@ -14,6 +16,7 @@
 library(dplyr)
 library(forcats)
 library(ggplot2)
+library(stringr)
 
 source("code/functions/tema.R")
 
@@ -25,28 +28,55 @@ empleo_creado <- readRDS("data/intermediate/enemdu_empleo_sector_creacion.rds")
 
 # 2. Prepare data ----
 
-# Los sectores van de mayor a menor porcentaje, de arriba hacia abajo.
+# El cambio va en miles de personas. Los tipos de empleo van del que más
+# ganó (arriba) al que más perdió (abajo); la etiqueta queda fuera de la
+# barra, del lado hacia donde crece.
 
 grafico5_datos <- empleo_creado |>
   filter(anio == anio_grafico) |>
   mutate(
-    valor = 100 * participacion_creacion,
+    valor = cambio_empleo / 1000,
     sector = fct_reorder(sector, valor),
-    etiqueta = porcentaje_es(valor, accuracy = 1)
+    signo = if_else(valor >= 0, "gana", "pierde"),
+    etiqueta = str_c(
+      if_else(valor >= 0, "+", "−"),
+      numero_es(abs(valor), accuracy = 1),
+      " mil"
+    ),
+    ajuste = if_else(valor >= 0, -0.15, 1.15)
   )
+
+colores_signo <- c(gana = color_barra, pierde = color_acento)
 
 # 3. Plot ----
 
 grafico5 <- ggplot(grafico5_datos, aes(x = valor, y = sector)) +
-  geom_col(fill = color_barra, width = 0.65) +
-  geom_text(aes(label = etiqueta), hjust = -0.15, size = 4.2, colour = "grey20") +
+  geom_col(aes(fill = signo), width = 0.65) +
+  geom_vline(xintercept = 0, colour = "grey40", linewidth = 0.5) +
+  geom_text(
+    aes(label = etiqueta, hjust = ajuste),
+    size = 4.2,
+    colour = "grey20"
+  ) +
+  scale_fill_manual(values = colores_signo) +
   scale_x_continuous(
-    limits = c(0, 105),
-    breaks = seq(0, 100, 25),
+    limits = c(-500, 420),
+    breaks = seq(-400, 400, 200),
+    labels = \(x) str_replace(numero_es(x, accuracy = 1), "^-", "−"),
     expand = c(0, 0)
   ) +
-  labs(x = "Porcentaje de los empleos creados (%)", y = NULL) +
-  theme_grafico()
+  labs(
+    x = str_c(
+      "Cambio en el empleo, dic. ", anio_grafico - 1,
+      " a dic. ", anio_grafico, " (miles de personas)"
+    ),
+    y = NULL
+  ) +
+  theme_grafico() +
+  theme(
+    axis.line.y = element_blank(),
+    axis.ticks.y = element_blank()
+  )
 
 # 4. Write outputs ----
 
