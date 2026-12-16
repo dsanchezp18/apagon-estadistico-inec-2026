@@ -47,6 +47,7 @@ cronología, compiladas a mano.
 | Convocatorias de *Trabaja con nosotros* (gráfico retirado) | INEC | 2026 | Manual: copia de la página y recuentos en `data/raw/` | `code/analysis/02_plot_grafico2_convocatorias.R` |
 | Censo de Población y Vivienda 2010 y 2022 | INEC | 2010 y 2022 | Manual: cifras compiladas en `data/raw/grafico3_censos.csv` | `code/analysis/03_plot_grafico3_censos.R` |
 | Contratos, actas, términos de referencia y ayudas memoria de la transición ENEMDU-ENCIET | INEC y Banco Mundial | 2024-2026 | Manual: fechas compiladas en `data/raw/grafico4_cronologia.csv` | `code/analysis/04_plot_grafico4_cronologia.R` |
+| Tabulados del mercado laboral de junio a octubre de 2026 (gráfico 6, pendiente: se esperaba el 22 de diciembre de 2026) | INEC | 2026 | Archivo del INEC, se guarda en `data/raw/` al publicarse (`202610_Tabulados_Mercado_Laboral_EXCEL.xlsx`, o el nombre real) | `code/cleaning/02_clean_enemdu_oct_2026.R` y `code/analysis/07_plot_grafico6_enemdu_oct_2026.R` |
 | Calendario de operaciones 2026 y boletín del REESS de mayo de 2026 | INEC | 2026 | Copias guardadas el 2026-10-07 | No las lee el código |
 
 `data/raw/` se versiona porque no hay forma de volver a descargar estos datos:
