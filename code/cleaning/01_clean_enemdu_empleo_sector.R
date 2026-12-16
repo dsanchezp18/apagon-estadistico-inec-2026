@@ -1,10 +1,11 @@
 # ============================================================
 # Limpieza del empleo por sector (ENEMDU, tabulados del INEC)
 # Author: Daniel Sanchez
-# Purpose: Calcular, para cada diciembre, cuántos empleos creó o perdió cada
-#   tipo de empleo (formal, informal, servicio doméstico, no clasificado) y
-#   qué porcentaje de los empleos creados le corresponde. Cuando el INEC
-#   publique un tabulado nuevo, se copia a data/raw/ y se cambia input_path.
+# Purpose: Calcular, para cada mes publicado, cuántos empleos ganó o perdió
+#   cada tipo de empleo (formal, informal, servicio doméstico, no
+#   clasificado) frente al mismo mes del año anterior, en personas y en
+#   porcentaje. Cuando el INEC publique un tabulado nuevo, se copia a
+#   data/raw/ y se cambia input_path.
 # Inputs:  data/raw/202603_Tabulados_Mercado_Laboral_EXCEL.xlsx
 #   (hojas "1. Poblaciones" y "4. Sectorización del Empleo")
 # Outputs: data/intermediate/enemdu_empleo_sector_creacion.rds
@@ -21,6 +22,11 @@ library(tidyr)
 input_path <- "data/raw/202603_Tabulados_Mercado_Laboral_EXCEL.xlsx"
 
 dir.create("data/intermediate", recursive = TRUE, showWarnings = FALSE)
+
+meses_inec <- c(
+  "ene", "feb", "mar", "abr", "may", "jun",
+  "jul", "ago", "sep", "oct", "nov", "dic"
+)
 
 # 1. Read inputs ----
 
@@ -48,8 +54,9 @@ sector_raw <- suppressMessages(read_xlsx(
 
 # 2. Prepare data ----
 
-# El INEC guarda algunos encabezados como fecha de Excel (por ejemplo, 42430)
-# y otros como texto ("dic-25"). Ambos se convierten a un año de diciembre.
+# El INEC escribe los periodos como texto ("may-25") o, en los años viejos de
+# la hoja 4, como fecha de Excel (por ejemplo, 42430). Ambos se convierten al
+# primer día del mes.
 
 encabezados <- tibble(
   col = 3:ncol(sector_raw),
@@ -57,20 +64,25 @@ encabezados <- tibble(
 ) |>
   mutate(
     serial = suppressWarnings(as.numeric(periodo)),
-    fecha = as.Date(serial, origin = "1899-12-30"),
-    anio = case_when(
-      str_detect(periodo, "^dic-[0-9]{2}$") ~
+    mes_texto = match(str_sub(periodo, 1, 3), meses_inec),
+    fecha = case_when(
+      !is.na(serial) ~ floor_date(as.Date(serial, origin = "1899-12-30"), "month"),
+      !is.na(mes_texto) ~ make_date(
         2000L + as.integer(str_sub(periodo, 5, 6)),
-      month(fecha) == 12 ~ year(fecha)
+        mes_texto
+      )
     )
   ) |>
-  filter(!is.na(anio)) |>
-  select(col, anio)
+  filter(!is.na(fecha)) |>
+  select(col, fecha)
 
 empleo_total <- total_raw |>
-  filter(indicador == "Empleo", str_detect(periodo, "^dic-[0-9]{2}$")) |>
+  filter(indicador == "Empleo", str_detect(periodo, "^[a-z]{3}-[0-9]{2}$")) |>
   transmute(
-    anio = 2000L + as.integer(str_sub(periodo, 5, 6)),
+    fecha = make_date(
+      2000L + as.integer(str_sub(periodo, 5, 6)),
+      match(str_sub(periodo, 1, 3), meses_inec)
+    ),
     empleo_total = as.numeric(total)
   )
 
@@ -83,7 +95,7 @@ nombres_sector <- tibble(
 )
 
 # El empleo de cada sector es su participación por el empleo total del mismo
-# diciembre. Un guion en la hoja significa que ese periodo no tiene dato.
+# mes. Un guion en la hoja significa que ese periodo no tiene dato.
 
 empleo_sector <- sector_raw |>
   slice(2:5) |>
@@ -95,37 +107,42 @@ empleo_sector <- sector_raw |>
     values_to = "participacion_empleo"
   ) |>
   left_join(encabezados, by = join_by(col)) |>
-  left_join(empleo_total, by = join_by(anio)) |>
+  inner_join(empleo_total, by = join_by(fecha)) |>
   left_join(nombres_sector, by = join_by(sector_inec)) |>
   mutate(
     empleo = as.numeric(na_if(participacion_empleo, "-")) * empleo_total
-  )
+  ) |>
+  select(fecha, sector, empleo, empleo_total)
 
 # 3. Calculate estimates ----
 
-# Cambio de diciembre contra diciembre. El aporte al crecimiento se mide en
-# puntos del empleo total del diciembre anterior, así que los cuatro aportes
-# suman el crecimiento total. La participación en los empleos creados reparte
-# 100 % entre los sectores que ganaron empleo en el año; los que perdieron
-# empleo quedan en 0.
+# Cada mes se compara con el mismo mes del año anterior. El cambio porcentual
+# es el de cada tipo de empleo frente a su propio nivel; el aporte se mide en
+# puntos del empleo total del año anterior, así que los cuatro aportes suman
+# el crecimiento del empleo total.
+
+empleo_anterior <- empleo_sector |>
+  transmute(
+    fecha = fecha + years(1),
+    sector,
+    empleo_anterior = empleo,
+    empleo_total_anterior = empleo_total
+  )
 
 empleo_creado <- empleo_sector |>
-  arrange(sector, anio) |>
+  inner_join(empleo_anterior, by = join_by(fecha, sector)) |>
   mutate(
-    cambio_empleo = empleo - lag(empleo),
-    aporte_pp = 100 * cambio_empleo / lag(empleo_total),
-    .by = sector
+    cambio_empleo = empleo - empleo_anterior,
+    cambio_pct = 100 * cambio_empleo / empleo_anterior,
+    aporte_pp = 100 * cambio_empleo / empleo_total_anterior,
+    cambio_total = sum(cambio_empleo),
+    crecimiento_total_pct = sum(aporte_pp),
+    .by = fecha
   ) |>
-  mutate(
-    empleo_creado = pmax(cambio_empleo, 0),
-    participacion_creacion = empleo_creado / sum(empleo_creado),
-    crecimiento_total_pp = sum(aporte_pp),
-    .by = anio
-  ) |>
-  filter(!is.na(cambio_empleo)) |>
+  arrange(fecha, sector) |>
   select(
-    anio, sector, empleo, cambio_empleo, aporte_pp,
-    participacion_creacion, crecimiento_total_pp
+    fecha, sector, empleo_anterior, empleo, cambio_empleo, cambio_pct,
+    aporte_pp, cambio_total, crecimiento_total_pct
   )
 
 # 4. Write outputs ----

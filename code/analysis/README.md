@@ -10,7 +10,7 @@ Un script por gráfico del artículo.
 - `02_plot_grafico2_convocatorias.R`: convocatorias del INEC (gráfico retirado; archivo histórico).
 - `03_plot_grafico3_censos.R`: indicadores de los censos de 2010 y 2022.
 - `04_plot_grafico4_cronologia.R`: línea de tiempo de la transición ENEMDU-ENCIET.
-- `06_plot_grafico5_empleo_creado.R`: cambio en el número de empleos por tipo de empleo entre dos diciembres (ganancias y pérdidas). Para otro año, cambia `anio_grafico`.
+- `06_plot_grafico5_empleo_creado.R`: aporte de cada tipo de empleo al crecimiento del empleo entre un mes y el mismo mes del año anterior (ganancias y pérdidas). Para otro periodo, cambia `mes_grafico`.
 
 ## Convención de nombres
 

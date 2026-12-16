@@ -79,12 +79,15 @@ conservó la versión publicada en `outputs/graphs/`.
   vivienda, censos de 2010 y 2022.
 - `outputs/graphs/grafico4.png` y `.svg`: línea de tiempo de la transición de
   la ENEMDU a la ENCIET.
-- `outputs/graphs/grafico5.png` y `.svg`: cambio en el número de empleos por
-  tipo de empleo, de diciembre a diciembre (2024 a 2025 con los datos
-  actuales), en miles de personas: ganancias en azul y pérdidas en rojo. Para 2026, copia el
-  tabulado nuevo del INEC a `data/raw/`, cambia `input_path` en el script de
-  limpieza y `anio_grafico` en el del gráfico. No está en el artículo
-  publicado.
+- `outputs/graphs/grafico5.png` y `.svg`: aporte de cada tipo de empleo al
+  crecimiento del empleo total entre mayo de un año y mayo del siguiente, en
+  puntos porcentuales, con el cambio en miles de personas en la etiqueta:
+  ganancias en azul y pérdidas en rojo. Los aportes suman el crecimiento
+  total. El tabulado guardado llega a marzo de 2026, así que el gráfico sale
+  con mayo de 2024 a mayo de 2025. Para mayo de 2025 a mayo de 2026, copia el
+  tabulado de mayo de 2026 del INEC a `data/raw/`, cambia `input_path` en el
+  script de limpieza y `mes_grafico` a `2026-05-01` en el del gráfico. No está
+  en el artículo publicado.
 - `outputs/tables/session_info.txt`: registro de la corrida.
 - `article/images/grafico1.png`, `grafico3.png` y `grafico4.png`: copias de
   las figuras publicadas (el pipeline no las copia).
