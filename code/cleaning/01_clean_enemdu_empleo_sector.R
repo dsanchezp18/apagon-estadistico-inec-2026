@@ -6,7 +6,7 @@
 #   clasificado) frente al mismo mes del año anterior, en personas y en
 #   porcentaje. Cuando el INEC publique un tabulado nuevo, se copia a
 #   data/raw/ y se cambia input_path.
-# Inputs:  data/raw/202603_Tabulados_Mercado_Laboral_EXCEL.xlsx
+# Inputs:  data/raw/202605_Tabulados_Mercado_Laboral_EXCEL.xlsx
 #   (hojas "1. Poblaciones" y "4. Sectorización del Empleo")
 # Outputs: data/intermediate/enemdu_empleo_sector_creacion.rds
 # ============================================================
@@ -19,7 +19,7 @@ library(readxl)
 library(stringr)
 library(tidyr)
 
-input_path <- "data/raw/202603_Tabulados_Mercado_Laboral_EXCEL.xlsx"
+input_path <- "data/raw/202605_Tabulados_Mercado_Laboral_EXCEL.xlsx"
 
 dir.create("data/intermediate", recursive = TRUE, showWarnings = FALSE)
 

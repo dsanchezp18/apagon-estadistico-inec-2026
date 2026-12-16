@@ -23,7 +23,7 @@ library(stringr)
 
 source("code/functions/tema.R")
 
-mes_grafico <- ymd("2025-05-01")
+mes_grafico <- ymd("2026-05-01")
 
 meses_completos <- c(
   "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
@@ -74,7 +74,7 @@ grafico5 <- ggplot(grafico5_datos, aes(x = valor, y = sector)) +
   ) +
   scale_fill_manual(values = colores_signo) +
   scale_x_continuous(
-    limits = c(-4.5, 7),
+    limits = c(-5.5, 6.5),
     breaks = seq(-4, 6, 2),
     labels = \(x) str_replace(numero_es(x, accuracy = 1), "^-", "−"),
     expand = c(0, 0)
