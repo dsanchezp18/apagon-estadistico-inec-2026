@@ -1,5 +1,0 @@
-# Los microdatos de la ENEMDU pesan unos 130 MB; 00_download_inec.R los
-# vuelve a bajar. El tabulado sí se versiona.
-data/raw/enemdu_persona_*.csv
-data/intermediate/*.rds
-data/final/*.rds
