@@ -3,8 +3,10 @@
 # Author: Daniel Sanchez
 # Purpose: Serie mensual nacional de la tasa de desempleo. El tramo de
 #   junio a noviembre de 2026, que el INEC publicó de golpe el 20 de
-#   diciembre de 2026, va sombreado.
-# Inputs:  data/intermediate/enemdu_tasas_mensuales.rds
+#   diciembre de 2026, va sombreado. Los meses de 2026 llevan su intervalo
+#   de confianza de 95 %, estimado con el diseño muestral.
+# Inputs:  data/intermediate/enemdu_tasas_mensuales.rds,
+#   data/final/intervalos_2026.rds
 # Outputs: outputs/graphs/grafico1.png, outputs/graphs/grafico1.svg
 # ============================================================
 
@@ -24,6 +26,7 @@ fin_hueco <- ymd("2026-11-01")
 # 1. Read inputs ----
 
 tasas_mensuales <- readRDS("data/intermediate/enemdu_tasas_mensuales.rds")
+intervalos_2026 <- readRDS("data/final/intervalos_2026.rds")
 
 # 2. Prepare data ----
 
@@ -35,6 +38,9 @@ grafico1_datos <- tasas_mensuales |>
     nuevo = fecha >= inicio_hueco,
     etiqueta = if_else(fecha == fin_hueco, porcentaje_es(valor), NA_character_)
   )
+
+intervalos_desempleo <- intervalos_2026 |>
+  filter(tasa == "Desempleo")
 
 # El sombreado cubre medio mes antes de junio y medio mes después de
 # noviembre, para que los puntos de los extremos queden adentro.
@@ -57,6 +63,13 @@ grafico1 <- ggplot(grafico1_datos, aes(x = fecha, y = valor)) +
     aes(xmin = inicio, xmax = fin, ymin = -Inf, ymax = Inf),
     inherit.aes = FALSE,
     fill = "grey90"
+  ) +
+  geom_errorbar(
+    data = intervalos_desempleo,
+    aes(ymin = inferior, ymax = superior),
+    width = 10,
+    linewidth = 0.4,
+    colour = color_gris
   ) +
   geom_line(colour = color_barra, linewidth = 0.8) +
   geom_point(aes(colour = nuevo), size = 2.4) +
@@ -88,8 +101,8 @@ grafico1 <- ggplot(grafico1_datos, aes(x = fecha, y = valor)) +
     labels = \(x) {
       format(x, decimal.mark = ",", trim = TRUE, drop0trailing = TRUE)
     },
-    limits = c(2.4, 4.4),
-    breaks = seq(2.5, 4, by = 0.5)
+    limits = c(1.8, 4.4),
+    breaks = seq(2, 4, by = 0.5)
   ) +
   coord_cartesian(clip = "off") +
   labs(x = NULL, y = "Tasa de desempleo (%)") +

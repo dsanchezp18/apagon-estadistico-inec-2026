@@ -16,8 +16,8 @@ source("MASTER.R")
 
 | Carpeta | Qué guarda |
 |---|---|
-| `code/cleaning/` | `00_download_inec.R` (descarga), `01_clean_enemdu_tabulados.R` (tasas y empleo por sector), `02_clean_enemdu_microdatos.R` (ocupados con ingreso y diseño muestral) |
-| `code/analysis/` | Gráfico 1 (desempleo y empleo adecuado), gráfico 2 (empleo por sector), estimación de ingresos con `srvyr` , gráfico 3 (ocupados bajo el SBU), descomposición del salto de noviembre y gráfico 4 (ocupados por tramo de ingreso) |
+| `code/cleaning/` | `00_download_inec.R` (descarga), `01_clean_enemdu_tabulados.R` (tasas y empleo por sector), `02_clean_enemdu_microdatos.R` (ocupados con ingreso y diseño muestral), `03_clean_enemdu_pea.R` (PEA con condición de actividad, categoría, rama y provincia) |
+| `code/analysis/` | Intervalos de confianza de 2026 (`00_estimate_intervalos_2026.R`), gráfico 1 (desempleo), gráfico 2 (empleo por sector), estimación de ingresos con `srvyr` , gráfico 3 (ocupados bajo el SBU), descomposición del salto de noviembre, gráfico 4 (ocupados por tramo de ingreso), gráfico 5 (empleo adecuado de 2026 frente a 2021 a 2025) y detalle del salto de noviembre (`08_estimate_salto_detalle.R`: categoría, rama, pesos provinciales fijos, errores estándar y trimestres móviles) |
 | `data/raw/` | El tabulado de noviembre de 2026 (versionado) y los CSV de microdatos (no versionados: pesan unos 130 MB y `00_download_inec.R` los vuelve a bajar) |
 | `data/intermediate/`, `data/final/` | Bases `.rds` que produce el pipeline (no versionadas) |
 | `outputs/graphs/` | `grafico1` a `grafico5`, en `.png` y `.svg` |
