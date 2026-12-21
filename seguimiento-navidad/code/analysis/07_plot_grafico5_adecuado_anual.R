@@ -5,8 +5,7 @@
 #   eje horizontal. 2026 (enero a noviembre) va en línea continua y los años
 #   2021 a 2025 en líneas punteadas, para ver si noviembre de 2026 se sale de
 #   lo que suele pasar en ese mes. La serie mensual empieza en 2021. El área
-#   gris marca junio a noviembre, los meses que el INEC publicó el 20 de
-#   diciembre de 2026. Los meses de 2026 llevan su intervalo de confianza
+#   gris marca octubre y noviembre, los meses del salto. Los meses de 2026 llevan su intervalo de confianza
 #   de 95 %, estimado con el diseño muestral.
 # Inputs:  data/intermediate/enemdu_tasas_mensuales.rds,
 #   data/final/intervalos_2026.rds
@@ -23,7 +22,7 @@ source("../code/functions/tema.R")
 
 anio_actual <- 2026
 anios_previos <- 2021:2025
-inicio_hueco <- 6
+inicio_hueco <- 10
 fin_hueco <- 11
 
 # 1. Read inputs ----
@@ -75,7 +74,8 @@ grafico5 <- ggplot(mapping = aes(x = mes, y = valor)) +
     "text",
     x = (inicio_hueco + fin_hueco) / 2,
     y = Inf,
-    label = "Publicados el 20 de diciembre",
+    label = "Octubre y\nnoviembre",
+    lineheight = 0.9,
     vjust = 1.5,
     size = 3.6,
     colour = "grey30"
