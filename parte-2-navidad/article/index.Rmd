@@ -2,8 +2,8 @@
 title: 'El INEC nos dejó en visto seis meses y volvió para Navidad: ¿regalo o carbón?'
 short_title: Navidad con datos
 date: '2026-12-21'
-slug: navidad-con-datos
-url: https://elquantificador.org/post/economia/2026-12-21-navidad-con-datos/
+slug: inec-regalo-o-carbon
+url: https://elquantificador.org/post/economia/2026-12-21-inec-regalo-o-carbon/
 authors:
 - Daniel Sánchez Pazmiño
 categories:
@@ -38,7 +38,7 @@ El gráfico 1 pone cada año desde 2021 en el mismo calendario, y muestra que un
 
 ![Gráfico 1: tasa de empleo adecuado por mes, 2026 en rojo frente a 2021 a 2025 en líneas punteadas](images/grafico1.png)
 
-*Fuente: INEC, ENEMDU, tabulados de mercado laboral de noviembre de 2026. Nota: tiene empleo adecuado quien gana al menos el salario básico y trabaja 40 horas o más, o menos sin querer trabajar más; la tasa es sobre la población económicamente activa. En gris, octubre y noviembre. El eje vertical no empieza en cero.*
+*Fuente: INEC, ENEMDU, tabulados de mercado laboral de noviembre de 2026. Nota: tiene empleo adecuado quien gana al menos el salario básico y trabaja 40 horas o más, o menos sin querer trabajar más; la tasa es sobre la población económicamente activa. El eje vertical no empieza en cero.*
 
 # ¿¡Medio millón de personas más con empleo adecuado en un solo mes!?
 
@@ -73,9 +73,9 @@ Entre octubre y noviembre de 2026, los ocupados que ganan menos que el salario b
 
 *Gráfico 3: Cambio de octubre a noviembre en las personas con empleo adecuado por categoría de ocupación, nacional, 2021 a 2026 (miles de personas)*
 
-![Gráfico 3: cambio de octubre a noviembre en el empleo adecuado por categoría de ocupación, 2021 a 2025 en gris y 2026 en rojo](images/grafico3.png)
+![Gráfico 3: cambio de octubre a noviembre en el empleo adecuado por categoría de ocupación, 2021 a 2025 en gris y 2026 en azul](images/grafico3.png)
 
-*Fuente: INEC, ENEMDU, microdatos de octubre y noviembre de 2021 a 2026. Cálculos propios con el factor de expansión. Nota: cada punto es el cambio de un año, de octubre a noviembre. La categoría es la del trabajo principal. La categoría de empleado tercerizado solo existe desde 2025 y se deja fuera.*
+*Fuente: INEC, ENEMDU, microdatos de octubre y noviembre de 2021 a 2026. Cálculos propios con el factor de expansión. Nota: cada punto gris es el cambio de octubre a noviembre de un año entre 2021 y 2025, y la barra gris va del menor al mayor; el punto azul es 2026. La categoría es la del trabajo principal. La categoría de empleado tercerizado solo existe desde 2025 y se deja fuera.*
 
 En los empleados privados, los jornaleros, la construcción, el alojamiento y comidas y el transporte, el cambio de 2026 queda fuera de todo lo visto en los cinco años anteriores. Los jornaleros con empleo adecuado nunca habían subido más de 77.000 de octubre a noviembre, y en 2026 subieron 162.000. La construcción nunca había sumado más de 43.000, y en 2026 sumó 125.000. En cambio, el empleo de gobierno se comporta como siempre: su empleo adecuado suele bajar en noviembre.
 
@@ -97,7 +97,7 @@ El gráfico 4 pone las tres formas de comparar una al lado de la otra. Cada barr
 
 ![Gráfico 4: cambio de la tasa de empleo adecuado con su intervalo de 95 %, en tres comparaciones](images/grafico4.png)
 
-*Fuente: INEC, ENEMDU, microdatos de octubre y noviembre de 2025 y 2026. Cálculos propios con el método de errores y la prueba de significancia del INEC. Nota: cada punto es el cambio de la tasa y cada barra, su intervalo de 95 %. Si la barra toca la línea punteada del cero, el cambio no es significativo; en rojo, el único que sí lo es. El trimestre móvil junta septiembre, octubre y noviembre de cada año.*
+*Fuente: INEC, ENEMDU, microdatos de octubre y noviembre de 2025 y 2026. Cálculos propios con el método de errores y la prueba de significancia del INEC. Nota: cada barra es el cambio de la tasa y la línea negra, su intervalo de 95 %. Si el intervalo cruza el cero, el cambio no es significativo; en rojo, el único que sí lo es. El trimestre móvil junta septiembre, octubre y noviembre de cada año.*
 
 ¿Por qué los márgenes son tan grandes? Cada mes la encuesta entrevista a unas 14.000 personas que trabajan o buscan trabajo. Eso alcanza para dar cifras por provincia cuando se junta el año, pero cada cifra nacional de un solo mes queda con un margen de unos tres puntos y medio hacia arriba o hacia abajo.[^6]
 
@@ -123,7 +123,7 @@ El 20 de diciembre, el INEC por fin publicó la base de junio, pero no la tasa d
 
 ![Gráfico 5: pobreza y pobreza extrema por ingresos, nacional, por semestre de junio de 2021 a junio de 2026, con intervalos de confianza al 95 %](images/grafico5.png)
 
-*Fuente: INEC, tabulados de pobreza y microdatos de la ENEMDU de junio de 2026. Elaboración propia. Nota: junio de 2026 (punto hueco) es un cálculo propio con el método del INEC, no una cifra oficial. Las barras verticales son intervalos de confianza al 95 %: los que publica el INEC y, para junio de 2026, el calculado con el diseño de la encuesta.*
+*Fuente: INEC, tabulados de pobreza y microdatos de la ENEMDU de junio de 2026. Elaboración propia. Nota: junio de 2026, a la derecha de la línea punteada vertical, es un cálculo propio con el método del INEC, no una cifra oficial. Las líneas punteadas grises son los límites del intervalo de confianza al 95 %: los que publica el INEC y, para junio de 2026, el calculado con el diseño de la encuesta.*
 
 Frente a diciembre de 2025, la pobreza subió 1,3 puntos y la pobreza extrema, 1,5. Ninguno de los dos aumentos es estadísticamente significativo, así que no se puede afirmar que la pobreza creció. Con la misma vara, tampoco se puede afirmar que la de diciembre de 2025 fue la más baja desde 2007: desde 2021, los intervalos de confianza son tan anchos que ese 21,4 % no se distingue del 28,0 % de diciembre de 2024 ni del 21,5 % de diciembre de 2017. Lo que sí muestran los datos es que, en el primer semestre de 2026, la pobreza dejó de bajar.
 
