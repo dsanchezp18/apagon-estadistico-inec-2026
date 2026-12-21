@@ -4,7 +4,9 @@
 # Purpose: Tasa nacional de empleo adecuado de cada mes, con el mes en el
 #   eje horizontal. 2026 (enero a noviembre) va en línea continua y los años
 #   2021 a 2025 en líneas punteadas, para ver si noviembre de 2026 se sale de
-#   lo que suele pasar en ese mes. La serie mensual empieza en 2021.
+#   lo que suele pasar en ese mes. La serie mensual empieza en 2021. El área
+#   gris marca junio a noviembre, los meses que el INEC publicó el 20 de
+#   diciembre de 2026.
 # Inputs:  data/intermediate/enemdu_tasas_mensuales.rds
 # Outputs: outputs/graphs/grafico5.png, outputs/graphs/grafico5.svg
 # ============================================================
@@ -19,6 +21,8 @@ source("../code/functions/tema.R")
 
 anio_actual <- 2026
 anios_previos <- 2021:2025
+inicio_hueco <- 6
+fin_hueco <- 11
 
 # 1. Read inputs ----
 
@@ -48,6 +52,23 @@ etiquetas_previos <- adecuado_previos |>
 # 3. Plot ----
 
 grafico5 <- ggplot(mapping = aes(x = mes, y = valor)) +
+  annotate(
+    "rect",
+    xmin = inicio_hueco - 0.5,
+    xmax = fin_hueco + 0.5,
+    ymin = -Inf,
+    ymax = Inf,
+    fill = "grey90"
+  ) +
+  annotate(
+    "text",
+    x = (inicio_hueco + fin_hueco) / 2,
+    y = Inf,
+    label = "Publicados el 20 de diciembre",
+    vjust = 1.5,
+    size = 3.6,
+    colour = "grey30"
+  ) +
   geom_line(
     data = adecuado_previos,
     aes(group = anio),
