@@ -77,9 +77,9 @@ El quinto paquete vino vacío. La pobreza por ingresos del primer semestre se ca
 
 Los datos para calcularla existen. Lo que falta es la cifra oficial, con la línea de pobreza actualizada y el método del INEC, que es la que el país usa para comparar y la que debería haber salido en julio.
 
-# El registro de empleo formal sigue en abril
+# El registro de empleo formal sigue en mayo
 
-El sexto regalo tampoco llegó. El Registro de Empleo en la Seguridad Social (REESS), que cuenta los empleos afiliados al IESS, sería el mejor contraste para el estancamiento del empleo formal que muestra la encuesta. Su última publicación es la de abril de 2026, que salió el 29 de julio [@inec2026reess].
+El sexto regalo tampoco llegó. El Registro de Empleo en la Seguridad Social (REESS), que cuenta los empleos afiliados al IESS, sería el mejor contraste para el estancamiento del empleo formal que muestra la encuesta. Su último dato es el de mayo de 2026 [@inec2026reess].
 
 # Lo que no sabíamos el 29 de noviembre
 
@@ -94,7 +94,7 @@ Era información pública, y el país votó sin ella.
 
 # Lo que sigue debajo del árbol
 
-Quedan cosas por abrir. Falta la pobreza y la desigualdad de junio de 2026. Falta el REESS desde mayo. Y falta una explicación oficial del atraso: en los documentos publicados el 20 de diciembre no encontré una nota técnica que explique por qué seis meses de una encuesta que no cambió de método salieron juntos.
+Quedan cosas por abrir. Falta la pobreza y la desigualdad de junio de 2026. Falta el REESS desde junio. Y falta una explicación oficial del atraso: en los documentos publicados el 20 de diciembre no encontré una nota técnica que explique por qué seis meses de una encuesta que no cambió de método salieron juntos.
 
 Noviembre también necesita una explicación. Los saltos del empleo adecuado, del ingreso y de la informalidad son grandes para un solo mes, y la encuesta mensual tiene una muestra pequeña. Las próximas cifras, las de diciembre, dirán si noviembre fue un cambio o un mes atípico.
 
