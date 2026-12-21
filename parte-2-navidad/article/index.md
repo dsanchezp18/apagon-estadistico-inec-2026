@@ -15,7 +15,7 @@ tags:
 description: El INEC volvió el 20 de diciembre con seis meses de cifras de empleo, un salto del empleo adecuado en noviembre que nadie explica y ninguna palabra sobre el atraso ni sobre el marco muestral que dejó a medio camino.
 draft: false
 thumbnail: images/thumbnail.png
-doc_id: QNT-63FD-D730-344F
+doc_id: QNT-EDAB-30B4-F06E
 edition: Julio-Diciembre 2026
 ---
 
@@ -84,7 +84,7 @@ En los empleados privados, los jornaleros, la construcción, el alojamiento y co
 
 ¿Son empleos formales, con afiliación al IESS? Solo en parte. La ENEMDU le pregunta a cada persona si está afiliada o cubierta por algún seguro. De las 487.000 personas más con empleo adecuado en noviembre, 210.000 dicen tener el seguro general o el voluntario del IESS, y 277.000 no: 237.000 no tienen ningún seguro del IESS y 40.000 tienen el seguro campesino. Lo más raro está entre quienes no tienen IESS: de 2021 a 2025, su empleo adecuado se movió de octubre a noviembre entre 130.000 personas menos y 48.000 más, y en 2026 subió 237.000.[^iess]
 
-La encuesta tampoco cuadra con los registros del IESS. Según la ENEMDU, entre octubre y noviembre de 2026 hubo 164.000 personas más con trabajo y con el seguro general o voluntario del IESS. El [visor de afiliados activos del IESS](https://www.iess.gob.ec/visor-afiliados-activos/), que cuenta a los afiliados a esos dos seguros, no muestra ese aumento: en octubre tenía 3.618.373 y en noviembre, 3.617.751, es decir, 622 menos. Los afiliados no vienen cayendo, porque en el último año subieron 2,4 %. Pero de octubre a noviembre no se movieron, mientras la encuesta dice que aumentaron en 164.000.
+La encuesta tampoco cuadra con los registros del IESS. Según la ENEMDU, entre octubre y noviembre de 2026 hubo 164.000 personas más con trabajo y con el seguro general o voluntario del IESS. El [visor de afiliados activos del IESS](https://www.iess.gob.ec/visor-afiliados-activos/), que cuenta a los afiliados a esos dos seguros, no muestra ese aumento: en octubre tenía 3.618.373 y en noviembre, 3.617.751, es decir, 622 menos. Los afiliados no vienen cayendo, porque en el último año subieron 2,4 %. Pero de octubre a noviembre no se movieron, mientras la encuesta dice que aumentaron en 164.000. La ENEMDU mensual es volátil y puede moverse de un mes a otro según los hogares que le tocan, pero la diferencia es grande.
 
 En resumen, el salto se concentra en asalariados privados, jornaleros y construcción, y no se parece a ningún paso de octubre a noviembre de los cinco años anteriores. Nada de lo que publicó el INEC lo explica.
 
