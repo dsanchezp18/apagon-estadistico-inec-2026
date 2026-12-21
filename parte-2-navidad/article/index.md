@@ -15,6 +15,7 @@ tags:
 description: El INEC volvió el 20 de diciembre con seis meses de cifras de empleo, un salto del empleo adecuado en noviembre que nadie explica y ninguna palabra sobre el atraso ni sobre el marco muestral que dejó a medio camino.
 draft: false
 thumbnail: images/thumbnail.png
+doc_id: QNT-9798-1899-1EDD
 edition: Julio-Diciembre 2026
 ---
 
@@ -77,7 +78,7 @@ Entre octubre y noviembre de 2026, los ocupados que ganan menos que el salario b
 
 ![Gráfico 3: cambio de octubre a noviembre en el empleo adecuado por categoría de ocupación, 2021 a 2025 en gris y 2026 en azul](images/grafico3.png)
 
-*Fuente: INEC, ENEMDU, microdatos de octubre y noviembre de 2021 a 2026. Cálculos propios con el factor de expansión. Nota: cada punto gris es el cambio de octubre a noviembre de un año entre 2021 y 2025, y la barra gris va del menor al mayor; el punto azul es 2026. La categoría es la del trabajo principal. La categoría de empleado tercerizado solo existe desde 2025 y se deja fuera.*
+*Fuente: INEC, ENEMDU, microdatos de octubre y noviembre de 2021 a 2026. Cálculos propios con el factor de expansión. Nota: cada punto es el cambio de un año, de octubre a noviembre. La categoría es la del trabajo principal. La categoría de empleado tercerizado solo existe desde 2025 y se deja fuera.*
 
 En los empleados privados, los jornaleros, la construcción, el alojamiento y comidas y el transporte, el cambio de 2026 queda fuera de todo lo visto en los cinco años anteriores. Los jornaleros con empleo adecuado nunca habían subido más de 77.000 de octubre a noviembre, y en 2026 subieron 162.000. La construcción nunca había sumado más de 43.000, y en 2026 sumó 125.000. En cambio, el empleo de gobierno se comporta como siempre: su empleo adecuado suele bajar en noviembre.
 
@@ -99,7 +100,7 @@ El gráfico 4 pone las tres formas de comparar una al lado de la otra. Cada barr
 
 ![Gráfico 4: cambio de la tasa de empleo adecuado con su intervalo de 95 %, en tres comparaciones](images/grafico4.png)
 
-*Fuente: INEC, ENEMDU, microdatos de octubre y noviembre de 2025 y 2026. Cálculos propios con el método de errores y la prueba de significancia del INEC. Nota: cada barra es el cambio de la tasa y la línea negra, su intervalo de 95 %. Si el intervalo cruza el cero, el cambio no es significativo; en rojo, el único que sí lo es. El trimestre móvil junta septiembre, octubre y noviembre de cada año.*
+*Fuente: INEC, ENEMDU, microdatos de octubre y noviembre de 2025 y 2026. Cálculos propios con el método de errores y la prueba de significancia del INEC. Nota: cada punto es el cambio de la tasa y cada barra, su intervalo de 95 %. Si la barra toca la línea punteada del cero, el cambio no es significativo; en rojo, el único que sí lo es. El trimestre móvil junta septiembre, octubre y noviembre de cada año.*
 
 ¿Por qué los márgenes son tan grandes? Cada mes la encuesta entrevista a unas 14.000 personas que trabajan o buscan trabajo. Eso alcanza para dar cifras por provincia cuando se junta el año, pero cada cifra nacional de un solo mes queda con un margen de unos tres puntos y medio hacia arriba o hacia abajo.[^6]
 
@@ -161,6 +162,8 @@ Lo que todavía no sabemos es si el 41,3 % es un regalo o carbón. Si en diciemb
 Un regalo sin tarjeta siempre se abre con dudas. Para la próxima Navidad, le pediría a Papá Noel que tengamos cifras económicas a tiempo, y bien explicadas.
 
 *Los datos y el código de este artículo están en [GitHub](https://github.com/dsanchezp18/apagon-estadistico-inec-2026/tree/main/parte-2-navidad).*
+
+*La imagen de portada fue generada con inteligencia artificial.*
 
 # Referencias
 
