@@ -10,17 +10,17 @@ Desde esta carpeta (`seguimiento-navidad/`):
 source("MASTER.R")
 ```
 
-`MASTER.R` descarga del INEC el tabulado de mercado laboral de noviembre de 2026 y los microdatos de personas de junio a noviembre de 2025 y 2026, limpia los datos, estima los ingresos y guarda los tres gráficos. Usa el tema de gráficos del artículo original (`../code/functions/tema.R`).
+`MASTER.R` descarga del INEC el tabulado de mercado laboral de noviembre de 2026 y los microdatos de personas de junio a noviembre de 2025 y 2026, limpia los datos, estima los ingresos, separa el salto del empleo adecuado de noviembre en numerador y denominador, y guarda los cuatro gráficos. Usa el tema de gráficos del artículo original (`../code/functions/tema.R`).
 
 ## Contenido
 
 | Carpeta | Qué guarda |
 |---|---|
 | `code/cleaning/` | `00_download_inec.R` (descarga), `01_clean_enemdu_tabulados.R` (tasas y empleo por sector), `02_clean_enemdu_microdatos.R` (ocupados con ingreso y diseño muestral) |
-| `code/analysis/` | Gráfico 1 (desempleo y empleo adecuado), gráfico 2 (empleo por sector), estimación de ingresos con `srvyr` y gráfico 3 (ocupados bajo el SBU) |
+| `code/analysis/` | Gráfico 1 (desempleo y empleo adecuado), gráfico 2 (empleo por sector), estimación de ingresos con `srvyr` , gráfico 3 (ocupados bajo el SBU), descomposición del salto de noviembre y gráfico 4 (ocupados por tramo de ingreso) |
 | `data/raw/` | El tabulado de noviembre de 2026 (versionado) y los CSV de microdatos (no versionados: pesan unos 130 MB y `00_download_inec.R` los vuelve a bajar) |
 | `data/intermediate/`, `data/final/` | Bases `.rds` que produce el pipeline (no versionadas) |
-| `outputs/graphs/` | `grafico1` a `grafico3`, en `.png` y `.svg` |
+| `outputs/graphs/` | `grafico1` a `grafico4`, en `.png` y `.svg` |
 | `outputs/tables/` | Cifras en CSV y registro de la sesión de R |
 | `article/` | Borrador del artículo (`index.md`), bibliografía e imágenes |
 | `documentation/` | Ficha de datos y métodos |

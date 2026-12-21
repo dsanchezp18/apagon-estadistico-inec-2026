@@ -25,6 +25,21 @@ Los cuatro aportes suman el crecimiento interanual del empleo total. Ejemplo, no
 - Estadísticos: mediana del ingreso laboral (`survey_median`) y porcentaje con ingreso menor al SBU del año (`survey_mean`), con errores estándar. Las barras del gráfico son intervalos de 95 % (± 1,96 errores estándar).
 - Sector: `secemp` 1 = formal, 2 = informal, 3 y 4 = otros (servicio doméstico y no clasificado).
 
+## Salto de noviembre y gráfico 4
+
+La tasa de empleo adecuado es *A / PEA*, con *A* las personas con empleo adecuado. El salto entre un mes de comparación (0) y noviembre de 2026 (1) se separa en dos partes con la PEA del mes de comparación:
+
+- efecto del numerador = 100 · *A*₁ / PEA₀ − 100 · *A*₀ / PEA₀;
+- efecto del denominador = 100 · *A*₁ / PEA₁ − 100 · *A*₁ / PEA₀.
+
+Ejemplo, noviembre de 2025 a noviembre de 2026: la tasa pasa de 36,32 % a 41,29 % (+4,97 puntos). Con la PEA de noviembre de 2025, el empleo adecuado de noviembre de 2026 daría 40,27 %: +3,95 puntos vienen del numerador y +1,02 del denominador. Las poblaciones salen de la hoja "1. Poblaciones" del tabulado.
+
+El gráfico 4 cuenta a los ocupados con ingreso laboral reportado por tramo (menos de 200, 200 a 399, 400 a 481, 482 a 599, 600 a 799 y 800 dólares o más) en noviembre de 2025, octubre de 2026 y noviembre de 2026, con `survey_total` y el mismo diseño del gráfico 3. El corte de 482 dólares es el SBU de 2026 en los tres meses.
+
+## Proyecciones de población
+
+Los totales de calibración de la ENEMDU están en el Anexo 1 de cada documento de diseño muestral (8 celdas: área × sexo × menor o mayor de 15 años). En noviembre de 2026 suman 19.221.881 personas, con 28,9 % de menores de 15 años y 68,2 % de población urbana. La proyección del INEC con el censo de 2022 (Revisión 2024, tabla 1.2, al 30 de junio de 2026) da 18.243.816 personas y 4.384.261 menores de 15 años (24,0 %).
+
 ## Comprobaciones hechas al construirlo
 
 - El empleo total ponderado de los microdatos coincide con el del tabulado en los seis meses de 2026 (por ejemplo, 8.429.898 en noviembre).

@@ -7,10 +7,12 @@
 #   empleo de cada sector (formal, informal, servicio doméstico y no
 #   clasificado) y su cambio frente al mismo mes del año anterior, en
 #   personas y en puntos del empleo total (hojas "1. Poblaciones" y "4.
-#   Sectorización del Empleo").
+#   Sectorización del Empleo"). La tercera trae, en personas, la PET, la
+#   PEA, el empleo, el empleo adecuado y la PEI de cada mes.
 # Inputs:  data/raw/202611_Tabulados_Mercado_Laboral_EXCEL.xlsx
 # Outputs: data/intermediate/enemdu_tasas_mensuales.rds,
-#   data/intermediate/enemdu_empleo_sector.rds
+#   data/intermediate/enemdu_empleo_sector.rds,
+#   data/intermediate/enemdu_poblaciones.rds
 # ============================================================
 
 # 0. Setup ----
@@ -123,6 +125,23 @@ empleo_total <- poblaciones_raw |>
   filter(indicador == "Empleo") |>
   transmute(fecha, empleo_total = as.numeric(valor))
 
+# Las poblaciones que forman la tasa de empleo adecuado: el numerador
+# (empleo adecuado) y el denominador (población económicamente activa).
+
+nombres_poblacion <- tibble(
+  indicador = c(
+    "Población en Edad de Trabajar (PET)",
+    "Población Económicamente Activa", "Empleo", "Empleo Adecuado/Pleno",
+    "Población Económicamente Inactiva"
+  ),
+  poblacion = c("PET", "PEA", "Empleo", "Empleo adecuado", "PEI")
+)
+
+poblaciones_mensuales <- poblaciones_raw |>
+  inner_join(nombres_poblacion, by = join_by(indicador)) |>
+  transmute(fecha, poblacion, personas = as.numeric(valor)) |>
+  filter(fecha >= inicio_serie)
+
 nombres_sector <- tibble(
   sector_inec = c(
     "Sector Formal", "Sector Informal", "Empleo Doméstico",
@@ -178,5 +197,6 @@ empleo_sector <- empleo_sector |>
 
 saveRDS(tasas_mensuales, "data/intermediate/enemdu_tasas_mensuales.rds")
 saveRDS(empleo_sector, "data/intermediate/enemdu_empleo_sector.rds")
+saveRDS(poblaciones_mensuales, "data/intermediate/enemdu_poblaciones.rds")
 
 message("Tasas y empleo por sector guardados en data/intermediate/")
