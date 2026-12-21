@@ -275,7 +275,7 @@ Un regalo sin tarjeta se recibe con dudas. Querido INEC: para el próximo año p
 - Metro Ecuador (2026, 18 de octubre). [Jóvenes en Acción 2026: fechas de pago](https://www.metroecuador.com.ec/noticias/2026/10/18/jovenes-en-accion-2026-estas-son-las-fechas-de-pago-de-los-usd-800-y-quienes-recibiran-el-dinero/).
 - Primicias (2026). [Pago del décimo tercer sueldo al sector público el 16 de noviembre](https://www.primicias.ec/politica/pago-decimo-tercer-sueldo-16noviembre-sector-publico-daniel-noboa-133774/).
 - Primicias (2026). [Nuevo toque de queda en Guayas, Manabí, Esmeraldas y otras provincias](https://www.primicias.ec/seguridad/nuevo-toque-queda-ecuador-guayas-manabi-esmeraldas-provincias-gobierno-134963/).
-- Sánchez Pazmiño, D. (2026). Apagón estadístico: ¿qué está pasando en el INEC en 2026? El Quantificador.
+- Sánchez Pazmiño, D. (2026). [Apagón estadístico: ¿qué está pasando en el INEC en 2026?](https://elquantificador.org/post/economia/2026-10-09-apagon-estadistico-inec/) El Quantificador.
 - Teleamazonas (2026). [Feriado del 20 de noviembre dejó USD 44,37 millones en gasto turístico](https://www.teleamazonas.com/actualidad/noticias/economia/feriado-20-noviembre-dejo-usd-44-37-millones-gasto-turistico-ecuador-133887/).
 - Vistazo (2025, 15 de diciembre). [Salario básico se fija en USD 482 para el 2026](https://www.vistazo.com/amp/actualidad/nacional/2025-12-15-salario-basico-usd-482-2026-ecuador-incremento-dolares-IC10565269).
 
