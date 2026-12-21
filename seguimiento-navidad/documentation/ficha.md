@@ -26,7 +26,7 @@ Los cuatro aportes suman el crecimiento interanual del empleo total. Ejemplo, no
 
 - Población: personas con empleo (`empleo == 1`) con ingreso laboral reportado (`ingrl`). Los códigos −1 (pérdidas) y 999999 (no informa) quedan como faltantes. Los trabajadores no remunerados no tienen ingreso en la base; los ocupados con ingreso son cerca del 89 % cada mes.
 - Diseño: `as_survey_design(ids = upm, strata = estrato, weights = fexp, nest = TRUE)`, una estimación por mes; las UPM solas en su estrato usan `survey.lonely.psu = "adjust"`.
-- Estadísticos: mediana del ingreso laboral (`survey_median`) y porcentaje con ingreso menor al SBU del año (`survey_mean`), con errores estándar. Las barras del gráfico son intervalos de 95 % (± 1,96 errores estándar).
+- Estadísticos: mediana del ingreso laboral (`survey_median`) y porcentaje con ingreso menor al SBU del año (`survey_mean`), con errores estándar.
 - Sector: `secemp` 1 = formal, 2 = informal, 3 y 4 = otros (servicio doméstico y no clasificado).
 
 ## Salto de noviembre y gráfico 4

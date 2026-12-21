@@ -4,8 +4,8 @@
 # Purpose: Estimar, con el diseño muestral de la ENEMDU (upm, estrato,
 #   fexp), la tasa de desempleo y la de empleo adecuado de cada mes de enero
 #   a noviembre de 2026, con su intervalo de confianza de 95 %. Las dos son
-#   porcentajes de la población económicamente activa (PEA). Las usan los
-#   gráficos 1 y 5.
+#   porcentajes de la población económicamente activa (PEA). Las usa el texto
+#   del artículo.
 # Inputs:  data/intermediate/enemdu_pea.rds
 # Outputs: data/final/intervalos_2026.rds,
 #   outputs/tables/intervalos_2026.csv
