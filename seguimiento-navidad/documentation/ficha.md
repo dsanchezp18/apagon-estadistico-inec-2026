@@ -56,6 +56,8 @@ Los errores mensuales son grandes por el diseño: 9.016 viviendas en 1.288 UPM a
 
 `11_plot_graficos6_7_salto_anios.R` dibuja esos cambios: el gráfico 6 por categoría de ocupación (sin tercerizado, que solo existe desde 2025) y el gráfico 7 por rama, con las diez ramas de mayor cambio en 2026.
 
+`12_plot_grafico8_aporte_anual.R` sigue el boceto de Amanda Palma para El Quantificador: el aporte de cada sector al crecimiento interanual del empleo en diciembre de cada año desde 2008, más noviembre de 2026 frente a noviembre de 2025. La serie sale de `01_clean_enemdu_tabulados.R` (`data/intermediate/enemdu_aporte_anual.rds`), con el mismo cálculo del gráfico 2. Los aportes de 2008 a 2025 coinciden con la tabla de su boceto; por ejemplo, 2025: formal +3,48, informal −3,75, total +0,14.
+
 ## Proyecciones de población
 
 Los totales de calibración de la ENEMDU están en el Anexo 1 de cada documento de diseño muestral (8 celdas: área × sexo × menor o mayor de 15 años). En noviembre de 2026 suman 19.221.881 personas, con 28,9 % de menores de 15 años y 68,2 % de población urbana. La proyección del INEC con el censo de 2022 (Revisión 2024, tabla 1.2, al 30 de junio de 2026) da 18.243.816 personas y 4.384.261 menores de 15 años (24,0 %).

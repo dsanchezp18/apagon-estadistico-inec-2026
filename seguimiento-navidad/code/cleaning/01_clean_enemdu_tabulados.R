@@ -9,11 +9,14 @@
 #   clasificado) y su cambio frente al mismo mes del año anterior, en
 #   personas y en puntos del empleo total (hojas "1. Poblaciones" y "4.
 #   Sectorización del Empleo"). La tercera trae, en personas, la PET, la
-#   PEA, el empleo, el empleo adecuado y la PEI de cada mes.
+#   PEA, el empleo, el empleo adecuado y la PEI de cada mes. La cuarta trae
+#   el aporte de cada sector al crecimiento del empleo en diciembre de cada
+#   año desde 2008 y en noviembre de 2026.
 # Inputs:  data/raw/202611_Tabulados_Mercado_Laboral_EXCEL.xlsx
 # Outputs: data/intermediate/enemdu_tasas_mensuales.rds,
 #   data/intermediate/enemdu_empleo_sector.rds,
-#   data/intermediate/enemdu_poblaciones.rds
+#   data/intermediate/enemdu_poblaciones.rds,
+#   data/intermediate/enemdu_aporte_anual.rds
 # ============================================================
 
 # 0. Setup ----
@@ -179,9 +182,8 @@ empleo_anterior <- empleo_sector |>
     total_anterior = empleo_total
   )
 
-empleo_sector <- empleo_sector |>
+aporte_sector <- empleo_sector |>
   inner_join(empleo_anterior, by = join_by(fecha, sector)) |>
-  filter(fecha >= inicio_serie) |>
   mutate(
     cambio_empleo = empleo - empleo_anterior,
     aporte_pp = 100 * cambio_empleo / total_anterior,
@@ -195,10 +197,20 @@ empleo_sector <- empleo_sector |>
     cambio_total, crecimiento_pct
   )
 
+empleo_sector <- aporte_sector |>
+  filter(fecha >= inicio_serie)
+
+# Para la serie larga se usa diciembre de cada año desde 2008, como en los
+# boletines anuales, y noviembre de 2026, el último mes publicado.
+
+aporte_anual <- aporte_sector |>
+  filter(month(fecha) == 12 | fecha == max(fecha))
+
 # 4. Write outputs ----
 
 saveRDS(tasas_mensuales, "data/intermediate/enemdu_tasas_mensuales.rds")
 saveRDS(empleo_sector, "data/intermediate/enemdu_empleo_sector.rds")
 saveRDS(poblaciones_mensuales, "data/intermediate/enemdu_poblaciones.rds")
+saveRDS(aporte_anual, "data/intermediate/enemdu_aporte_anual.rds")
 
 message("Tasas y empleo por sector guardados en data/intermediate/")
