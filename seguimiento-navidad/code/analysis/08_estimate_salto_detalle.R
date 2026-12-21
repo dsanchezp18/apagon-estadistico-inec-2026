@@ -120,7 +120,7 @@ horas_40 <- pea |>
 # su peso promedio de los doce meses.
 
 tasa_provincia <- pea |>
-  filter(month(fecha) >= 6) |>
+  filter(year(fecha) >= 2025, month(fecha) >= 6) |>
   summarise(
     pea = sum(fexp, na.rm = FALSE),
     adecuado = sum(fexp * adecuado, na.rm = FALSE),

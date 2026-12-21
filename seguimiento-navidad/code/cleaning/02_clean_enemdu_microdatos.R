@@ -6,8 +6,8 @@
 #   (upm, estrato, fexp), la condición de empleo, el sector del empleo y el
 #   ingreso laboral. Solo se guardan las personas con empleo. No se guardan
 #   identificadores de vivienda, hogar ni persona.
-#   Los meses de enero a mayo de 2026 se dejan fuera para comparar los
-#   mismos meses de los dos años.
+#   Solo se usan junio a noviembre de 2025 y 2026, para comparar los mismos
+#   meses de los dos años.
 # Inputs:  data/raw/enemdu_persona_AAAA_MM.csv (17 archivos)
 # Outputs: data/intermediate/enemdu_ocupados.rds
 # ============================================================
@@ -70,7 +70,7 @@ ocupados <- personas_raw |>
     ),
     ingreso = if_else(ingrl %in% c(-1, 999999), NA_real_, ingrl)
   ) |>
-  filter(empleo == 1, month(fecha) >= 6) |>
+  filter(empleo == 1, year(fecha) >= 2025, month(fecha) >= 6) |>
   select(fecha, anio, upm, estrato, fexp, sector, ingreso)
 
 # 3. Write outputs ----

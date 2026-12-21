@@ -48,6 +48,14 @@ Ejemplo, noviembre de 2025 a noviembre de 2026: la tasa pasa de 36,32 % a 41,29 
 
 El gráfico 4 cuenta a los ocupados con ingreso laboral reportado por tramo (menos de 200, 200 a 399, 400 a 481, 482 a 599, 600 a 799 y 800 dólares o más) en noviembre de 2025, octubre de 2026 y noviembre de 2026, con `survey_total` y el mismo diseño del gráfico 3. El corte de 482 dólares es el SBU de 2026 en los tres meses.
 
+`09_estimate_errores_inec.R` reproduce las pruebas de significancia de los boletines del INEC con el diseño que pide la Tabla 7 del documento de diseño muestral (`ids = upm`, `strata = estrato`, `weights = fexp`, linealización de Taylor). El cambio del desempleo entre dos años usa la raíz de la suma de las varianzas, porque son muestras distintas: junio, −0,79 puntos (error estándar 0,51) y noviembre, −0,54 (0,48), ninguno significativo. La brecha entre mujeres y hombres de noviembre de 2026 sale de `svyby` con `covmat = TRUE` y `svycontrast`: +1,11 puntos (0,55), significativa. Las tres conclusiones coinciden con las del boletín. Salida: `outputs/tables/pruebas_boletin_inec.csv`.
+
+Los errores mensuales son grandes por el diseño: 9.016 viviendas en 1.288 UPM al mes, unas 14.000 personas en la PEA, y un coeficiente de variación del factor de expansión de 2,26. El efecto de diseño de la tasa de empleo adecuado de noviembre de 2026 es cercano a 21; el de la tasa de desempleo, cercano a 4,6.
+
+`10_estimate_salto_anios.R` usa los microdatos de octubre y noviembre de 2021 a 2026. Para cada año calcula la tasa de empleo adecuado de los dos meses y su cambio, con el error estándar de la diferencia, y el cambio en personas con empleo adecuado por categoría de ocupación (p42) y por rama (rama1). Cambio de la tasa de octubre a noviembre: 2021, +1,74 (1,39); 2022, +1,84 (1,65); 2023, +0,95 (1,87); 2024, −1,60 (2,43); 2025, −1,09 (2,65); 2026, +6,14 (2,58). Salidas: `data/final/salto_anios.rds` y `outputs/tables/salto_anios_*.csv`. Las tasas coinciden con las del tabulado en los doce meses de 2021 a 2026 que se agregaron.
+
+`11_plot_graficos6_7_salto_anios.R` dibuja esos cambios: el gráfico 6 por categoría de ocupación (sin tercerizado, que solo existe desde 2025) y el gráfico 7 por rama, con las diez ramas de mayor cambio en 2026.
+
 ## Proyecciones de población
 
 Los totales de calibración de la ENEMDU están en el Anexo 1 de cada documento de diseño muestral (8 celdas: área × sexo × menor o mayor de 15 años). En noviembre de 2026 suman 19.221.881 personas, con 28,9 % de menores de 15 años y 68,2 % de población urbana. La proyección del INEC con el censo de 2022 (Revisión 2024, tabla 1.2, al 30 de junio de 2026) da 18.243.816 personas y 4.384.261 menores de 15 años (24,0 %).

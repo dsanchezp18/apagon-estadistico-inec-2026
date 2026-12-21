@@ -31,7 +31,10 @@ pipeline_scripts <- c(
   "code/analysis/05_estimate_salto_noviembre.R",
   "code/analysis/06_plot_grafico4_tramos.R",
   "code/analysis/07_plot_grafico5_adecuado_anual.R",
-  "code/analysis/08_estimate_salto_detalle.R"
+  "code/analysis/08_estimate_salto_detalle.R",
+  "code/analysis/09_estimate_errores_inec.R",
+  "code/analysis/10_estimate_salto_anios.R",
+  "code/analysis/11_plot_graficos6_7_salto_anios.R"
 )
 
 # 1. Run the pipeline ----
