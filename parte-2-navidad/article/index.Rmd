@@ -15,7 +15,7 @@ tags:
 description: El INEC volvió el 20 de diciembre con seis meses de cifras de empleo, un salto del empleo adecuado en noviembre que nadie explica y ninguna palabra sobre el atraso ni sobre el marco muestral que dejó a medio camino.
 draft: false
 thumbnail: images/thumbnail.png
-doc_id: QNT-EBA1-A89F-879E
+doc_id: QNT-6505-239E-A7B1
 edition: Julio-Diciembre 2026
 ---
 
@@ -92,7 +92,9 @@ En resumen, el salto se concentra en asalariados privados, jornaleros y construc
 
 Tampoco lo explica el décimo tercer sueldo. Este año el Gobierno adelantó su pago al sector público al [16 de noviembre](https://www.primicias.ec/politica/pago-decimo-tercer-sueldo-16noviembre-sector-publico-daniel-noboa-133774/), cuando normalmente llega en diciembre. Pero la encuesta de noviembre pregunta cuánto ganó cada persona el mes anterior, en octubre, así que ese pago no entra en sus cifras. Además, el adelanto fue solo para los empleados públicos, y su empleo adecuado bajó en noviembre: el salto está en los asalariados privados, los jornaleros y la construcción, que no cobraron nada antes de tiempo.
 
-A simple vista, el salto no tiene una explicación económica, y solo el INEC puede decir si algo cambió en cómo se levantó la encuesta de noviembre.[^4]
+Tampoco parece venir de Jóvenes en Acción. El programa pagó 400 dólares el [30 de octubre y otros 400 el 27 de noviembre](https://www.metroecuador.com.ec/noticias/2026/10/18/jovenes-en-accion-2026-estas-son-las-fechas-de-pago-de-los-usd-800-y-quienes-recibiran-el-dinero/) a hasta [700.000 jóvenes](https://www.expreso.ec/tramites-y-servicios/jovenes-accion-noboa-firma-decreto-nueva-fase-700-000-cupos-inscribirse-299565.html), justo en los meses del salto. El Gobierno le escribió al FMI que el programa está contribuyendo a un mayor empleo adecuado, pero el INEC aclara en su [nota de prensa del 20 de diciembre](https://www.ecuadorencifras.gob.ec/institucional/el-empleo-adecuado-en-el-pais-pasa-a-413-en-noviembre-de-2026-frente-al-363-de-noviembre-de-2025/) que no cuenta a los beneficiarios como empleados, porque lo que reciben son transferencias.
+
+A simple vista, el salto no tiene una explicación económica, y solo el INEC puede decir si algo cambió en cómo se levantó la encuesta de noviembre.
 
 # El INEC celebró un cambio que su propio método no da por significativo
 
@@ -199,8 +201,6 @@ Un regalo sin tarjeta siempre se abre con dudas. Para la próxima Navidad, le pe
 [^3]: El salto tampoco viene de qué provincias le tocaron a la encuesta ese mes. Si a cada provincia le doy el mismo peso todos los meses (su promedio de junio a noviembre de 2025 y 2026), la tasa igual sube de 36,6 % en octubre a 42,4 % en noviembre.
 
 [^iess]: Uso la pregunta 5 de la ENEMDU, que pregunta si la persona “está afiliada o cubierta” por un seguro, y cuento como afiliado a quien menciona el seguro general o el voluntario del IESS. Es lo que dice cada persona, no el registro del IESS, que además cuenta distinto: incluye el seguro campesino y deja fuera a los afiliados voluntarios. Por separado, ninguno de los dos aumentos de noviembre de 2026 es estadísticamente significativo, porque al partir la muestra cada grupo queda con menos casos: el de los afiliados tiene un error estándar de 170.000 personas y el de quienes no tienen IESS, de 162.000. El salto de la tasa total sí es significativo.
-
-[^4]: Tampoco parece venir de Jóvenes en Acción, el programa que pagó 400 dólares el 30 de octubre y otros 400 el 27 de noviembre a hasta 700.000 jóvenes. El Gobierno escribió al FMI que el programa está contribuyendo a un mayor empleo adecuado, pero el INEC aclara en su nota de prensa del 20 de diciembre que no cuenta a los beneficiarios como empleados, porque lo que reciben son transferencias.
 
 [^5]: La comparación que la nota no menciona, la de octubre a noviembre de 2026, sí es significativa con el mismo método: 6,1 puntos, con un error de 2,6.
 
