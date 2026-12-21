@@ -46,7 +46,8 @@ pipeline_scripts <- c(
   "code/analysis/20_plot_recorte_rama.R",
   "code/analysis/21_plot_recorte_aporte_anual.R",
   "code/analysis/22_plot_recorte_provincias.R",
-  "code/analysis/23_export_observable_json.R"
+  "code/analysis/23_export_observable_json.R",
+  "code/analysis/24_estimate_brecha_pesos.R"
 )
 
 # 1. Run the pipeline ----
