@@ -88,8 +88,8 @@ grafico1 <- ggplot(grafico1_datos, aes(x = fecha, y = valor)) +
     labels = \(x) {
       format(x, decimal.mark = ",", trim = TRUE, drop0trailing = TRUE)
     },
-    limits = c(0, NA),
-    expand = expansion(mult = c(0, 0.2))
+    limits = c(2.4, 4.4),
+    breaks = seq(2.5, 4, by = 0.5)
   ) +
   coord_cartesian(clip = "off") +
   labs(x = NULL, y = "Tasa de desempleo (%)") +

@@ -3,8 +3,9 @@
 # Author: Daniel Sanchez
 # Purpose: Porcentaje de ocupados con ingreso laboral menor al salario
 #   básico unificado del año, de junio a noviembre, en 2025 y en 2026, a
-#   nivel nacional. Las barras de error son intervalos de confianza de 95 %
-#   con el diseño muestral de la ENEMDU.
+#   nivel nacional, en líneas: el eje vertical no empieza en cero para que
+#   se vea la diferencia entre meses. Las barras de error son intervalos de
+#   confianza de 95 % con el diseño muestral de la ENEMDU.
 # Inputs:  data/final/ingresos_ocupados.rds
 # Outputs: outputs/graphs/grafico3.png, outputs/graphs/grafico3.svg
 # ============================================================
@@ -14,10 +15,11 @@
 library(dplyr)
 library(ggplot2)
 library(lubridate)
+library(stringr)
 
 source("../code/functions/tema.R")
 
-colores_anio <- c("2025" = color_base, "2026" = color_barra)
+colores_anio <- c("2025" = color_gris, "2026" = color_acento)
 
 # 1. Read inputs ----
 
@@ -34,37 +36,48 @@ grafico3_datos <- ingresos_ocupados |>
     mes = factor(meses_abreviados[month(fecha)], levels = meses_abreviados),
     inferior = bajo_sbu - 1.96 * bajo_sbu_se,
     superior = bajo_sbu + 1.96 * bajo_sbu_se,
-    etiqueta = porcentaje_es(bajo_sbu)
+    etiqueta = if_else(
+      mes == "nov",
+      str_c(anio, ": ", porcentaje_es(bajo_sbu)),
+      NA_character_
+    )
   )
 
 # 3. Plot ----
 
-grafico3 <- ggplot(grafico3_datos, aes(x = mes, y = bajo_sbu, fill = anio)) +
-  geom_col(position = position_dodge(width = 0.8), width = 0.75) +
+grafico3 <- ggplot(
+  grafico3_datos,
+  aes(x = mes, y = bajo_sbu, colour = anio, group = anio)
+) +
   geom_errorbar(
     aes(ymin = inferior, ymax = superior),
-    position = position_dodge(width = 0.8),
-    width = 0.2,
-    colour = "grey25"
+    position = position_dodge(width = 0.3),
+    width = 0.12,
+    linewidth = 0.4,
+    alpha = 0.6
   ) +
+  geom_line(position = position_dodge(width = 0.3), linewidth = 0.9) +
+  geom_point(position = position_dodge(width = 0.3), size = 2.6) +
   geom_text(
-    aes(y = superior, label = etiqueta),
-    position = position_dodge(width = 0.8),
-    vjust = -0.6,
-    size = 3.3,
-    colour = "grey20"
+    aes(label = etiqueta),
+    position = position_dodge(width = 0.3),
+    hjust = -0.15,
+    size = 3.8,
+    fontface = "bold",
+    na.rm = TRUE,
+    show.legend = FALSE
   ) +
-  scale_fill_manual(values = colores_anio) +
+  scale_colour_manual(values = colores_anio) +
+  scale_x_discrete(expand = expansion(add = c(0.4, 1.2))) +
   scale_y_continuous(
-    limits = c(0, 70),
-    breaks = seq(0, 60, 20),
-    labels = \(x) numero_es(x, accuracy = 1),
-    expand = c(0, 0)
+    limits = c(44, 64),
+    breaks = seq(44, 64, 4),
+    labels = \(x) numero_es(x, accuracy = 1)
   ) +
   labs(
     x = NULL,
     y = "Ocupados que ganan menos que el SBU (%)",
-    fill = NULL
+    colour = NULL
   ) +
   theme_grafico() +
   theme(legend.position = "bottom")
