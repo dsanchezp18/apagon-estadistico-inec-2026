@@ -111,6 +111,17 @@ local function figure_blocks(blocks)
     if image == nil then
       table.insert(out, block)
       i = i + 1
+    elseif image.src:match("thumbnail") then
+      -- La portada del artículo va al ancho de la columna, sin número de
+      -- gráfico, con una línea que dice que la generó una IA.
+      if not ref_mode then
+        local path = typst_string("/" .. article_dir .. "/" .. image.src)
+        table.insert(out, pandoc.RawBlock("typst",
+          "#block(width: 100%, below: 1.2em)[#image(" .. path .. ", width: 100%, alt: "
+          .. typst_string(stringify(image.caption)) .. ")"
+          .. "#v(0.3em)#text(size: 7.5pt, fill: luma(110))[Imagen de portada generada con inteligencia artificial.]]"))
+      end
+      i = i + 1
     else
       local caption, note = nil, nil
       local previous = out[#out]

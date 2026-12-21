@@ -1,0 +1,172 @@
+{
+  "id": "inec-regalo-o-carbon-2026-grafico2",
+  "kind": "panel-ci",
+  "config": {
+    "mark": "bar",
+    "category": "tramo",
+    "series": "mes",
+    "value": "miles",
+    "low": "inferior",
+    "high": "superior",
+    "category_order": ["Menos de 200", "200 a 399", "400 a 481", "482 a 599", "600 a 799", "800 o más"],
+    "series_order": ["Noviembre de 2025", "Octubre de 2026", "Noviembre de 2026"],
+    "palette": {
+      "Noviembre de 2025": "#C5CDD5",
+      "Octubre de 2026": "#146C94",
+      "Noviembre de 2026": "#A8363D"
+    },
+    "value_domain": [0, 2500],
+    "value_ticks": [0, 500, 1000, 1500, 2000, 2500],
+    "value_label": "Ocupados",
+    "value_unit": "mil",
+    "decimals": 0,
+    "height": 380,
+    "category_label": "Ingreso laboral mensual (USD)",
+    "panels": [
+      {
+        "y_label": "Ocupados (miles)",
+        "dividers": [
+          {
+            "at": 3.5
+          }
+        ],
+        "annotations": [
+          {
+            "x": 4.02,
+            "y": 2330,
+            "text": "SBU de 2026:\nUSD 482"
+          }
+        ]
+      }
+    ]
+  },
+  "source_script": "code/analysis/23_export_observable_json.R",
+  "data": [
+    {
+      "tramo": "Menos de 200",
+      "mes": "Noviembre de 2025",
+      "miles": 1920.35158009261,
+      "inferior": 1508.41578647122,
+      "superior": 2332.28737371399
+    },
+    {
+      "tramo": "200 a 399",
+      "mes": "Noviembre de 2025",
+      "miles": 1624.85845113087,
+      "inferior": 1412.25939870023,
+      "superior": 1837.45750356152
+    },
+    {
+      "tramo": "400 a 481",
+      "mes": "Noviembre de 2025",
+      "miles": 1078.8323739268,
+      "inferior": 929.22609618684,
+      "superior": 1228.43865166676
+    },
+    {
+      "tramo": "482 a 599",
+      "mes": "Noviembre de 2025",
+      "miles": 1027.67442268068,
+      "inferior": 900.62316223436,
+      "superior": 1154.72568312699
+    },
+    {
+      "tramo": "600 a 799",
+      "mes": "Noviembre de 2025",
+      "miles": 803.622039557584,
+      "inferior": 683.400966742849,
+      "superior": 923.843112372319
+    },
+    {
+      "tramo": "800 o más",
+      "mes": "Noviembre de 2025",
+      "miles": 961.222763724801,
+      "inferior": 834.985950186879,
+      "superior": 1087.45957726272
+    },
+    {
+      "tramo": "Menos de 200",
+      "mes": "Octubre de 2026",
+      "miles": 1578.18791703423,
+      "inferior": 1233.93789807845,
+      "superior": 1922.43793599
+    },
+    {
+      "tramo": "200 a 399",
+      "mes": "Octubre de 2026",
+      "miles": 1844.69354688797,
+      "inferior": 1488.97199874664,
+      "superior": 2200.4150950293
+    },
+    {
+      "tramo": "400 a 481",
+      "mes": "Octubre de 2026",
+      "miles": 893.693481134328,
+      "inferior": 704.490203548797,
+      "superior": 1082.89675871986
+    },
+    {
+      "tramo": "482 a 599",
+      "mes": "Octubre de 2026",
+      "miles": 1361.30364748178,
+      "inferior": 1162.5174000761,
+      "superior": 1560.08989488746
+    },
+    {
+      "tramo": "600 a 799",
+      "mes": "Octubre de 2026",
+      "miles": 815.782001024962,
+      "inferior": 675.91004249767,
+      "superior": 955.653959552254
+    },
+    {
+      "tramo": "800 o más",
+      "mes": "Octubre de 2026",
+      "miles": 992.834493856701,
+      "inferior": 829.815562385857,
+      "superior": 1155.85342532754
+    },
+    {
+      "tramo": "Menos de 200",
+      "mes": "Noviembre de 2026",
+      "miles": 1341.78067993919,
+      "inferior": 1064.73973669024,
+      "superior": 1618.82162318814
+    },
+    {
+      "tramo": "200 a 399",
+      "mes": "Noviembre de 2026",
+      "miles": 1594.3945562146,
+      "inferior": 1347.27795839311,
+      "superior": 1841.5111540361
+    },
+    {
+      "tramo": "400 a 481",
+      "mes": "Noviembre de 2026",
+      "miles": 720.681428660136,
+      "inferior": 610.600864208553,
+      "superior": 830.761993111719
+    },
+    {
+      "tramo": "482 a 599",
+      "mes": "Noviembre de 2026",
+      "miles": 1653.76892028817,
+      "inferior": 1341.02809658474,
+      "superior": 1966.5097439916
+    },
+    {
+      "tramo": "600 a 799",
+      "mes": "Noviembre de 2026",
+      "miles": 947.440935880487,
+      "inferior": 761.043797540521,
+      "superior": 1133.83807422045
+    },
+    {
+      "tramo": "800 o más",
+      "mes": "Noviembre de 2026",
+      "miles": 1050.83716634492,
+      "inferior": 914.899681480715,
+      "superior": 1186.77465120913
+    }
+  ]
+}

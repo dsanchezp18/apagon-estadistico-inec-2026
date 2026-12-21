@@ -1,0 +1,116 @@
+{
+  "id": "inec-regalo-o-carbon-2026-grafico6",
+  "kind": "dumbbell",
+  "config": {
+    "category": "ciudad_nombre",
+    "series": "periodo",
+    "x": "posicion",
+    "label": "etiqueta",
+    "label_side": "lado",
+    "highlight": "Junio a octubre de 2026",
+    "link_color": "#C5CDD5",
+    "category_order": ["Cuenca", "Quito", "Machala", "Guayaquil", "Ambato"],
+    "series_order": ["Junio a octubre de 2023", "Junio a octubre de 2026"],
+    "palette": {
+      "Junio a octubre de 2023": "#5F6B76",
+      "Junio a octubre de 2026": "#A8363D"
+    },
+    "tip_fields": [
+      {
+        "field": "ciudad_nombre",
+        "label": "Ciudad"
+      },
+      {
+        "field": "periodo",
+        "label": "Periodo"
+      },
+      {
+        "field": "etiqueta",
+        "label": "Empleo adecuado"
+      }
+    ]
+  },
+  "source_script": "code/analysis/23_export_observable_json.R",
+  "data": [
+    {
+      "ciudad_nombre": "Cuenca",
+      "periodo": "Junio a octubre de 2023",
+      "adecuado": 59.1389919896031,
+      "posicion": 0.8448,
+      "etiqueta": "59,1 %",
+      "lado": "end"
+    },
+    {
+      "ciudad_nombre": "Cuenca",
+      "periodo": "Junio a octubre de 2026",
+      "adecuado": 65.3865519406533,
+      "posicion": 0.9341,
+      "etiqueta": "65,4 %",
+      "lado": "start"
+    },
+    {
+      "ciudad_nombre": "Machala",
+      "periodo": "Junio a octubre de 2023",
+      "adecuado": 44.5285449473505,
+      "posicion": 0.6361,
+      "etiqueta": "44,5 %",
+      "lado": "end"
+    },
+    {
+      "ciudad_nombre": "Machala",
+      "periodo": "Junio a octubre de 2026",
+      "adecuado": 49.0869520781258,
+      "posicion": 0.7012,
+      "etiqueta": "49,1 %",
+      "lado": "start"
+    },
+    {
+      "ciudad_nombre": "Guayaquil",
+      "periodo": "Junio a octubre de 2023",
+      "adecuado": 46.440555458097,
+      "posicion": 0.6634,
+      "etiqueta": "46,4 %",
+      "lado": "start"
+    },
+    {
+      "ciudad_nombre": "Guayaquil",
+      "periodo": "Junio a octubre de 2026",
+      "adecuado": 45.9940263882911,
+      "posicion": 0.6571,
+      "etiqueta": "46,0 %",
+      "lado": "end"
+    },
+    {
+      "ciudad_nombre": "Quito",
+      "periodo": "Junio a octubre de 2023",
+      "adecuado": 56.1075123818857,
+      "posicion": 0.8015,
+      "etiqueta": "56,1 %",
+      "lado": "end"
+    },
+    {
+      "ciudad_nombre": "Quito",
+      "periodo": "Junio a octubre de 2026",
+      "adecuado": 57.9412709521857,
+      "posicion": 0.8277,
+      "etiqueta": "57,9 %",
+      "lado": "start"
+    },
+    {
+      "ciudad_nombre": "Ambato",
+      "periodo": "Junio a octubre de 2023",
+      "adecuado": 44.6676365903772,
+      "posicion": 0.6381,
+      "etiqueta": "44,7 %",
+      "lado": "start"
+    },
+    {
+      "ciudad_nombre": "Ambato",
+      "periodo": "Junio a octubre de 2026",
+      "adecuado": 42.4281696342984,
+      "posicion": 0.6061,
+      "etiqueta": "42,4 %",
+      "lado": "end"
+    }
+  ]
+}

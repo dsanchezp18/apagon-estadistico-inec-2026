@@ -1,0 +1,213 @@
+{
+  "id": "inec-regalo-o-carbon-2026-grafico5",
+  "kind": "line-ci",
+  "config": {
+    "x": "semestre",
+    "y": "incidencia",
+    "low": "inferior",
+    "high": "superior",
+    "series": "indicador",
+    "x_order": ["Jun.\n2021", "Dic.\n2021", "Jun.\n2022", "Dic.\n2022", "Jun.\n2023", "Dic.\n2023", "Jun.\n2024", "Dic.\n2024", "Jun.\n2025", "Dic.\n2025", "Jun.\n2026"],
+    "value_format": "percent_points",
+    "y_domain": [0, 37],
+    "y_ticks": [0, 5, 10, 15, 20, 25, 30, 35],
+    "palette": {
+      "Pobreza": "#146C94",
+      "Pobreza extrema": "#A8363D"
+    },
+    "marker": {
+      "after": "Dic.\n2025"
+    },
+    "panels": [
+      {
+        "notes": [
+          {
+            "x_index": 10,
+            "y": 35,
+            "label": "Cálculo\npropio",
+            "anchor": "middle"
+          }
+        ]
+      }
+    ]
+  },
+  "source_script": "code/analysis/23_export_observable_json.R",
+  "data": [
+    {
+      "semestre": "Jun.\n2021",
+      "indicador": "Pobreza",
+      "incidencia": 32.1866,
+      "inferior": 28.819,
+      "superior": 35.5541,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Dic.\n2021",
+      "indicador": "Pobreza",
+      "incidencia": 27.6852,
+      "inferior": 23.6063,
+      "superior": 31.7642,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Jun.\n2022",
+      "indicador": "Pobreza",
+      "incidencia": 25.0258,
+      "inferior": 21.8479,
+      "superior": 28.2037,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Dic.\n2022",
+      "indicador": "Pobreza",
+      "incidencia": 25.2295851644391,
+      "inferior": 22.0548171205242,
+      "superior": 28.404353208354,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Jun.\n2023",
+      "indicador": "Pobreza",
+      "incidencia": 27.0377,
+      "inferior": 23.1777,
+      "superior": 30.8977,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Dic.\n2023",
+      "indicador": "Pobreza",
+      "incidencia": 26.0125963276856,
+      "inferior": 22.1692168803311,
+      "superior": 29.85597577504,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Jun.\n2024",
+      "indicador": "Pobreza",
+      "incidencia": 25.4628395871638,
+      "inferior": 20.4720179327775,
+      "superior": 30.4536612415501,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Dic.\n2024",
+      "indicador": "Pobreza",
+      "incidencia": 27.9922967171045,
+      "inferior": 22.1794287102088,
+      "superior": 33.8051647240001,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Jun.\n2025",
+      "indicador": "Pobreza",
+      "incidencia": 23.9558506401469,
+      "inferior": 16.2214336368628,
+      "superior": 31.6902676434309,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Dic.\n2025",
+      "indicador": "Pobreza",
+      "incidencia": 21.3709553450719,
+      "inferior": 17.2219494475017,
+      "superior": 25.5199612426422,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Jun.\n2026",
+      "indicador": "Pobreza",
+      "incidencia": 22.6259413811892,
+      "inferior": 17.2886491552286,
+      "superior": 27.9632336071497,
+      "fuente": "Cálculo propio con los microdatos"
+    },
+    {
+      "semestre": "Jun.\n2021",
+      "indicador": "Pobreza extrema",
+      "incidencia": 14.6866,
+      "inferior": 11.0855,
+      "superior": 18.2878,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Dic.\n2021",
+      "indicador": "Pobreza extrema",
+      "incidencia": 10.511,
+      "inferior": 6.6961,
+      "superior": 14.326,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Jun.\n2022",
+      "indicador": "Pobreza extrema",
+      "incidencia": 10.7473,
+      "inferior": 7.8837,
+      "superior": 13.6109,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Dic.\n2022",
+      "indicador": "Pobreza extrema",
+      "incidencia": 8.24727877791643,
+      "inferior": 5.82995803247439,
+      "superior": 10.6645995233585,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Jun.\n2023",
+      "indicador": "Pobreza extrema",
+      "incidencia": 10.7609,
+      "inferior": 8.1328,
+      "superior": 13.3891,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Dic.\n2023",
+      "indicador": "Pobreza extrema",
+      "incidencia": 9.80936769770721,
+      "inferior": 6.07522955380861,
+      "superior": 13.5435058416058,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Jun.\n2024",
+      "indicador": "Pobreza extrema",
+      "incidencia": 10.6395605874395,
+      "inferior": 6.25122140132084,
+      "superior": 15.0278997735582,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Dic.\n2024",
+      "indicador": "Pobreza extrema",
+      "incidencia": 12.6574784411213,
+      "inferior": 7.51015316378628,
+      "superior": 17.8048037184563,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Jun.\n2025",
+      "indicador": "Pobreza extrema",
+      "incidencia": 10.3775270982286,
+      "inferior": 2.63481599805967,
+      "superior": 18.1202381983975,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Dic.\n2025",
+      "indicador": "Pobreza extrema",
+      "incidencia": 8.32906480384655,
+      "inferior": 4.53352194447764,
+      "superior": 12.1246076632155,
+      "fuente": "Cifra oficial del INEC"
+    },
+    {
+      "semestre": "Jun.\n2026",
+      "indicador": "Pobreza extrema",
+      "incidencia": 9.84968457559772,
+      "inferior": 5.53653067459178,
+      "superior": 14.1628384766036,
+      "fuente": "Cálculo propio con los microdatos"
+    }
+  ]
+}

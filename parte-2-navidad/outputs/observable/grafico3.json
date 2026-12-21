@@ -1,0 +1,287 @@
+{
+  "id": "inec-regalo-o-carbon-2026-grafico3",
+  "kind": "dot-range",
+  "config": {
+    "category": "categoria_nombre",
+    "series": "periodo",
+    "value": "cambio_miles",
+    "highlight": "2026",
+    "history_label": "2021 a 2025",
+    "category_order": ["Empleado privado", "Jornalero o peón", "Cuenta propia", "Empleado doméstico", "Patrono", "Empleado de gobierno"],
+    "x_domain": [-75, 290],
+    "x_ticks": [-50, 0, 50, 100, 150, 200],
+    "x_ticks_compact": [0, 100, 200],
+    "x_label": "Cambio de octubre a noviembre (miles de personas)",
+    "label": "etiqueta",
+    "label_x": 290,
+    "tip_fields": [
+      {
+        "field": "categoria_nombre",
+        "label": "Categoría"
+      },
+      {
+        "field": "anio",
+        "label": "Año"
+      },
+      {
+        "field": "etiqueta",
+        "label": "Cambio"
+      }
+    ]
+  },
+  "source_script": "code/analysis/23_export_observable_json.R",
+  "data": [
+    {
+      "categoria_nombre": "Empleado de gobierno",
+      "anio": 2021,
+      "periodo": "2021 a 2025",
+      "cambio_miles": 37.8375953090306,
+      "etiqueta": "+38 mil"
+    },
+    {
+      "categoria_nombre": "Empleado privado",
+      "anio": 2021,
+      "periodo": "2021 a 2025",
+      "cambio_miles": 65.8107998326498,
+      "etiqueta": "+66 mil"
+    },
+    {
+      "categoria_nombre": "Patrono",
+      "anio": 2021,
+      "periodo": "2021 a 2025",
+      "cambio_miles": 30.1887270997345,
+      "etiqueta": "+30 mil"
+    },
+    {
+      "categoria_nombre": "Empleado doméstico",
+      "anio": 2021,
+      "periodo": "2021 a 2025",
+      "cambio_miles": 17.9935520000798,
+      "etiqueta": "+18 mil"
+    },
+    {
+      "categoria_nombre": "Cuenta propia",
+      "anio": 2021,
+      "periodo": "2021 a 2025",
+      "cambio_miles": 2.49283765378338,
+      "etiqueta": "+2 mil"
+    },
+    {
+      "categoria_nombre": "Jornalero o peón",
+      "anio": 2021,
+      "periodo": "2021 a 2025",
+      "cambio_miles": 22.6857968406597,
+      "etiqueta": "+23 mil"
+    },
+    {
+      "categoria_nombre": "Empleado privado",
+      "anio": 2022,
+      "periodo": "2021 a 2025",
+      "cambio_miles": 32.525908485685,
+      "etiqueta": "+33 mil"
+    },
+    {
+      "categoria_nombre": "Cuenta propia",
+      "anio": 2022,
+      "periodo": "2021 a 2025",
+      "cambio_miles": -9.06187828270264,
+      "etiqueta": "-9 mil"
+    },
+    {
+      "categoria_nombre": "Empleado de gobierno",
+      "anio": 2022,
+      "periodo": "2021 a 2025",
+      "cambio_miles": -63.2058565983499,
+      "etiqueta": "-63 mil"
+    },
+    {
+      "categoria_nombre": "Patrono",
+      "anio": 2022,
+      "periodo": "2021 a 2025",
+      "cambio_miles": -11.0563805546728,
+      "etiqueta": "-11 mil"
+    },
+    {
+      "categoria_nombre": "Empleado doméstico",
+      "anio": 2022,
+      "periodo": "2021 a 2025",
+      "cambio_miles": 28.068093516105,
+      "etiqueta": "+28 mil"
+    },
+    {
+      "categoria_nombre": "Jornalero o peón",
+      "anio": 2022,
+      "periodo": "2021 a 2025",
+      "cambio_miles": 77.0915388243231,
+      "etiqueta": "+77 mil"
+    },
+    {
+      "categoria_nombre": "Cuenta propia",
+      "anio": 2023,
+      "periodo": "2021 a 2025",
+      "cambio_miles": 7.89259052487474,
+      "etiqueta": "+8 mil"
+    },
+    {
+      "categoria_nombre": "Empleado privado",
+      "anio": 2023,
+      "periodo": "2021 a 2025",
+      "cambio_miles": 162.608965764425,
+      "etiqueta": "+163 mil"
+    },
+    {
+      "categoria_nombre": "Empleado doméstico",
+      "anio": 2023,
+      "periodo": "2021 a 2025",
+      "cambio_miles": 5.21401388160701,
+      "etiqueta": "+5 mil"
+    },
+    {
+      "categoria_nombre": "Patrono",
+      "anio": 2023,
+      "periodo": "2021 a 2025",
+      "cambio_miles": -16.0540167842253,
+      "etiqueta": "-16 mil"
+    },
+    {
+      "categoria_nombre": "Empleado de gobierno",
+      "anio": 2023,
+      "periodo": "2021 a 2025",
+      "cambio_miles": -44.0239927106458,
+      "etiqueta": "-44 mil"
+    },
+    {
+      "categoria_nombre": "Jornalero o peón",
+      "anio": 2023,
+      "periodo": "2021 a 2025",
+      "cambio_miles": -1.53826261610494,
+      "etiqueta": "-2 mil"
+    },
+    {
+      "categoria_nombre": "Empleado privado",
+      "anio": 2024,
+      "periodo": "2021 a 2025",
+      "cambio_miles": 27.6694546431082,
+      "etiqueta": "+28 mil"
+    },
+    {
+      "categoria_nombre": "Cuenta propia",
+      "anio": 2024,
+      "periodo": "2021 a 2025",
+      "cambio_miles": -15.2171003244307,
+      "etiqueta": "-15 mil"
+    },
+    {
+      "categoria_nombre": "Empleado doméstico",
+      "anio": 2024,
+      "periodo": "2021 a 2025",
+      "cambio_miles": -13.3663594579867,
+      "etiqueta": "-13 mil"
+    },
+    {
+      "categoria_nombre": "Jornalero o peón",
+      "anio": 2024,
+      "periodo": "2021 a 2025",
+      "cambio_miles": -35.6776158141893,
+      "etiqueta": "-36 mil"
+    },
+    {
+      "categoria_nombre": "Empleado de gobierno",
+      "anio": 2024,
+      "periodo": "2021 a 2025",
+      "cambio_miles": -18.1924126434712,
+      "etiqueta": "-18 mil"
+    },
+    {
+      "categoria_nombre": "Patrono",
+      "anio": 2024,
+      "periodo": "2021 a 2025",
+      "cambio_miles": -14.1466085032907,
+      "etiqueta": "-14 mil"
+    },
+    {
+      "categoria_nombre": "Empleado privado",
+      "anio": 2025,
+      "periodo": "2021 a 2025",
+      "cambio_miles": 11.8025307319509,
+      "etiqueta": "+12 mil"
+    },
+    {
+      "categoria_nombre": "Cuenta propia",
+      "anio": 2025,
+      "periodo": "2021 a 2025",
+      "cambio_miles": 97.7716062560717,
+      "etiqueta": "+98 mil"
+    },
+    {
+      "categoria_nombre": "Empleado de gobierno",
+      "anio": 2025,
+      "periodo": "2021 a 2025",
+      "cambio_miles": -53.942910173837,
+      "etiqueta": "-54 mil"
+    },
+    {
+      "categoria_nombre": "Empleado doméstico",
+      "anio": 2025,
+      "periodo": "2021 a 2025",
+      "cambio_miles": -5.17250347366092,
+      "etiqueta": "-5 mil"
+    },
+    {
+      "categoria_nombre": "Jornalero o peón",
+      "anio": 2025,
+      "periodo": "2021 a 2025",
+      "cambio_miles": -50.9394794831478,
+      "etiqueta": "-51 mil"
+    },
+    {
+      "categoria_nombre": "Patrono",
+      "anio": 2025,
+      "periodo": "2021 a 2025",
+      "cambio_miles": 4.44613516874173,
+      "etiqueta": "+4 mil"
+    },
+    {
+      "categoria_nombre": "Empleado de gobierno",
+      "anio": 2026,
+      "periodo": "2026",
+      "cambio_miles": -49.3943457006853,
+      "etiqueta": "-49 mil"
+    },
+    {
+      "categoria_nombre": "Empleado privado",
+      "anio": 2026,
+      "periodo": "2026",
+      "cambio_miles": 210.124794088999,
+      "etiqueta": "+210 mil"
+    },
+    {
+      "categoria_nombre": "Cuenta propia",
+      "anio": 2026,
+      "periodo": "2026",
+      "cambio_miles": 105.311258229697,
+      "etiqueta": "+105 mil"
+    },
+    {
+      "categoria_nombre": "Patrono",
+      "anio": 2026,
+      "periodo": "2026",
+      "cambio_miles": 27.6993274965178,
+      "etiqueta": "+28 mil"
+    },
+    {
+      "categoria_nombre": "Jornalero o peón",
+      "anio": 2026,
+      "periodo": "2026",
+      "cambio_miles": 162.399065388987,
+      "etiqueta": "+162 mil"
+    },
+    {
+      "categoria_nombre": "Empleado doméstico",
+      "anio": 2026,
+      "periodo": "2026",
+      "cambio_miles": 31.6419381004511,
+      "etiqueta": "+32 mil"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "inec-regalo-o-carbon-2026-grafico4",
+  "kind": "panel-ci",
+  "config": {
+    "mark": "bar",
+    "category": "comparacion",
+    "series": "prueba",
+    "value": "cambio",
+    "low": "inferior",
+    "high": "superior",
+    "label": "etiqueta",
+    "category_order": ["Noviembre de 2025 a\nnoviembre de 2026", "Octubre a noviembre\nde 2026", "Trimestre de septiembre\na noviembre, 2025 a 2026"],
+    "series_order": ["Significativo: el intervalo no toca el cero", "No significativo: el intervalo toca el cero"],
+    "palette": {
+      "Significativo: el intervalo no toca el cero": "#A8363D",
+      "No significativo: el intervalo toca el cero": "#5F6B76"
+    },
+    "bar_width": 0.42,
+    "value_domain": [-4, 12],
+    "value_ticks": [-4, -2, 0, 2, 4, 6, 8, 10, 12],
+    "value_label": "Cambio",
+    "value_unit": "puntos",
+    "decimals": 1,
+    "height": 380,
+    "panels": [
+      {
+        "y_label": "Cambio de la tasa de empleo adecuado (puntos porcentuales)"
+      }
+    ]
+  },
+  "source_script": "code/analysis/23_export_observable_json.R",
+  "data": [
+    {
+      "comparacion": "Noviembre de 2025 a\nnoviembre de 2026",
+      "prueba": "No significativo: el intervalo toca el cero",
+      "cambio": 4.9695524059447,
+      "inferior": -0.823647944706686,
+      "superior": 10.7627527565961,
+      "etiqueta": "+5,0 puntos"
+    },
+    {
+      "comparacion": "Octubre a noviembre\nde 2026",
+      "prueba": "Significativo: el intervalo no toca el cero",
+      "cambio": 6.13681941816673,
+      "inferior": 1.07964588872481,
+      "superior": 11.1939929476087,
+      "etiqueta": "+6,1 puntos"
+    },
+    {
+      "comparacion": "Trimestre de septiembre\na noviembre, 2025 a 2026",
+      "prueba": "No significativo: el intervalo toca el cero",
+      "cambio": 0.339807951706213,
+      "inferior": -2.61938747820227,
+      "superior": 3.2990033816147,
+      "etiqueta": "+0,3 puntos"
+    }
+  ]
+}

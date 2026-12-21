@@ -1,0 +1,473 @@
+{
+  "id": "inec-regalo-o-carbon-2026-grafico1",
+  "kind": "line",
+  "config": {
+    "x": "mes",
+    "y": "valor",
+    "series": "anio",
+    "x_tip": "mes_nombre",
+    "y_label": "Tasa de empleo adecuado (%)",
+    "y_domain": [29.5, 43],
+    "y_ticks": [30, 32, 34, 36, 38, 40, 42],
+    "palette": {
+      "2021": "#5F6B76",
+      "2022": "#5F6B76",
+      "2023": "#5F6B76",
+      "2024": "#5F6B76",
+      "2025": "#5F6B76",
+      "2026": "#A8363D"
+    },
+    "line_widths": {
+      "2021": 1.4,
+      "2022": 1.4,
+      "2023": 1.4,
+      "2024": 1.4,
+      "2025": 1.4,
+      "2026": 3
+    },
+    "line_dashes": {
+      "2021": "5,4",
+      "2022": "5,4",
+      "2023": "5,4",
+      "2024": "5,4",
+      "2025": "5,4"
+    },
+    "annotations": [
+      {
+        "x": "​​​​​​​​​​​nov",
+        "y": 42.55,
+        "text": "41,3 %",
+        "anchor": "middle"
+      }
+    ]
+  },
+  "source_script": "code/analysis/23_export_observable_json.R",
+  "data": [
+    {
+      "anio": "2021",
+      "mes": "​ene",
+      "mes_nombre": "ene 2021",
+      "valor": 32.0033246874315
+    },
+    {
+      "anio": "2021",
+      "mes": "​​feb",
+      "mes_nombre": "feb 2021",
+      "valor": 31.2691528223638
+    },
+    {
+      "anio": "2021",
+      "mes": "​​​mar",
+      "mes_nombre": "mar 2021",
+      "valor": 31.6279587803697
+    },
+    {
+      "anio": "2021",
+      "mes": "​​​​abr",
+      "mes_nombre": "abr 2021",
+      "valor": 30.8227260776825
+    },
+    {
+      "anio": "2021",
+      "mes": "​​​​​may",
+      "mes_nombre": "may 2021",
+      "valor": 30.2193146376963
+    },
+    {
+      "anio": "2021",
+      "mes": "​​​​​​jun",
+      "mes_nombre": "jun 2021",
+      "valor": 31.2536951444512
+    },
+    {
+      "anio": "2021",
+      "mes": "​​​​​​​jul",
+      "mes_nombre": "jul 2021",
+      "valor": 31.7935754178127
+    },
+    {
+      "anio": "2021",
+      "mes": "​​​​​​​​ago",
+      "mes_nombre": "ago 2021",
+      "valor": 32.4419002813134
+    },
+    {
+      "anio": "2021",
+      "mes": "​​​​​​​​​sep",
+      "mes_nombre": "sep 2021",
+      "valor": 33.5379861870794
+    },
+    {
+      "anio": "2021",
+      "mes": "​​​​​​​​​​oct",
+      "mes_nombre": "oct 2021",
+      "valor": 31.9617357437397
+    },
+    {
+      "anio": "2021",
+      "mes": "​​​​​​​​​​​nov",
+      "mes_nombre": "nov 2021",
+      "valor": 33.7032124555216
+    },
+    {
+      "anio": "2021",
+      "mes": "​​​​​​​​​​​​dic",
+      "mes_nombre": "dic 2021",
+      "valor": 33.9408521775607
+    },
+    {
+      "anio": "2022",
+      "mes": "​ene",
+      "mes_nombre": "ene 2022",
+      "valor": 33.0773472425792
+    },
+    {
+      "anio": "2022",
+      "mes": "​​feb",
+      "mes_nombre": "feb 2022",
+      "valor": 31.6591436023783
+    },
+    {
+      "anio": "2022",
+      "mes": "​​​mar",
+      "mes_nombre": "mar 2022",
+      "valor": 32.7281467109529
+    },
+    {
+      "anio": "2022",
+      "mes": "​​​​abr",
+      "mes_nombre": "abr 2022",
+      "valor": 32.499235805474
+    },
+    {
+      "anio": "2022",
+      "mes": "​​​​​may",
+      "mes_nombre": "may 2022",
+      "valor": 33.2216613684292
+    },
+    {
+      "anio": "2022",
+      "mes": "​​​​​​jun",
+      "mes_nombre": "jun 2022",
+      "valor": 34.0493591879544
+    },
+    {
+      "anio": "2022",
+      "mes": "​​​​​​​jul",
+      "mes_nombre": "jul 2022",
+      "valor": 32.0860453009533
+    },
+    {
+      "anio": "2022",
+      "mes": "​​​​​​​​ago",
+      "mes_nombre": "ago 2022",
+      "valor": 33.3238549344086
+    },
+    {
+      "anio": "2022",
+      "mes": "​​​​​​​​​sep",
+      "mes_nombre": "sep 2022",
+      "valor": 35.4047183639681
+    },
+    {
+      "anio": "2022",
+      "mes": "​​​​​​​​​​oct",
+      "mes_nombre": "oct 2022",
+      "valor": 33.7412922053503
+    },
+    {
+      "anio": "2022",
+      "mes": "​​​​​​​​​​​nov",
+      "mes_nombre": "nov 2022",
+      "valor": 35.582072584226
+    },
+    {
+      "anio": "2022",
+      "mes": "​​​​​​​​​​​​dic",
+      "mes_nombre": "dic 2022",
+      "valor": 36.0356351284902
+    },
+    {
+      "anio": "2023",
+      "mes": "​ene",
+      "mes_nombre": "ene 2023",
+      "valor": 34.811180240706
+    },
+    {
+      "anio": "2023",
+      "mes": "​​feb",
+      "mes_nombre": "feb 2023",
+      "valor": 32.9493689132477
+    },
+    {
+      "anio": "2023",
+      "mes": "​​​mar",
+      "mes_nombre": "mar 2023",
+      "valor": 34.5882395702098
+    },
+    {
+      "anio": "2023",
+      "mes": "​​​​abr",
+      "mes_nombre": "abr 2023",
+      "valor": 35.1680929451559
+    },
+    {
+      "anio": "2023",
+      "mes": "​​​​​may",
+      "mes_nombre": "may 2023",
+      "valor": 36.3679641077091
+    },
+    {
+      "anio": "2023",
+      "mes": "​​​​​​jun",
+      "mes_nombre": "jun 2023",
+      "valor": 34.4595021406576
+    },
+    {
+      "anio": "2023",
+      "mes": "​​​​​​​jul",
+      "mes_nombre": "jul 2023",
+      "valor": 35.4748380511148
+    },
+    {
+      "anio": "2023",
+      "mes": "​​​​​​​​ago",
+      "mes_nombre": "ago 2023",
+      "valor": 34.9736867561709
+    },
+    {
+      "anio": "2023",
+      "mes": "​​​​​​​​​sep",
+      "mes_nombre": "sep 2023",
+      "valor": 35.4662041604896
+    },
+    {
+      "anio": "2023",
+      "mes": "​​​​​​​​​​oct",
+      "mes_nombre": "oct 2023",
+      "valor": 34.8250290835857
+    },
+    {
+      "anio": "2023",
+      "mes": "​​​​​​​​​​​nov",
+      "mes_nombre": "nov 2023",
+      "valor": 35.7712547596007
+    },
+    {
+      "anio": "2023",
+      "mes": "​​​​​​​​​​​​dic",
+      "mes_nombre": "dic 2023",
+      "valor": 35.9168449505472
+    },
+    {
+      "anio": "2024",
+      "mes": "​ene",
+      "mes_nombre": "ene 2024",
+      "valor": 34.7479883392279
+    },
+    {
+      "anio": "2024",
+      "mes": "​​feb",
+      "mes_nombre": "feb 2024",
+      "valor": 33.9365289998796
+    },
+    {
+      "anio": "2024",
+      "mes": "​​​mar",
+      "mes_nombre": "mar 2024",
+      "valor": 34.4432356295942
+    },
+    {
+      "anio": "2024",
+      "mes": "​​​​abr",
+      "mes_nombre": "abr 2024",
+      "valor": 33.6198014544133
+    },
+    {
+      "anio": "2024",
+      "mes": "​​​​​may",
+      "mes_nombre": "may 2024",
+      "valor": 33.414998673136
+    },
+    {
+      "anio": "2024",
+      "mes": "​​​​​​jun",
+      "mes_nombre": "jun 2024",
+      "valor": 35.4236624112352
+    },
+    {
+      "anio": "2024",
+      "mes": "​​​​​​​jul",
+      "mes_nombre": "jul 2024",
+      "valor": 34.8637234557009
+    },
+    {
+      "anio": "2024",
+      "mes": "​​​​​​​​ago",
+      "mes_nombre": "ago 2024",
+      "valor": 34.3438089282391
+    },
+    {
+      "anio": "2024",
+      "mes": "​​​​​​​​​sep",
+      "mes_nombre": "sep 2024",
+      "valor": 36.1364614001648
+    },
+    {
+      "anio": "2024",
+      "mes": "​​​​​​​​​​oct",
+      "mes_nombre": "oct 2024",
+      "valor": 35.2935856189359
+    },
+    {
+      "anio": "2024",
+      "mes": "​​​​​​​​​​​nov",
+      "mes_nombre": "nov 2024",
+      "valor": 33.6934909701843
+    },
+    {
+      "anio": "2024",
+      "mes": "​​​​​​​​​​​​dic",
+      "mes_nombre": "dic 2024",
+      "valor": 33.0290587184488
+    },
+    {
+      "anio": "2025",
+      "mes": "​ene",
+      "mes_nombre": "ene 2025",
+      "valor": 34.0334397537501
+    },
+    {
+      "anio": "2025",
+      "mes": "​​feb",
+      "mes_nombre": "feb 2025",
+      "valor": 35.4268722516787
+    },
+    {
+      "anio": "2025",
+      "mes": "​​​mar",
+      "mes_nombre": "mar 2025",
+      "valor": 34.1533605529953
+    },
+    {
+      "anio": "2025",
+      "mes": "​​​​abr",
+      "mes_nombre": "abr 2025",
+      "valor": 35.7720807100107
+    },
+    {
+      "anio": "2025",
+      "mes": "​​​​​may",
+      "mes_nombre": "may 2025",
+      "valor": 35.1892533630633
+    },
+    {
+      "anio": "2025",
+      "mes": "​​​​​​jun",
+      "mes_nombre": "jun 2025",
+      "valor": 35.8707069247007
+    },
+    {
+      "anio": "2025",
+      "mes": "​​​​​​​jul",
+      "mes_nombre": "jul 2025",
+      "valor": 38.6034312673727
+    },
+    {
+      "anio": "2025",
+      "mes": "​​​​​​​​ago",
+      "mes_nombre": "ago 2025",
+      "valor": 35.1044571940225
+    },
+    {
+      "anio": "2025",
+      "mes": "​​​​​​​​​sep",
+      "mes_nombre": "sep 2025",
+      "valor": 37.0157765679834
+    },
+    {
+      "anio": "2025",
+      "mes": "​​​​​​​​​​oct",
+      "mes_nombre": "oct 2025",
+      "valor": 37.4100218026296
+    },
+    {
+      "anio": "2025",
+      "mes": "​​​​​​​​​​​nov",
+      "mes_nombre": "nov 2025",
+      "valor": 36.3203135851515
+    },
+    {
+      "anio": "2025",
+      "mes": "​​​​​​​​​​​​dic",
+      "mes_nombre": "dic 2025",
+      "valor": 37.0688055164502
+    },
+    {
+      "anio": "2026",
+      "mes": "​ene",
+      "mes_nombre": "ene 2026",
+      "valor": 36.6155639104475
+    },
+    {
+      "anio": "2026",
+      "mes": "​​feb",
+      "mes_nombre": "feb 2026",
+      "valor": 37.0813868616585
+    },
+    {
+      "anio": "2026",
+      "mes": "​​​mar",
+      "mes_nombre": "mar 2026",
+      "valor": 32.0600147894681
+    },
+    {
+      "anio": "2026",
+      "mes": "​​​​abr",
+      "mes_nombre": "abr 2026",
+      "valor": 34.2737453303037
+    },
+    {
+      "anio": "2026",
+      "mes": "​​​​​may",
+      "mes_nombre": "may 2026",
+      "valor": 36.6015539719963
+    },
+    {
+      "anio": "2026",
+      "mes": "​​​​​​jun",
+      "mes_nombre": "jun 2026",
+      "valor": 33.8002942224316
+    },
+    {
+      "anio": "2026",
+      "mes": "​​​​​​​jul",
+      "mes_nombre": "jul 2026",
+      "valor": 34.2697987457977
+    },
+    {
+      "anio": "2026",
+      "mes": "​​​​​​​​ago",
+      "mes_nombre": "ago 2026",
+      "valor": 36.8112679713932
+    },
+    {
+      "anio": "2026",
+      "mes": "​​​​​​​​​sep",
+      "mes_nombre": "sep 2026",
+      "valor": 35.381329041977
+    },
+    {
+      "anio": "2026",
+      "mes": "​​​​​​​​​​oct",
+      "mes_nombre": "oct 2026",
+      "valor": 35.1530465729293
+    },
+    {
+      "anio": "2026",
+      "mes": "​​​​​​​​​​​nov",
+      "mes_nombre": "nov 2026",
+      "valor": 41.2898659910961
+    }
+  ]
+}
