@@ -84,7 +84,7 @@ En los empleados privados, los jornaleros, la construcción, el alojamiento y co
 
 ¿Son empleos formales, con afiliación al IESS? Solo en parte. La ENEMDU le pregunta a cada persona si está afiliada o cubierta por algún seguro. De las 487.000 personas más con empleo adecuado en noviembre, 210.000 dicen tener el seguro general o el voluntario del IESS, y 277.000 no: 237.000 no tienen ningún seguro del IESS y 40.000 tienen el seguro campesino. Lo más raro está entre quienes no tienen IESS: de 2021 a 2025, su empleo adecuado se movió de octubre a noviembre entre 130.000 personas menos y 48.000 más, y en 2026 subió 237.000.[^iess]
 
-La encuesta tampoco cuadra con los registros del IESS. Según la ENEMDU, entre octubre y noviembre de 2026 hubo 164.000 personas más con trabajo y con el seguro general o voluntario del IESS. El [Registro de Empleo en la Seguridad Social](https://www.ecuadorencifras.gob.ec/registro-de-empleo-en-la-seguridad-social-2026/), que el INEC arma con los datos de afiliados del IESS, no se mueve así: de octubre a noviembre de 2025 sumó 7.000 personas, y de junio de 2025 a junio de 2026, 71.000. Lo que no sabemos es qué pasó en noviembre de 2026, porque ese registro llega solo hasta junio. Hasta ahí, eso sí, los afiliados no bajaban: subían 2,1 % en un año.
+La encuesta tampoco cuadra con los registros del IESS. Según la ENEMDU, entre octubre y noviembre de 2026 hubo 164.000 personas más con trabajo y con el seguro general o voluntario del IESS. El [visor de afiliados activos del IESS](https://www.iess.gob.ec/visor-afiliados-activos/), que cuenta a los afiliados a esos dos seguros, no muestra ese aumento: en octubre tenía 3.618.373 y en noviembre, 3.617.751, es decir, 622 menos. Los afiliados no vienen cayendo, porque en el último año subieron 2,4 %. Pero de octubre a noviembre no se movieron, mientras la encuesta dice que aumentaron en 164.000.
 
 En resumen, el salto se concentra en asalariados privados, jornaleros y construcción, y no se parece a ningún paso de octubre a noviembre de los cinco años anteriores. Nada de lo que publicó el INEC lo explica.
 
@@ -163,7 +163,7 @@ El INEC volvió, y eso se agradece (muchísimo). Pero volvió con seis meses de 
 
 Mi temor es que, mientras el problema del marco siga sin resolverse, volvamos a encontrarnos con cifras demoradas. El paso al censo de 2022 sigue pendiente, y cuando el INEC lo retome tendrá que hacer el empalme que dejó sin hacer en abril. Si no lo planifica desde ya, el próximo apagón estadístico puede estar a la vuelta de la esquina.
 
-Lo que todavía no sabemos es si el 41,3 % es un regalo o carbón. Si en diciembre el empleo adecuado se queda cerca de ese nivel, y el [Registro de Empleo en la Seguridad Social](https://www.ecuadorencifras.gob.ec/registro-de-empleo-en-la-seguridad-social-2026/), que hoy llega solo hasta junio, muestra más afiliados al IESS en octubre y noviembre, el salto habrá sido real y será una buena noticia. Si diciembre vuelve a 35 % y las afiliaciones no se mueven, habrá sido un mes atípico que, justo, llegó con nota de prensa.
+Lo que todavía no sabemos es si el 41,3 % es un regalo o carbón. Si en diciembre el empleo adecuado se queda cerca de ese nivel y los afiliados del IESS empiezan a subir como dice la encuesta, el salto habrá sido real y será una buena noticia. Si diciembre vuelve a 35 % y los afiliados siguen sin moverse, habrá sido un mes atípico que, justo, llegó con nota de prensa.
 
 Un regalo sin tarjeta siempre se abre con dudas. Para la próxima Navidad, le pediría a Papá Noel que tengamos cifras económicas a tiempo, y bien explicadas.
 
@@ -180,6 +180,7 @@ Un regalo sin tarjeta siempre se abre con dudas. Para la próxima Navidad, le pe
 - Expreso (2026). [Jóvenes en Acción: Noboa firma decreto para una nueva fase con 700.000 cupos](https://www.expreso.ec/tramites-y-servicios/jovenes-accion-noboa-firma-decreto-nueva-fase-700-000-cupos-inscribirse-299565.html).
 - Expreso (2026). [Feriados de noviembre de 2026 en Ecuador: fechas y nuevo día de descanso](https://www.expreso.ec/ecuador/feriados-noviembre-2026-ecuador-fechas-nuevo-dia-descanso-296794.html).
 - FMI (2026). [Sexta revisión del acuerdo SAF, comunicado 26/377 e informe de país 26/300](https://www.imf.org/en/news/articles/2026/11/24/pr26377-imf-exec-board-concludes-sixth-review-of-the-extended-fund-facility-arrangement).
+- IESS (2026). [Visor de afiliados activos](https://www.iess.gob.ec/visor-afiliados-activos/). Consultado el 21 de diciembre de 2026.
 - INEC (2021, marzo). [ENEMDU: cálculo de errores estándar y declaración de muestras complejas](https://www.ecuadorencifras.gob.ec/documentos/web-inec/EMPLEO/2021/Enero-2021/202101_ENEMDU_Calculo%20de%20errores%20estandar%20y%20declaracion%20de%20muestras%20complejas.pdf).
 - INEC (2021). [ENEMDU: pruebas de significancia estadística](https://www.ecuadorencifras.gob.ec/documentos/web-inec/EMPLEO/2021/Enero-2021/202101_ENEMDU_Pruebas%20de%20significancia%20estadistica.pdf).
 - INEC (2024). [Estimaciones y proyecciones de población, revisión 2024](https://www.ecuadorencifras.gob.ec/proyecciones-poblacionales/).
@@ -188,7 +189,6 @@ Un regalo sin tarjeta siempre se abre con dudas. Para la próxima Navidad, le pe
 - INEC (2026, 20 de abril). [Acta de terminación del contrato EC-INEC-533831-CS-INDV](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Adquisiciones/Procesos_adquisiciones_Banco_Mundial/2026/enemdu-enciet-533831/2.1_acta_de_terminacion_de_contrato.pdf).
 - INEC (2026, 20 de diciembre). [El empleo adecuado en el país pasa a 41,3 % en noviembre de 2026](https://www.ecuadorencifras.gob.ec/institucional/el-empleo-adecuado-en-el-pais-pasa-a-413-en-noviembre-de-2026-frente-al-363-de-noviembre-de-2025/).
 - INEC. [Pobreza por ingresos: resultados 2025](https://www.ecuadorencifras.gob.ec/pobreza-por-ingresos-resultados-2025/).
-- INEC. [Registro de Empleo en la Seguridad Social 2026](https://www.ecuadorencifras.gob.ec/registro-de-empleo-en-la-seguridad-social-2026/).
 - Metro Ecuador (2026, 18 de octubre). [Jóvenes en Acción 2026: fechas de pago](https://www.metroecuador.com.ec/noticias/2026/10/18/jovenes-en-accion-2026-estas-son-las-fechas-de-pago-de-los-usd-800-y-quienes-recibiran-el-dinero/).
 - Primicias (2026). [Pago del décimo tercer sueldo al sector público el 16 de noviembre](https://www.primicias.ec/politica/pago-decimo-tercer-sueldo-16noviembre-sector-publico-daniel-noboa-133774/).
 - Sánchez Pazmiño, D. (2026). [Apagón estadístico: ¿qué está pasando en el INEC en 2026?](https://elquantificador.org/post/economia/2026-10-09-apagon-estadistico-inec/) El Quantificador.
@@ -200,7 +200,7 @@ Un regalo sin tarjeta siempre se abre con dudas. Para la próxima Navidad, le pe
 
 [^3]: El salto tampoco viene de qué provincias le tocaron a la encuesta ese mes. Si a cada provincia le doy el mismo peso todos los meses (su promedio de junio a noviembre de 2025 y 2026), la tasa igual sube de 36,6 % en octubre a 42,4 % en noviembre.
 
-[^iess]: Uso la pregunta 5 de la ENEMDU, que pregunta si la persona “está afiliada o cubierta” por un seguro, y cuento como afiliado a quien menciona el seguro general o el voluntario del IESS. Es lo que dice cada persona, no el registro del IESS, que además cuenta distinto: incluye el seguro campesino y deja fuera a los afiliados voluntarios. Por separado, ninguno de los dos aumentos de noviembre de 2026 es estadísticamente significativo, porque al partir la muestra cada grupo queda con menos casos: el de los afiliados tiene un error estándar de 170.000 personas y el de quienes no tienen IESS, de 162.000. El salto de la tasa total sí es significativo.
+[^iess]: Uso la pregunta 5 de la ENEMDU, que pregunta si la persona “está afiliada o cubierta” por un seguro, y cuento como afiliado a quien menciona el seguro general o el voluntario del IESS. Es lo que dice cada persona, no lo que registra el IESS. El visor del IESS cuenta a los afiliados activos al seguro general y al voluntario, sin el seguro campesino y sin contar dos veces a quien tiene dos afiliaciones. Por separado, ninguno de los dos aumentos de noviembre de 2026 es estadísticamente significativo, porque al partir la muestra cada grupo queda con menos casos: el de los afiliados tiene un error estándar de 170.000 personas y el de quienes no tienen IESS, de 162.000. El salto de la tasa total sí es significativo.
 
 [^5]: La comparación que la nota no menciona, la de octubre a noviembre de 2026, sí es significativa con el mismo método: 6,1 puntos, con un error de 2,6.
 
