@@ -15,13 +15,13 @@ tags:
 description: El INEC volvió el 20 de diciembre con seis meses de cifras de empleo, un salto del empleo adecuado en noviembre que nadie explica y ninguna palabra sobre el atraso ni sobre el marco muestral que dejó a medio camino.
 draft: false
 thumbnail: images/thumbnail.png
-doc_id: QNT-6505-239E-A7B1
+doc_id: QNT-70E4-1501-BDD6
 edition: Julio-Diciembre 2026
 ---
 
 ![Ilustración de una calle de Quito de noche en Navidad, con personas trabajando bajo una línea de luz que da un salto hacia arriba. Imagen generada con inteligencia artificial.](images/thumbnail.png)
 
-*El INEC volvió. Después de seis meses sin cifras de empleo, el 20 de diciembre publicó todo de golpe, con una nota de prensa que celebra el empleo adecuado más alto de la serie reciente y ni una palabra sobre el atraso. Como dicen los chicos, nos ghosteó y ahora finge demencia. Revisando los tabulados, los microdatos y los documentos del INEC, Banco Mundial y FMI, encuentro un salto en noviembre que nadie explica y un cambio de marco muestral que se quedó a medio camino.*
+*El INEC volvió. Después de seis meses sin cifras de empleo, el 20 de diciembre publicó todo de golpe, con una nota de prensa que celebra un empleo adecuado de 41,3 %, el más alto desde 2021, y ni una palabra sobre el atraso. Como dicen los chicos, nos ghosteó y ahora finge demencia. Revisando los tabulados, los microdatos y los documentos del INEC, Banco Mundial y FMI, encuentro un salto en noviembre que nadie explica y un cambio de marco muestral que se quedó a medio camino.*
 
 Cuando alguien te *ghostea* o te deja en visto[^1], y luego vuelve de la nada con regalos y cumplidos en mano, ¿qué haces? Muchos ya se lo habrán preguntado, y resuelto. Sin embargo, cuando el que te ghosteó es la agencia estadística oficial de tu país (y se fue en el momento más crítico), ¿qué se debe hacer? En mis 10 años de carrera como economista no se me había ocurrido esa situación. Hoy escribo sobre ella.
 
@@ -58,7 +58,7 @@ Para entender lo que pasó, hay que mirar cómo se calcula la tasa. Divide a las
 
 La PEA más pequeña pesa poco. De los 6,1 puntos que subió la tasa frente a octubre, 5,5 vienen de 487.000 personas más con empleo adecuado en un solo mes, y apenas 0,6 de una PEA con 127.000 personas menos. Frente a noviembre de 2025 el reparto es parecido: 3,9 de los 5,0 puntos vienen de 351.000 personas más con empleo adecuado, y 1,0 de una PEA con 220.000 personas menos y una población inactiva con 404.000 más.
 
-¿De dónde salió casi medio millón de empleos adecuados en un mes, entonces? No de gente que antes no trabajaba: entre octubre y noviembre, el total de personas con trabajo bajó en unas 100.000. Según la encuesta, fueron personas que ya trabajaban y que en noviembre declararon ganar más y trabajar más horas, lo que implica que solo cambió la “distribución” de las categorías de empleados.
+¿De dónde salió casi medio millón de empleos adecuados en un mes, entonces? No de gente que antes no trabajaba: entre octubre y noviembre, el total de personas con trabajo bajó en unas 100.000. Según la encuesta, fueron personas que ya trabajaban y que en noviembre declararon ganar más y trabajar más horas. Es decir, no aparecieron empleos nuevos: cambió la categoría de empleo en la que la encuesta ubica a quienes ya trabajaban.
 
 La ENEMDU reparte a cada persona con trabajo en cajones. Tiene empleo adecuado quien gana al menos el salario básico y trabaja 40 horas o más a la semana. A quien le falta una de esas dos cosas y quiere trabajar más, la encuesta lo cuenta en el subempleo; a quien le falta pero no busca más, en “otro empleo no pleno”. En noviembre, el cajón del empleo adecuado ganó 487.000 personas, y los otros dos perdieron 618.000. Para cambiar de cajón hay que ganar más, trabajar más horas, o las dos cosas. En noviembre pasaron las dos a la vez. La parte de las personas con trabajo que trabajó 40 horas o más subió de 57,6 % a 60,9 %, y el ingreso también subió, como muestra el gráfico 2.
 
@@ -68,7 +68,7 @@ La ENEMDU reparte a cada persona con trabajo en cajones. Tiene empleo adecuado q
 
 *Fuente: INEC, ENEMDU, microdatos de noviembre de 2025 y de octubre y noviembre de 2026. Cálculos propios con el diseño muestral de la encuesta. Nota: ingreso laboral mensual en dólares corrientes. Solo ocupados con ingreso reportado; los trabajadores no remunerados no reportan ingreso. Los tramos usan el salario básico de 2026, 482 dólares, en los tres meses.*
 
-Entre octubre y noviembre de 2026, los ocupados que ganan menos que el salario básico de 482 dólares bajaron en 660.000, y los que ganan 482 dólares o más subieron en 482.000. Según el INEC, medio millón de personas habría cruzado la línea del salario básico en cuatro semanas. Y casi todas habrían quedado apenas por encima de la línea: el tramo de 482 a 599 dólares ganó 292.000 ocupados, seis de cada diez del aumento. La caída, en cambio, no se concentró justo debajo del salario básico: el tramo de 400 a 481 dólares perdió 173.000, pero los de 200 a 399 y de menos de 200 perdieron 250.000 y 236.000.
+Entre octubre y noviembre de 2026, los ocupados que ganan menos que el salario básico de 482 dólares bajaron en 660.000, y los que ganan 482 dólares o más subieron en 482.000. Según los microdatos del INEC, medio millón de personas habría cruzado la línea del salario básico en cuatro semanas. Y casi todas habrían quedado apenas por encima de la línea: el tramo de 482 a 599 dólares ganó 292.000 ocupados, seis de cada diez del aumento. La caída, en cambio, no se concentró justo debajo del salario básico: el tramo de 400 a 481 dólares perdió 173.000, pero los de 200 a 399 y de menos de 200 perdieron 250.000 y 236.000.
 
 ¿En dónde aparecen? Los jornaleros y peones (asalariados que se contratan por día, por semana o por obra, sobre todo en el campo y la construcción) con empleo adecuado pasaron de 126.000 a 289.000: más del doble en un mes. En construcción hay 125.000 personas más con empleo adecuado, aunque el total de ocupados en esa rama bajó en 105.000. En alojamiento y comidas hay 114.000 más. Y en el sector público el empleo adecuado bajó: todo el aumento está en el sector privado.
 
@@ -98,7 +98,7 @@ A simple vista, el salto no tiene una explicación económica, y solo el INEC pu
 
 # El INEC celebró un cambio que su propio método no da por significativo
 
-La nota de prensa del INEC llama a la subida del empleo adecuado frente a noviembre de 2025 un “incremento significativo”. Con el [método del propio INEC](https://www.ecuadorencifras.gob.ec/documentos/web-inec/EMPLEO/2021/Enero-2021/202101_ENEMDU_Pruebas%20de%20significancia%20estadistica.pdf), no lo es. La tasa subió 5,0 puntos, con un error de 3,0. Si en realidad no hubiera cambiado nada, una diferencia así saldría solo por el azar de la muestra en 9 de cada 100 encuestas, y el INEC exige que sean menos de 5 para llamar significativo a un cambio.[^5]
+El INEC puso la subida nacional del empleo adecuado frente a noviembre de 2025, de 36,3 % a 41,3 %, como titular de su nota de prensa y de sus publicaciones en X y LinkedIn; en X la acompañó con la foto de una trabajadora sonriente. Con el [método del propio INEC](https://www.ecuadorencifras.gob.ec/documentos/web-inec/EMPLEO/2021/Enero-2021/202101_ENEMDU_Pruebas%20de%20significancia%20estadistica.pdf), ese aumento no es significativo. La nota tampoco dice que lo sea: ese calificativo lo usa para el aumento urbano (4,8 puntos) y el de los jóvenes (8,2 puntos). La tasa nacional subió 5,0 puntos, con un error de 3,0. Si en realidad no hubiera cambiado nada, una diferencia así saldría solo por el azar de la muestra en 9 de cada 100 encuestas, y el INEC exige que sean menos de 5 para llamar significativo a un cambio.[^5]
 
 El gráfico 4 pone las tres formas de comparar una al lado de la otra. Cada barra es el margen de error del cambio: si toca la línea del cero, el cambio puede ser azar de la muestra. Solo se separa del cero la barra de octubre a noviembre, el salto extraño de la sección anterior.
 
@@ -124,7 +124,7 @@ Suena raro que una agencia estadística prefiera quedarse con un marco de hace d
 
 # La pobreza no llegó, pero ya se celebró
 
-El 23 de noviembre, al aprobar la sexta revisión del acuerdo con Ecuador, el FMI destacó que la pobreza estaba “en su nivel más bajo desde 2007” ([comunicado](https://www.imf.org/en/news/articles/2026/11/24/pr26377-imf-exec-board-concludes-sixth-review-of-the-extended-fund-facility-arrangement)). Hablaba de diciembre de 2025, cuando la pobreza por ingresos llegó a 21,4 %. Esa era la última cifra oficial, porque la de junio de 2026 sale de la ENEMDU de junio, que el INEC tenía levantada pero no había publicado.
+El 23 de noviembre, al aprobar la sexta revisión del acuerdo con Ecuador, el FMI destacó que la pobreza había llegado a su nivel más bajo desde 2007 ([comunicado](https://www.imf.org/en/news/articles/2026/11/24/pr26377-imf-exec-board-concludes-sixth-review-of-the-extended-fund-facility-arrangement)). Hablaba de diciembre de 2025, cuando la pobreza por ingresos llegó a 21,4 %. Esa era la última cifra oficial, porque la de junio de 2026 sale de la ENEMDU de junio, que el INEC tenía levantada pero no había publicado.
 
 El 20 de diciembre, el INEC por fin publicó la base de junio, pero no la tasa de pobreza ni el coeficiente de Gini: su [página de pobreza](https://www.ecuadorencifras.gob.ec/pobreza-por-ingresos-resultados-2025/) todavía muestra solo junio y diciembre de 2025. La cifra igual se puede calcular con el método exacto del INEC, porque la base trae la marca de pobreza de cada persona. En junio de 2026, 22,6 % de la población era pobre por ingresos y 9,8 % vivía en pobreza extrema.
 
@@ -134,7 +134,7 @@ El 20 de diciembre, el INEC por fin publicó la base de junio, pero no la tasa d
 
 *Fuente: INEC, tabulados de pobreza y microdatos de la ENEMDU de junio de 2026. Elaboración propia. Nota: junio de 2026, a la derecha de la línea punteada vertical, es un cálculo propio con el método del INEC, no una cifra oficial. Las líneas punteadas grises son los límites del intervalo de confianza al 95 %: los que publica el INEC y, para junio de 2026, el calculado con el diseño de la encuesta.*
 
-Frente a diciembre de 2025, la pobreza subió 1,3 puntos y la pobreza extrema, 1,5. Ninguno de los dos aumentos es estadísticamente significativo, así que no se puede afirmar que la pobreza creció. Con la misma vara, tampoco se puede afirmar que la de diciembre de 2025 fue la más baja desde 2007: desde 2021, los intervalos de confianza son tan anchos que ese 21,4 % no se distingue del 28,0 % de diciembre de 2024 ni del 21,5 % de diciembre de 2017. Lo que sí muestran los datos es que, en el primer semestre de 2026, la pobreza dejó de bajar.
+Frente a diciembre de 2025, la pobreza subió 1,3 puntos y la pobreza extrema, 1,5. Ninguno de los dos aumentos es estadísticamente significativo, así que no se puede afirmar que la pobreza creció. Con la misma vara, tampoco se puede afirmar que la de diciembre de 2025 fue la más baja desde 2007: desde 2021, los márgenes de error que publica el propio INEC son tan grandes que, con su prueba de significancia, ese 21,4 % no es estadísticamente distinto del 28,0 % de diciembre de 2024 ni del 21,5 % de diciembre de 2017. Lo que sí muestran los datos es que, en el primer semestre de 2026, la pobreza dejó de bajar.
 
 # Se votó sin cifras el 29 de noviembre
 
