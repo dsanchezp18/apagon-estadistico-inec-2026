@@ -1,6 +1,6 @@
 ---
 title: 'El INEC nos dejó en visto seis meses y volvió para Navidad: ¿regalo o carbón?'
-short_title: Navidad con datos
+short_title: 'INEC: ¿regalo o carbón?'
 date: '2026-12-21'
 slug: inec-regalo-o-carbon
 url: https://elquantificador.org/post/economia/2026-12-21-inec-regalo-o-carbon/
@@ -13,10 +13,12 @@ tags:
 - Mercado laboral
 - Datos públicos
 description: El INEC volvió el 20 de diciembre con seis meses de cifras de empleo, un salto del empleo adecuado en noviembre que nadie explica y ninguna palabra sobre el atraso ni sobre el marco muestral que dejó a medio camino.
-draft: true
-thumbnail: images/grafico1.png
+draft: false
+thumbnail: images/thumbnail.png
 edition: Julio-Diciembre 2026
 ---
+
+![Ilustración de una calle de Quito de noche en Navidad, con personas trabajando bajo una línea de luz que da un salto hacia arriba. Imagen generada con inteligencia artificial.](images/thumbnail.png)
 
 *El INEC volvió. Después de seis meses sin cifras de empleo, el 20 de diciembre publicó todo de golpe, con una nota de prensa que celebra el empleo adecuado más alto de la serie reciente y ni una palabra sobre el atraso. Como dicen los chicos, nos ghosteó y ahora finge demencia. Revisando los tabulados, los microdatos y los documentos del INEC, Banco Mundial y FMI, encuentro un salto en noviembre que nadie explica y un cambio de marco muestral que se quedó a medio camino.*
 
