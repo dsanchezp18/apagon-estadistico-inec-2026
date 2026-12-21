@@ -15,7 +15,7 @@ tags:
 description: El INEC volvió el 20 de diciembre con seis meses de cifras de empleo, un salto del empleo adecuado en noviembre que nadie explica y ninguna palabra sobre el atraso ni sobre el marco muestral que dejó a medio camino.
 draft: false
 thumbnail: images/thumbnail.png
-doc_id: QNT-70E4-1501-BDD6
+doc_id: QNT-63FD-D730-344F
 edition: Julio-Diciembre 2026
 ---
 
