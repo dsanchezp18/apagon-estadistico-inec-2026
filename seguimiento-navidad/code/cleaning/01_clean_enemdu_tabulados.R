@@ -3,7 +3,8 @@
 # Author: Daniel Sanchez
 # Purpose: Sacar del tabulado del INEC dos bases nacionales. La primera
 #   trae las tasas mensuales de desempleo, empleo adecuado, subempleo y
-#   participación desde enero de 2025 (hoja "2. Tasas"). La segunda trae el
+#   participación desde enero de 2021, cuando la ENEMDU pasó a ser mensual
+#   (hoja "2. Tasas"). La segunda trae el
 #   empleo de cada sector (formal, informal, servicio doméstico y no
 #   clasificado) y su cambio frente al mismo mes del año anterior, en
 #   personas y en puntos del empleo total (hojas "1. Poblaciones" y "4.
@@ -26,6 +27,7 @@ library(tidyr)
 input_path <- "data/raw/202611_Tabulados_Mercado_Laboral_EXCEL.xlsx"
 
 inicio_serie <- ymd("2025-01-01")
+inicio_mensual <- ymd("2021-01-01")
 
 dir.create("data/intermediate", recursive = TRUE, showWarnings = FALSE)
 
@@ -119,7 +121,7 @@ nombres_tasa <- tibble(
 tasas_mensuales <- tasas_raw |>
   inner_join(nombres_tasa, by = join_by(indicador)) |>
   transmute(fecha, tasa, valor = as.numeric(valor)) |>
-  filter(fecha >= inicio_serie)
+  filter(fecha >= inicio_mensual)
 
 empleo_total <- poblaciones_raw |>
   filter(indicador == "Empleo") |>
