@@ -4,10 +4,10 @@
 # Purpose: Comparar cada mes de 2026 la tasa de empleo adecuado de los
 #   encuestados, sin ponderar, con la tasa oficial, que usa el factor de
 #   expansión (fexp: a cuántas personas representa cada encuestado). La
-#   diferencia entre las dos se redujo a la mitad en noviembre de 2026, como
-#   notó Gerardo Verdecia en X. Además, para octubre y noviembre de 2026,
-#   divide a los encuestados en cinco grupos según su factor y calcula cuánto
-#   pesa cada grupo en la tasa oficial y su tasa de empleo adecuado.
+#   diferencia entre las dos se redujo a la mitad en noviembre de 2026.
+#   Además, para octubre y noviembre de 2026, divide a los encuestados en
+#   cinco grupos según su factor y calcula cuánto pesa cada grupo en la tasa
+#   oficial y su tasa de empleo adecuado.
 # Inputs:  data/intermediate/enemdu_pea.rds (PEA mensual de la ENEMDU)
 # Outputs: data/final/brecha_pesos.rds, outputs/tables/brecha_pesos.csv,
 #   outputs/tables/brecha_pesos_quintiles.csv
