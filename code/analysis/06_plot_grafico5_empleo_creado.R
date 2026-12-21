@@ -7,8 +7,8 @@
 #   crecimiento total, así que el porcentaje no esconde las pérdidas: las
 #   ganancias van en azul a la derecha y las pérdidas en rojo a la
 #   izquierda. La etiqueta suma el cambio en miles de personas. Para otro
-#   periodo se cambia mes_grafico (noviembre de 2026 con el tabulado de
-#   noviembre de 2026 en data/raw/).
+#   periodo se cambia mes_grafico (mayo de 2026 cuando el tabulado de mayo
+#   de 2026 esté en data/raw/).
 # Inputs:  data/intermediate/enemdu_empleo_sector_creacion.rds
 # Outputs: outputs/graphs/grafico5.png, outputs/graphs/grafico5.svg
 # ============================================================
@@ -23,7 +23,7 @@ library(stringr)
 
 source("code/functions/tema.R")
 
-mes_grafico <- ymd("2026-11-01")
+mes_grafico <- ymd("2026-05-01")
 
 meses_completos <- c(
   "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
@@ -74,8 +74,8 @@ grafico5 <- ggplot(grafico5_datos, aes(x = valor, y = sector)) +
   ) +
   scale_fill_manual(values = colores_signo) +
   scale_x_continuous(
-    limits = c(-5, 2.5),
-    breaks = seq(-4, 2, 2),
+    limits = c(-5.5, 6.5),
+    breaks = seq(-4, 6, 2),
     labels = \(x) str_replace(numero_es(x, accuracy = 1), "^-", "−"),
     expand = c(0, 0)
   ) +
