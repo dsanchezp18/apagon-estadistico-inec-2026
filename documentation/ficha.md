@@ -47,7 +47,7 @@ cronología, compiladas a mano.
 | Convocatorias de *Trabaja con nosotros* (gráfico retirado) | INEC | 2026 | Manual: copia de la página y recuentos en `data/raw/` | `code/analysis/02_plot_grafico2_convocatorias.R` |
 | Censo de Población y Vivienda 2010 y 2022 | INEC | 2010 y 2022 | Manual: cifras compiladas en `data/raw/grafico3_censos.csv` | `code/analysis/03_plot_grafico3_censos.R` |
 | Contratos, actas, términos de referencia y ayudas memoria de la transición ENEMDU-ENCIET | INEC y Banco Mundial | 2024-2026 | Manual: fechas compiladas en `data/raw/grafico4_cronologia.csv` | `code/analysis/04_plot_grafico4_cronologia.R` |
-| Tabulados del mercado laboral, hojas «1. Poblaciones» y «4. Sectorización del Empleo» (gráfico 5, aún no publicado) | INEC | 2007-2026 | Archivo del INEC de mayo de 2026, descargado el 2026-12-16 de <https://www.ecuadorencifras.gob.ec/documentos/web-inec/EMPLEO/2026/Mayo_2026/202605_Tabulados_Mercado_Laboral_EXCEL.XLSX> y guardado en `data/raw/202605_Tabulados_Mercado_Laboral_EXCEL.xlsx` | `code/cleaning/01_clean_enemdu_empleo_sector.R` y `code/analysis/06_plot_grafico5_empleo_creado.R` |
+| Tabulados del mercado laboral, hojas «1. Poblaciones» y «4. Sectorización del Empleo» (gráfico 5, aún no publicado) | INEC | 2007-2026 | Archivo del INEC de noviembre de 2026, descargado el 2026-12-20 de <https://www.ecuadorencifras.gob.ec/documentos/web-inec/EMPLEO/2026/Noviembre_2026/202611_Tabulados_Mercado_Laboral_EXCEL.XLSX> y guardado en `data/raw/202611_Tabulados_Mercado_Laboral_EXCEL.xlsx` | `code/cleaning/01_clean_enemdu_empleo_sector.R` y `code/analysis/06_plot_grafico5_empleo_creado.R` |
 | Calendario de operaciones 2026 y boletín del REESS de mayo de 2026 | INEC | 2026 | Copias guardadas el 2026-10-07 | No las lee el código |
 
 `data/raw/` se versiona porque no hay forma de volver a descargar estos datos:
@@ -80,14 +80,15 @@ conservó la versión publicada en `outputs/graphs/`.
 - `outputs/graphs/grafico4.png` y `.svg`: línea de tiempo de la transición de
   la ENEMDU a la ENCIET.
 - `outputs/graphs/grafico5.png` y `.svg`: aporte de cada tipo de empleo al
-  crecimiento del empleo total entre mayo de un año y mayo del siguiente, en
-  puntos porcentuales, con el cambio en miles de personas en la etiqueta:
+  crecimiento del empleo total entre un mes y el mismo mes del año siguiente,
+  en puntos porcentuales, con el cambio en miles de personas en la etiqueta:
   ganancias en azul y pérdidas en rojo. Los aportes suman el crecimiento
-  total. Con el tabulado de mayo de 2026, el gráfico compara mayo de 2025 con
-  mayo de 2026. Para otro periodo, copia el tabulado nuevo del INEC a
-  `data/raw/`, cambia `input_path` en el script de limpieza y `mes_grafico` en
-  el del gráfico. Las cifras de mayo de 2025 son las mismas en el tabulado de
-  marzo y en el de mayo de 2026. No está en el artículo publicado.
+  total. Con el tabulado de noviembre de 2026, el gráfico compara noviembre de
+  2025 con noviembre de 2026. Para otro periodo, copia el tabulado nuevo del
+  INEC a `data/raw/`, cambia `input_path` en el script de limpieza y
+  `mes_grafico` en el del gráfico, y revisa los límites del eje. Las cifras de
+  mayo de 2025 y mayo de 2026 son las mismas en los tabulados de mayo y de
+  noviembre de 2026. No está en el artículo publicado.
 - `outputs/tables/session_info.txt`: registro de la corrida.
 - `article/images/grafico1.png`, `grafico3.png` y `grafico4.png`: copias de
   las figuras publicadas (el pipeline no las copia).
