@@ -1,5 +1,5 @@
 ---
-title: 'El INEC nos dejó en visto seis meses y volvió con buenas noticias'
+title: 'El INEC nos dejó en visto seis meses y volvió con buenas noticias (?)'
 short_title: Navidad con datos
 date: '2026-12-22'
 slug: navidad-con-datos
@@ -19,7 +19,7 @@ bibliography: references.bib
 csl: ../../article/citation-es.csl
 ---
 
-*El INEC pasó seis meses sin publicar cifras de empleo y volvió el 20 de diciembre como si nada: seis meses de datos juntos, una nota de prensa que destaca el empleo adecuado más alto de la serie reciente y ni una línea sobre el atraso. El salto de noviembre no tiene explicación oficial, y tampoco la tiene la decisión de abril de volver al marco muestral del censo de 2010.*
+*El INEC pasó seis meses sin publicar cifras de empleo y volvió el 20 de diciembre fingiendo demencia: seis meses de datos juntos, una nota de prensa que celebra el empleo adecuado más alto de la serie reciente y ni una línea sobre el atraso. El salto de noviembre no tiene explicación oficial, y tampoco la tiene la decisión de abril de volver al marco muestral del censo de 2010.*
 
 En octubre escribí que Ecuador llevaba desde junio sin cifras oficiales de empleo [@sanchez2026apagon]. El calendario del INEC prometía los datos de junio a octubre para el 22 de diciembre, sin dar una razón del atraso. Llegaron el 20, con noviembre incluido: tabulados, boletines y microdatos de seis meses, publicados el mismo día [@inec2026tabulados; @inec2026microdatos].
 
