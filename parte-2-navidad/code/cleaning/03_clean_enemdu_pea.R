@@ -4,11 +4,11 @@
 # Purpose: Juntar en una base a las personas de la población económicamente
 #   activa (PEA) de todos los meses bajados, con el diseño muestral (upm,
 #   estrato, fexp), la condición de actividad, el sexo, la categoría de
-#   ocupación, la rama de actividad, la provincia, la ciudad, las horas
-#   trabajadas y el ingreso laboral. De esta base salen los intervalos de
-#   2026, el detalle del salto del empleo adecuado de noviembre de 2026
-#   (gráficos 3 y 4), las provincias y las ciudades (gráfico 6). No se
-#   guardan identificadores de vivienda, hogar ni persona.
+#   ocupación, la afiliación al IESS, la rama de actividad, la provincia,
+#   la ciudad, las horas trabajadas y el ingreso laboral. De esta base salen
+#   los intervalos de 2026, el detalle del salto del empleo adecuado de
+#   noviembre de 2026 (gráficos 3 y 4), las provincias y las ciudades
+#   (gráfico 6). No se guardan identificadores de vivienda, hogar ni persona.
 # Inputs:  data/raw/enemdu_persona_AAAA_MM.csv (29 archivos)
 # Outputs: data/intermediate/enemdu_pea.rds (PEA de todos los meses)
 # ============================================================
@@ -41,8 +41,8 @@ personas_raw <- archivos_persona |>
       delim = ";",
       col_types = cols(.default = col_character()),
       col_select = c(
-        periodo, ciudad, upm, estrato, fexp, condact, p02, p42, rama1,
-        p51a, ingrl
+        periodo, ciudad, upm, estrato, fexp, condact, p02, p05a, p05b, p42,
+        rama1, p51a, ingrl
       )
     )
   }) |>
@@ -56,23 +56,31 @@ personas_raw <- archivos_persona |>
 # primeros son la provincia. p02 es el sexo (1 hombre, 2 mujer), p42 la
 # categoría de ocupación, rama1 la rama y p51a las horas trabajadas la
 # semana pasada en el trabajo principal. En ingrl, -1 (pérdidas) y 999999
-# (no informó) quedan como ingreso faltante.
+# (no informó) quedan como ingreso faltante. p05a y p05b son los dos seguros
+# que la persona dice tener (pregunta 5, "está afiliado o cubierto por"):
+# 1 IESS seguro general, 2 IESS seguro voluntario, 3 seguro campesino.
 
 pea <- personas_raw |>
   mutate(
-    across(c(fexp, condact, p02, p42, rama1, p51a, ingrl), \(x) {
+    across(c(fexp, condact, p02, p05a, p05b, p42, rama1, p51a, ingrl), \(x) {
       parse_number(x, locale = locale(decimal_mark = ","))
     }),
     fecha = ym(periodo),
     ciudad = str_pad(ciudad, 6, side = "left", pad = "0"),
     provincia = str_sub(ciudad, 1, 2),
     ingreso = if_else(ingrl %in% c(-1, 999999), NA_real_, ingrl),
-    adecuado = condact == 1
+    adecuado = condact == 1,
+    afiliacion = case_when(
+      p05a %in% 1:2 | p05b %in% 1:2 ~ "IESS general o voluntario",
+      p05a == 3 | p05b == 3 ~ "Seguro campesino",
+      .default = "Sin IESS"
+    )
   ) |>
   filter(condact %in% 1:8) |>
   select(
     fecha, upm, estrato, fexp, provincia, ciudad, condact, adecuado,
-    sexo = p02, categoria = p42, rama = rama1, horas = p51a, ingreso
+    sexo = p02, categoria = p42, afiliacion, rama = rama1, horas = p51a,
+    ingreso
   )
 
 # 3. Write outputs ----

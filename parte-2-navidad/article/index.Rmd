@@ -15,7 +15,7 @@ tags:
 description: El INEC volvió el 20 de diciembre con seis meses de cifras de empleo, un salto del empleo adecuado en noviembre que nadie explica y ninguna palabra sobre el atraso ni sobre el marco muestral que dejó a medio camino.
 draft: false
 thumbnail: images/thumbnail.png
-doc_id: QNT-9798-1899-1EDD
+doc_id: QNT-EBA1-A89F-879E
 edition: Julio-Diciembre 2026
 ---
 
@@ -82,6 +82,10 @@ Entre octubre y noviembre de 2026, los ocupados que ganan menos que el salario b
 
 En los empleados privados, los jornaleros, la construcción, el alojamiento y comidas y el transporte, el cambio de 2026 queda fuera de todo lo visto en los cinco años anteriores. Los jornaleros con empleo adecuado nunca habían subido más de 77.000 de octubre a noviembre, y en 2026 subieron 162.000. La construcción nunca había sumado más de 43.000, y en 2026 sumó 125.000. En cambio, el empleo de gobierno se comporta como siempre: su empleo adecuado suele bajar en noviembre.
 
+¿Son empleos formales, con afiliación al IESS? Solo en parte. La ENEMDU le pregunta a cada persona si está afiliada o cubierta por algún seguro. De las 487.000 personas más con empleo adecuado en noviembre, 210.000 dicen tener el seguro general o el voluntario del IESS, y 277.000 no: 237.000 no tienen ningún seguro del IESS y 40.000 tienen el seguro campesino. Lo más raro está entre quienes no tienen IESS: de 2021 a 2025, su empleo adecuado se movió de octubre a noviembre entre 130.000 personas menos y 48.000 más, y en 2026 subió 237.000.[^iess]
+
+La encuesta tampoco cuadra con los registros del IESS. Según la ENEMDU, entre octubre y noviembre de 2026 hubo 164.000 personas más con trabajo y con el seguro general o voluntario del IESS. El [Registro de Empleo en la Seguridad Social](https://www.ecuadorencifras.gob.ec/registro-de-empleo-en-la-seguridad-social-2026/), que el INEC arma con los datos de afiliados del IESS, no se mueve así: de octubre a noviembre de 2025 sumó 7.000 personas, y de mayo de 2025 a mayo de 2026, 73.000. Lo que no sabemos es qué pasó en noviembre de 2026, porque ese registro llega solo hasta mayo. Hasta ahí, eso sí, los afiliados no bajaban: subían 2,2 % en un año.
+
 En resumen, el salto se concentra en asalariados privados, jornaleros y construcción, y no se parece a ningún paso de octubre a noviembre de los cinco años anteriores. Nada de lo que publicó el INEC lo explica.
 
 ¿Hubo algo en la economía que lo explique? En pocas palabras, no. Noviembre siempre trae feriados, y en los microdatos de la ENEMDU alojamiento y comidas suele ganar empleo adecuado de octubre a noviembre: entre 1.400 y 69.000 personas de 2021 a 2025. En 2026 ganó 114.000, con un [día de descanso extra el 20 de noviembre](https://www.expreso.ec/ecuador/feriados-noviembre-2026-ecuador-fechas-nuevo-dia-descanso-296794.html). Pero en noviembre el empleo adecuado creció en 487.000 personas en todo el país. Aunque le atribuyamos a los feriados los 114.000 de alojamiento y comidas, quedan 373.000 personas más con empleo adecuado en el resto de actividades, como la construcción, y eso los feriados no lo explican.
@@ -114,13 +118,13 @@ En el [artículo anterior](https://elquantificador.org/post/economia/2026-10-09-
 
 ¿Qué significa eso? El Plan Nacional de Desarrollo es la lista de metas del Gobierno para su periodo, y los Objetivos de Desarrollo Sostenible son las metas que Ecuador asumió ante la ONU para 2030. Varias de esas metas, como la pobreza y el empleo adecuado, se miden con la ENEMDU. Un marco nuevo puede mover el nivel de esas cifras aunque la realidad no cambie, solo porque cambia la lista de casas de donde sale la muestra, y entonces la cifra ya no se compara bien con una meta fijada con el marco viejo. Ese informe es el único motivo escrito para volver atrás, y no es público, aunque claramente debería serlo. Tampoco sabemos hacia dónde movía las cifras el marco nuevo.
 
-Suena raro que una agencia estadística prefiera quedarse con un marco de hace dieciséis años para no mover las cifras con las que se mide al propio Gobierno. El problema metodológico no debía tomar a nadie por sorpresa: hubo más de tres años para planificarlo. ¿Hasta qué punto le toca a una agencia estadística cuidar que sus cifras no incomoden al Gobierno? Su trabajo es medir bien y a tiempo, aunque la medición nueva deje mal parada una meta.
+Suena raro que una agencia estadística prefiera quedarse con un marco de hace dieciséis años para no mover las cifras con las que se mide al propio Gobierno. El problema metodológico no debía tomar a nadie por sorpresa: hubo cuatro años para planificarlo. ¿Hasta qué punto le toca a una agencia estadística cuidar que sus cifras no incomoden al Gobierno? Su trabajo es medir bien y a tiempo, aunque la medición nueva deje mal parada una meta.
 
 # La pobreza no llegó, pero ya se celebró
 
 El 23 de noviembre, al aprobar la sexta revisión del acuerdo con Ecuador, el FMI destacó que la pobreza estaba “en su nivel más bajo desde 2007” ([comunicado](https://www.imf.org/en/news/articles/2026/11/24/pr26377-imf-exec-board-concludes-sixth-review-of-the-extended-fund-facility-arrangement)). Hablaba de diciembre de 2025, cuando la pobreza por ingresos llegó a 21,4 %. Esa era la última cifra oficial, porque la de junio de 2026 sale de la ENEMDU de junio, que el INEC tenía levantada pero no había publicado.
 
-El 20 de diciembre, el INEC por fin publicó la base de junio, pero no la tasa de pobreza ni el coeficiente de Gini: su [página de pobreza](https://www.ecuadorencifras.gob.ec/pobreza-por-ingresos-resultados-2025/) todavía muestra solo junio y diciembre de 2025. La cifra igual se puede calcular con el método exacto del INEC, porque la base trae la marca de pobreza de cada persona. En junio de 2026, 22,6 % de la población era pobre por ingresos y 9,9 % vivía en pobreza extrema.
+El 20 de diciembre, el INEC por fin publicó la base de junio, pero no la tasa de pobreza ni el coeficiente de Gini: su [página de pobreza](https://www.ecuadorencifras.gob.ec/pobreza-por-ingresos-resultados-2025/) todavía muestra solo junio y diciembre de 2025. La cifra igual se puede calcular con el método exacto del INEC, porque la base trae la marca de pobreza de cada persona. En junio de 2026, 22,6 % de la población era pobre por ingresos y 9,8 % vivía en pobreza extrema.
 
 *Gráfico 5: Pobreza y pobreza extrema por ingresos, nacional, junio de 2021 a junio de 2026 (% de la población)*
 
@@ -193,6 +197,8 @@ Un regalo sin tarjeta siempre se abre con dudas. Para la próxima Navidad, le pe
 [^2]: La ENEMDU entrevista a una muestra de hogares, no a todo el país, así que cada tasa mensual trae un margen de error. Un cambio es estadísticamente significativo cuando es demasiado grande para explicarse solo por qué hogares le tocaron a la encuesta ese mes. Para verificarlo usamos la prueba del propio INEC, de su documento de pruebas de significancia (2021): se divide la diferencia entre los dos meses para su error estándar y el resultado se compara con 1,96, el umbral del 95 % de confianza. El salto de octubre a noviembre es de 6,1 puntos con un error de 2,6, lo que da 2,4, por encima del umbral. Que los intervalos de confianza de octubre y de noviembre se crucen un poco no cambia la conclusión: el mismo documento advierte que mirar si los intervalos se cruzan no basta. El INEC no publicó esta prueba, porque su boletín solo prueba los cambios del desempleo. El cálculo está en el código de este artículo.
 
 [^3]: El salto tampoco viene de qué provincias le tocaron a la encuesta ese mes. Si a cada provincia le doy el mismo peso todos los meses (su promedio de junio a noviembre de 2025 y 2026), la tasa igual sube de 36,6 % en octubre a 42,4 % en noviembre.
+
+[^iess]: Uso la pregunta 5 de la ENEMDU, que pregunta si la persona “está afiliada o cubierta” por un seguro, y cuento como afiliado a quien menciona el seguro general o el voluntario del IESS. Es lo que dice cada persona, no el registro del IESS, que además cuenta distinto: incluye el seguro campesino y deja fuera a los afiliados voluntarios. Por separado, ninguno de los dos aumentos de noviembre de 2026 es estadísticamente significativo, porque al partir la muestra cada grupo queda con menos casos: el de los afiliados tiene un error estándar de 170.000 personas y el de quienes no tienen IESS, de 162.000. El salto de la tasa total sí es significativo.
 
 [^4]: Tampoco parece venir de Jóvenes en Acción, el programa que pagó 400 dólares el 30 de octubre y otros 400 el 27 de noviembre a hasta 700.000 jóvenes. El Gobierno escribió al FMI que el programa está contribuyendo a un mayor empleo adecuado, pero el INEC aclara en su nota de prensa del 20 de diciembre que no cuenta a los beneficiarios como empleados, porque lo que reciben son transferencias.
 
