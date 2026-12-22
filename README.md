@@ -12,7 +12,7 @@ datos y su `MASTER.R`:
 | Parte | Artículo | Estado |
 |---|---|---|
 | [`parte-1-apagon/`](parte-1-apagon/) | [Apagón estadístico: ¿qué está pasando en el INEC en 2026?](https://elquantificador.org/post/economia/2026-10-09-apagon-estadistico-inec/) | Publicado el 9 de octubre de 2026 |
-| [`parte-2-navidad/`](parte-2-navidad/) | El INEC nos dejó en visto seis meses y volvió para Navidad: ¿regalo o carbón? | Borrador |
+| [`parte-2-navidad/`](parte-2-navidad/) | [El INEC nos dejó en visto seis meses y volvió para Navidad: ¿regalo o carbón?](https://elquantificador.org/post/economia/2026-12-21-inec-regalo-o-carbon/) | Publicado el 21 de diciembre de 2026 |
 
 Los datos propios de cada artículo (título, autoría, fuentes, estado y
 salidas) están en el `documentation/ficha.md` de cada parte.

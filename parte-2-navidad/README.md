@@ -46,6 +46,7 @@ Los scripts corren en el orden de su número. Los de `estimate` calculan y guard
 | `outputs/pdf/` | PDF del artículo |
 | `article/` | Texto (`index.Rmd` y su render `index.md`), imágenes y recortes |
 | `documentation/` | Ficha de datos y métodos |
+| `nota-de-prensa/` | Nota de prensa del 21 de diciembre de 2026 (texto y PDF), que cubre los artículos de octubre y diciembre |
 
 ## Dependencias
 
