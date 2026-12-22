@@ -2,8 +2,9 @@
 # Descarga de la ENEMDU de 2021 a 2026
 # Author: Daniel Sanchez
 # Purpose: Bajar del sitio del INEC el tabulado de mercado laboral de
-#   noviembre de 2026 (trae la serie mensual completa), el tabulado de
-#   pobreza de diciembre de 2025 (trae la serie semestral) y los microdatos
+#   noviembre de 2026 (trae la serie mensual completa), los tabulados de
+#   pobreza de diciembre de 2025 y de junio de 2026 (el de junio trae la
+#   serie semestral hasta junio de 2026) y los microdatos
 #   de personas, en su versión de datos abiertos, de estos meses: junio a
 #   noviembre de 2025, enero a noviembre de 2026, octubre y noviembre de
 #   2021 a 2024, y junio a septiembre de 2023. De cada zip de microdatos se
@@ -12,7 +13,8 @@
 #   de diciembre de 2026.
 # Inputs:  Sitio del INEC (ecuadorencifras.gob.ec)
 # Outputs: data/raw/202611_Tabulados_Mercado_Laboral_EXCEL.xlsx (empleo),
-#   data/raw/202512_Tabulados_Pobreza_EXCEL.xlsx (pobreza),
+#   data/raw/202512_Tabulados_Pobreza_EXCEL.xlsx (pobreza a diciembre de 2025),
+#   data/raw/202606_Tabulados_Pobreza_EXCEL.xlsx (pobreza a junio de 2026),
 #   data/raw/enemdu_persona_AAAA_MM.csv (29 archivos)
 # ============================================================
 
@@ -69,6 +71,27 @@ file.rename(
 )
 
 file.remove("data/raw/tabulados_pobreza_2025_12.zip")
+
+# El tabulado de pobreza de junio de 2026 salió en la página "Pobreza -
+# junio 2026" la noche del 20 al 21 de diciembre de 2026, sin anuncio. Su
+# zip trae el Excel con nombre en minúsculas.
+
+download.file(
+  str_c(
+    "https://www.ecuadorencifras.gob.ec/documentos/web-inec/POBREZA/2026/",
+    "Junio/tabulados_pobreza_jun_2026.zip"
+  ),
+  "data/raw/tabulados_pobreza_2026_06.zip",
+  mode = "wb"
+)
+
+unzip(
+  "data/raw/tabulados_pobreza_2026_06.zip",
+  files = "202606_Tabulados_Pobreza_EXCEL.xlsx",
+  exdir = "data/raw"
+)
+
+file.remove("data/raw/tabulados_pobreza_2026_06.zip")
 
 # 2. Download microdatos ----
 

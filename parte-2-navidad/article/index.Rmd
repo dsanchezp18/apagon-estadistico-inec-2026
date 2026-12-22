@@ -15,7 +15,7 @@ tags:
 description: El INEC volvió el 20 de diciembre con seis meses de cifras de empleo, un salto del empleo adecuado en noviembre que nadie explica y ninguna palabra sobre el atraso ni sobre el marco muestral que dejó a medio camino.
 draft: false
 thumbnail: images/thumbnail.png
-doc_id: QNT-9FB1-914E-3511
+doc_id: QNT-8239-C79F-0F44
 edition: Julio-Diciembre 2026
 ---
 
@@ -126,15 +126,15 @@ Suena raro que una agencia estadística prefiera quedarse con un marco de hace d
 
 El 23 de noviembre, al aprobar la sexta revisión del acuerdo con Ecuador, el FMI destacó que la pobreza había llegado a su nivel más bajo desde 2007 ([comunicado](https://www.imf.org/en/news/articles/2026/11/24/pr26377-imf-exec-board-concludes-sixth-review-of-the-extended-fund-facility-arrangement)). Hablaba de diciembre de 2025, cuando la pobreza por ingresos llegó a 21,4 %. Esa era la última cifra oficial, porque la de junio de 2026 sale de la ENEMDU de junio, que el INEC tenía levantada pero no había publicado.
 
-El 20 de diciembre, el INEC por fin publicó la base de junio, pero no la tasa de pobreza ni el coeficiente de Gini: su [página de pobreza](https://www.ecuadorencifras.gob.ec/pobreza-por-ingresos-resultados-2025/) todavía muestra solo junio y diciembre de 2025. La cifra igual se puede calcular con el método exacto del INEC, porque la base trae la marca de pobreza de cada persona. En junio de 2026, 22,6 % de la población era pobre por ingresos y 9,8 % vivía en pobreza extrema.
+El 20 de diciembre, el INEC por fin publicó la base de junio. La tasa de pobreza y el coeficiente de Gini salieron después, sin anuncio y en otra [página de pobreza](https://www.ecuadorencifras.gob.ec/pobreza-por-ingresos/), porque la de [resultados de 2025](https://www.ecuadorencifras.gob.ec/pobreza-por-ingresos-resultados-2025/) todavía muestra solo junio y diciembre de 2025. En junio de 2026, 22,6 % de la población era pobre por ingresos, 9,8 % vivía en pobreza extrema y el Gini fue de 0,437. Son las mismas cifras que habíamos calculado con la base y el método exacto del INEC, porque la base trae la marca de pobreza de cada persona.
 
 *Gráfico 5: Pobreza y pobreza extrema por ingresos, nacional, junio de 2021 a junio de 2026 (% de la población)*
 
 ![Gráfico 5: pobreza y pobreza extrema por ingresos, nacional, por semestre de junio de 2021 a junio de 2026, con intervalos de confianza al 95 %](images/grafico5.png)
 
-*Fuente: INEC, tabulados de pobreza y microdatos de la ENEMDU de junio de 2026. Elaboración propia. Nota: junio de 2026, a la derecha de la línea punteada vertical, es un cálculo propio con el método del INEC, no una cifra oficial. Las líneas punteadas grises son los límites del intervalo de confianza al 95 %: los que publica el INEC y, para junio de 2026, el calculado con el diseño de la encuesta.*
+*Fuente: INEC, tabulados de pobreza de junio de 2026. Elaboración propia. Nota: las líneas punteadas grises son los límites del intervalo de confianza al 95 % que publica el INEC.*
 
-Frente a diciembre de 2025, la pobreza subió 1,3 puntos y la pobreza extrema, 1,5. Ninguno de los dos aumentos es estadísticamente significativo, así que no se puede afirmar que la pobreza creció. Con la misma vara, tampoco se puede afirmar que la de diciembre de 2025 fue la más baja desde 2007: desde 2021, los márgenes de error que publica el propio INEC son tan grandes que, con su prueba de significancia, ese 21,4 % no es estadísticamente distinto del 28,0 % de diciembre de 2024 ni del 21,5 % de diciembre de 2017. Lo que sí muestran los datos es que, en el primer semestre de 2026, la pobreza dejó de bajar.
+Frente a diciembre de 2025, la pobreza subió 1,3 puntos y la pobreza extrema, 1,5. Ninguno de los dos aumentos es estadísticamente significativo, así que no se puede afirmar que la pobreza creció. El INEC solo compara junio con junio: frente a junio de 2025, informa caídas de 1,4 puntos en la pobreza y de 0,6 en la pobreza extrema, que tampoco son significativas. Con la misma vara, tampoco se puede afirmar que la de diciembre de 2025 fue la más baja desde 2007: desde 2021, los márgenes de error que publica el propio INEC son tan grandes que, con su prueba de significancia, ese 21,4 % no es estadísticamente distinto del 28,0 % de diciembre de 2024 ni del 21,5 % de diciembre de 2017. Lo que sí muestran los datos es que, en el primer semestre de 2026, la pobreza dejó de bajar.
 
 # Se votó sin cifras el 29 de noviembre
 
@@ -157,7 +157,7 @@ Todas estas cifras salen de encuestas levantadas antes del 29 de noviembre. Los 
 El INEC volvió, y eso se agradece (muchísimo). Pero volvió con seis meses de cifras de golpe, una nota de prensa que celebra el mejor mes del año y ninguna palabra sobre el atraso. Debajo del árbol quedan cajas sin abrir, y el INEC tiene los documentos para abrirlas:
 
 - ¿Por qué tardaron seis meses las cifras de una encuesta que no cambió de método?
-- ¿Por qué no se publicó la pobreza de junio de 2026, si las marcas de pobreza ya venían en la base y la cifra sale en una tarde?
+- ¿Por qué la pobreza de junio de 2026 tardó seis meses y salió sin anuncio, en una página distinta, si sus tabulados tienen fecha de archivo del 24 de julio?
 - ¿Qué dice el informe de afectación a los indicadores del Plan Nacional de Desarrollo que justificó volver al marco de 2010, y el informe técnico que pidió el Banco Mundial?
 - ¿Qué proyección de población usa la ENEMDU, y cuándo pasará a la del censo de 2022?
 
@@ -166,6 +166,8 @@ Mi temor es que, mientras el problema del marco siga sin resolverse, volvamos a 
 Lo que todavía no sabemos es si el 41,3 % es un regalo o carbón. Si en diciembre el empleo adecuado se queda cerca de ese nivel y los afiliados del IESS empiezan a subir como dice la encuesta, el salto habrá sido real y será una buena noticia. Si diciembre vuelve a 35 % y los afiliados siguen sin moverse, habrá sido un mes atípico que, justo, llegó con nota de prensa.
 
 Un regalo sin tarjeta siempre se abre con dudas. Para la próxima Navidad, le pediría a Papá Noel que tengamos cifras económicas a tiempo, y bien explicadas.
+
+*Actualización, 21 de diciembre de 2026: el INEC publicó la pobreza de junio de 2026 en una página nueva. Sus cifras coinciden con las que calculamos con la base, y el texto y el gráfico 5 ya usan las oficiales.*
 
 *Los datos y el código de este artículo están en [GitHub](https://github.com/dsanchezp18/apagon-estadistico-inec-2026/tree/main/parte-2-navidad).*
 
@@ -188,6 +190,7 @@ Un regalo sin tarjeta siempre se abre con dudas. Para la próxima Navidad, le pe
 - INEC (2026, 3 de marzo). [Informe de necesidad, consultoría de reconstrucción de series](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Adquisiciones/Procesos_adquisiciones_Banco_Mundial/2026/enemdu-enciet-533831/14-INFORME_DE_NECESIDAD.pdf).
 - INEC (2026, 20 de abril). [Acta de terminación del contrato EC-INEC-533831-CS-INDV](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Adquisiciones/Procesos_adquisiciones_Banco_Mundial/2026/enemdu-enciet-533831/2.1_acta_de_terminacion_de_contrato.pdf).
 - INEC (2026, 20 de diciembre). [El empleo adecuado en el país pasa a 41,3 % en noviembre de 2026](https://www.ecuadorencifras.gob.ec/institucional/el-empleo-adecuado-en-el-pais-pasa-a-413-en-noviembre-de-2026-frente-al-363-de-noviembre-de-2025/).
+- INEC (2026). [Pobreza por ingresos, junio de 2026: boletín técnico y tabulados](https://www.ecuadorencifras.gob.ec/pobreza-por-ingresos/).
 - INEC. [Pobreza por ingresos: resultados 2025](https://www.ecuadorencifras.gob.ec/pobreza-por-ingresos-resultados-2025/).
 - Metro Ecuador (2026, 18 de octubre). [Jóvenes en Acción 2026: fechas de pago](https://www.metroecuador.com.ec/noticias/2026/10/18/jovenes-en-accion-2026-estas-son-las-fechas-de-pago-de-los-usd-800-y-quienes-recibiran-el-dinero/).
 - Primicias (2026). [Pago del décimo tercer sueldo al sector público el 16 de noviembre](https://www.primicias.ec/politica/pago-decimo-tercer-sueldo-16noviembre-sector-publico-daniel-noboa-133774/).

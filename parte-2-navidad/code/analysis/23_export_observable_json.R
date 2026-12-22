@@ -317,8 +317,8 @@ grafico4_json <- list(
 # 6. Gráfico 5: pobreza y pobreza extrema por semestre ----
 
 # El eje x muestra el semestre en dos líneas, como en
-# 15_plot_grafico5_pobreza.R. La línea punteada separa junio de 2026, el
-# único punto que no viene del INEC.
+# 15_plot_grafico5_pobreza.R. Todos los semestres, junio de 2026 incluido,
+# son cifras oficiales del INEC.
 
 grafico5_data <-
   pobreza_semestral |>
@@ -351,20 +351,7 @@ grafico5_json <- list(
     value_format = "percent_points",
     y_domain = c(0, 37),
     y_ticks = seq(0, 35, by = 5),
-    palette = list("Pobreza" = azul_sitio, "Pobreza extrema" = rojo_sitio),
-    marker = list(after = semestres[length(semestres) - 1]),
-    panels = list(
-      list(
-        notes = list(
-          list(
-            x_index = length(semestres) - 1,
-            y = 35,
-            label = "Cálculo\npropio",
-            anchor = "middle"
-          )
-        )
-      )
-    )
+    palette = list("Pobreza" = azul_sitio, "Pobreza extrema" = rojo_sitio)
   ),
   source_script = script_path,
   data = grafico5_data

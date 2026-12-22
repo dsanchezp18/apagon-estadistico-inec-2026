@@ -14,22 +14,7 @@
     "palette": {
       "Pobreza": "#146C94",
       "Pobreza extrema": "#A8363D"
-    },
-    "marker": {
-      "after": "Dic.\n2025"
-    },
-    "panels": [
-      {
-        "notes": [
-          {
-            "x_index": 10,
-            "y": 35,
-            "label": "Cálculo\npropio",
-            "anchor": "middle"
-          }
-        ]
-      }
-    ]
+    }
   },
   "source_script": "code/analysis/23_export_observable_json.R",
   "data": [
@@ -117,9 +102,9 @@
       "semestre": "Jun.\n2026",
       "indicador": "Pobreza",
       "incidencia": 22.6259413811892,
-      "inferior": 17.2886491552286,
-      "superior": 27.9632336071497,
-      "fuente": "Cálculo propio con los microdatos"
+      "inferior": 17.2830647066153,
+      "superior": 27.9688180557631,
+      "fuente": "Cifra oficial del INEC"
     },
     {
       "semestre": "Jun.\n2021",
@@ -204,10 +189,10 @@
     {
       "semestre": "Jun.\n2026",
       "indicador": "Pobreza extrema",
-      "incidencia": 9.84968457559772,
-      "inferior": 5.53653067459178,
-      "superior": 14.1628384766036,
-      "fuente": "Cálculo propio con los microdatos"
+      "incidencia": 9.84968457559771,
+      "inferior": 5.53201778953661,
+      "superior": 14.1673513616588,
+      "fuente": "Cifra oficial del INEC"
     }
   ]
 }
