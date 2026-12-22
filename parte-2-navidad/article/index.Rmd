@@ -15,7 +15,7 @@ tags:
 description: El INEC volvió el 20 de diciembre con seis meses de cifras de empleo, un salto del empleo adecuado en noviembre que nadie explica y ninguna palabra sobre el atraso ni sobre el marco muestral que dejó a medio camino.
 draft: false
 thumbnail: images/thumbnail.png
-doc_id: QNT-8239-C79F-0F44
+doc_id: QNT-BD32-D974-B666
 edition: Julio-Diciembre 2026
 ---
 
@@ -33,7 +33,7 @@ Ayer, 20 de diciembre, las cifras llegaron de golpe. Pero es la misma encuesta d
 
 Cuando se habla de empleo, casi todos miramos primero el desempleo. En noviembre bajó a 2,8 %, frente a 3,3 % un año antes, pero esa caída no es estadísticamente significativa. Y en Ecuador el desempleo dice poco, algo que [se ha discutido mucho](https://www.cordes.org/images/publicaciones/otras/Trampa.pdf): sin un seguro de desempleo amplio, la gente acepta el trabajo que haya, y los golpes se ven en el subempleo y la informalidad, no en el desempleo.
 
-Por eso conviene mirar el empleo adecuado: quienes ganan al menos el salario básico con jornada completa. De junio a octubre de 2026, la tasa se movió dentro de lo de siempre, entre 33,8 % y 36,8 %. Y entonces, curiosamente, en noviembre, el mes de las elecciones, saltó a 41,3 %: 6,1 puntos porcentuales más que en octubre. Según nuestra verificación, es un salto estadísticamente significativo: no se explica por la variación aleatoria de la muestra.[^2]
+Por eso conviene mirar el empleo adecuado: quienes ganan al menos el salario básico con jornada completa. De junio a octubre de 2026, la tasa se movió dentro de lo de siempre, entre 33,8 % y 36,8 %. Y entonces, curiosamente, en noviembre, el mes de las elecciones, saltó a 41,3 %: 6,1 puntos porcentuales más que en octubre. Según nuestra verificación, es un salto estadísticamente significativo: no se explica por la variación aleatoria de la muestra.[^2] Pero su tamaño depende de cuánto pesen unos pocos hogares, como explico más abajo.
 
 El gráfico 1 pone cada año desde 2021 en el mismo calendario, y muestra que un salto así **nunca había pasado**. Ningún mes desde 2021 había superado el 38,6 %, y en los años anteriores noviembre se movió, como mucho, dos puntos frente a octubre. ¿Qué pasó entonces?
 
@@ -95,6 +95,30 @@ Tampoco lo explica el décimo tercer sueldo. Este año el Gobierno adelantó su 
 Tampoco parece venir de Jóvenes en Acción. El programa pagó 400 dólares el [30 de octubre y otros 400 el 27 de noviembre](https://www.metroecuador.com.ec/noticias/2026/10/18/jovenes-en-accion-2026-estas-son-las-fechas-de-pago-de-los-usd-800-y-quienes-recibiran-el-dinero/) a hasta [700.000 jóvenes](https://www.expreso.ec/tramites-y-servicios/jovenes-accion-noboa-firma-decreto-nueva-fase-700-000-cupos-inscribirse-299565.html), justo en los meses del salto. El Gobierno le escribió al FMI que el programa está contribuyendo a un mayor empleo adecuado, pero el INEC aclara en su [nota de prensa del 20 de diciembre](https://www.ecuadorencifras.gob.ec/institucional/el-empleo-adecuado-en-el-pais-pasa-a-413-en-noviembre-de-2026-frente-al-363-de-noviembre-de-2025/) que no cuenta a los beneficiarios como empleados, porque lo que reciben son transferencias.
 
 A simple vista, el salto no tiene una explicación económica, y solo el INEC puede decir si algo cambió en cómo se levantó la encuesta de noviembre.
+
+# Once personas en Quevedo que valen por 223.000
+
+Algo sí cambió en noviembre en la forma de levantar la encuesta: qué hogares le tocaron. Cada mes, la ENEMDU visita viviendas distintas, y el INEC le da a cada persona encuestada un factor de expansión, que dice a cuántas personas del país representa. Ese factor depende del sector donde vive la persona y de cuántas viviendas se lograron entrevistar ahí.
+
+En noviembre entró a la muestra un sector de Quevedo, en Los Ríos, con 7 viviendas y 11 personas en la PEA. Cada una de esas 11 personas representa a 20.244, casi nueve veces lo típico en su estrato. Entre las 11 cuentan como 223.000 personas, el 2,6 % de toda la PEA del país, y 9 de ellas tienen empleo adecuado. Solo ese sector aporta más de un punto al salto de noviembre.
+
+¿Cuánto queda del salto si unos pocos hogares pesan menos? Lo calculé de cuatro formas en la tabla 2: sin ese sector, recortando los factores que pasan de tres veces lo típico en su estrato, dando el mismo peso a cada persona dentro de su estrato y sin ningún factor.
+
+*Tabla 2: Tasa de empleo adecuado de octubre y noviembre de 2026 con distintos factores de expansión, nacional (%)*
+
+| Versión | Octubre | Noviembre | Salto | ¿Significativo al 95 %? |
+| --- | --- | --- | --- | --- |
+| Oficial | 35,2 % | 41,3 % | +6,1 puntos | Sí |
+| Sin el sector de Quevedo | 35,2 % | 40,2 % | +5,1 puntos | Sí |
+| Factores recortados a tres veces lo típico en su estrato | 35,8 % | 40,9 % | +5,0 puntos | Sí |
+| Mismo peso para cada persona dentro de su estrato | 35,4 % | 39,1 % | +3,7 puntos | Sí |
+| Sin factores de expansión | 42,0 % | 44,3 % | +2,3 puntos | No se calcula |
+
+*Fuente: INEC, ENEMDU, microdatos de octubre y noviembre de 2026. Cálculos propios. Nota: lo típico en un estrato es la mediana de los factores de sus encuestados. En las versiones con factores, la significancia usa el diseño muestral de la encuesta y la prueba del INEC. La tasa sin factores cuenta una vez a cada encuestado y no representa al país, así que no se le aplica la prueba.*
+
+En todas las versiones con factores, el salto sigue siendo estadísticamente significativo, pero su tamaño va de 3,7 a 6,1 puntos según cuánto pesen unos pocos hogares. Hay una prueba más directa. La ENEMDU vuelve a visitar parte de las viviendas un año después, y en los 2.993 hogares que respondieron en noviembre de 2025 y en noviembre de 2026, la tasa de empleo adecuado pasó de 38,2 % a 39,1 %: casi nada. Entre octubre y noviembre no se puede hacer esa prueba, porque la encuesta no repite hogares de un mes al siguiente.
+
+No sé por qué ese sector recibió factores tan altos; puede ser que ahí se lograran pocas entrevistas. Pero 11 respuestas no deberían mover más de un punto la tasa nacional de empleo adecuado, y el INEC debería explicar cómo pasó.
 
 # El INEC celebró un cambio que su propio método no da por significativo
 
@@ -159,6 +183,7 @@ El INEC volvió, y eso se agradece (muchísimo). Pero volvió con seis meses de 
 - ¿Por qué tardaron seis meses las cifras de una encuesta que no cambió de método?
 - ¿Por qué la pobreza de junio de 2026 tardó seis meses y salió sin anuncio, en una página distinta, si sus tabulados tienen fecha de archivo del 24 de julio?
 - ¿Qué dice el informe de afectación a los indicadores del Plan Nacional de Desarrollo que justificó volver al marco de 2010, y el informe técnico que pidió el Banco Mundial?
+- ¿Por qué 11 personas de un sector de Quevedo pesan como 223.000 en la tasa de empleo adecuado de noviembre?
 - ¿Qué proyección de población usa la ENEMDU, y cuándo pasará a la del censo de 2022?
 
 Mi temor es que, mientras el problema del marco siga sin resolverse, volvamos a encontrarnos con cifras demoradas. El paso al censo de 2022 sigue pendiente, y cuando el INEC lo retome tendrá que hacer el empalme que dejó sin hacer en abril. Si no lo planifica desde ya, el próximo apagón estadístico puede estar a la vuelta de la esquina.
@@ -201,7 +226,7 @@ Un regalo sin tarjeta siempre se abre con dudas. Para la próxima Navidad, le pe
 
 [^2]: La ENEMDU entrevista a una muestra de hogares, no a todo el país, así que cada tasa mensual trae un margen de error. Un cambio es estadísticamente significativo cuando es demasiado grande para explicarse solo por qué hogares le tocaron a la encuesta ese mes. Para verificarlo usamos la prueba del propio INEC, de su documento de pruebas de significancia (2021): se divide la diferencia entre los dos meses para su error estándar y el resultado se compara con 1,96, el umbral del 95 % de confianza. El salto de octubre a noviembre es de 6,1 puntos con un error de 2,6, lo que da 2,4, por encima del umbral. Que los intervalos de confianza de octubre y de noviembre se crucen un poco no cambia la conclusión: el mismo documento advierte que mirar si los intervalos se cruzan no basta. El INEC no publicó esta prueba, porque su boletín solo prueba los cambios del desempleo. El cálculo está en el código de este artículo.
 
-[^3]: El salto tampoco viene de qué provincias le tocaron a la encuesta ese mes. Si a cada provincia le doy el mismo peso todos los meses (su promedio de junio a noviembre de 2025 y 2026), la tasa igual sube de 36,6 % en octubre a 42,4 % en noviembre. Lo que sí cambió es en qué hogares cayeron las respuestas. El INEC le da a cada encuestado un factor de expansión, que dice a cuántas personas representa. Sin esos factores, la tasa pasa de 42,0 % en octubre a 44,3 % en noviembre, 2,3 puntos más; con ellos, de 35,2 % a 41,3 %, 6,1 puntos más. Los factores casi no cambiaron, pero en noviembre el empleo adecuado subió más entre los encuestados que representan a más personas: en el quinto de la muestra con los factores más altos, que representa a casi siete de cada diez personas de la PEA, pasó de 38,0 % a 42,0 %.
+[^3]: El salto tampoco viene de qué provincias le tocaron a la encuesta ese mes. Si a cada provincia le doy el mismo peso todos los meses (su promedio de junio a noviembre de 2025 y 2026), la tasa igual sube de 36,6 % en octubre a 42,4 % en noviembre. Lo que sí cambió es en qué hogares cayeron las respuestas. El INEC le da a cada encuestado un factor de expansión, que dice a cuántas personas representa. Sin esos factores, la tasa pasa de 42,0 % en octubre a 44,3 % en noviembre, 2,3 puntos más; con ellos, de 35,2 % a 41,3 %, 6,1 puntos más. En noviembre el empleo adecuado subió más entre los encuestados que representan a más personas: en el quinto de la muestra con los factores más altos, que representa a casi siete de cada diez personas de la PEA, pasó de 38,0 % a 42,0 %. La sección sobre el sector de Quevedo explica parte de esa diferencia.
 
 [^iess]: Uso la pregunta 5 de la ENEMDU, que pregunta si la persona “está afiliada o cubierta” por un seguro, y cuento como afiliado a quien menciona el seguro general o el voluntario del IESS. Es lo que dice cada persona, no lo que registra el IESS. El visor del IESS cuenta a los afiliados activos al seguro general y al voluntario, sin el seguro campesino y sin contar dos veces a quien tiene dos afiliaciones. Por separado, ninguno de los dos aumentos de noviembre de 2026 es estadísticamente significativo, porque al partir la muestra cada grupo queda con menos casos: el de los afiliados tiene un error estándar de 170.000 personas y el de quienes no tienen IESS, de 162.000. El salto de la tasa total sí es significativo.
 
