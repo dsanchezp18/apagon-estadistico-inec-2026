@@ -2,14 +2,12 @@
 # Pobreza y pobreza extrema por semestre, desde 2021
 # Author: Daniel Sanchez
 # Purpose: Juntar la pobreza y la pobreza extrema por ingresos a nivel
-#   nacional, en junio y diciembre de 2021 a 2025, con las cifras oficiales
-#   del tabulado de pobreza del INEC, y agregar junio de 2026, que el INEC
-#   no publicó y que se calcula con los microdatos en
-#   07_estimate_pobreza_junio.R. Cada semestre lleva su intervalo de
-#   confianza al 95 %, y se prueba el cambio de diciembre de 2025 a junio
-#   de 2026 con el método del INEC.
-# Inputs:  data/raw/202512_Tabulados_Pobreza_EXCEL.xlsx (tabulado del INEC),
-#   outputs/tables/pobreza_junio.csv (junio de 2026 con los microdatos)
+#   nacional, en junio y diciembre de 2021 a junio de 2026, con las cifras
+#   oficiales del tabulado de pobreza de junio de 2026 del INEC. Junio de
+#   2026 coincide con el cálculo propio de 07_estimate_pobreza_junio.R.
+#   Cada semestre lleva su intervalo de confianza al 95 %, y se prueba el
+#   cambio de diciembre de 2025 a junio de 2026 con el método del INEC.
+# Inputs:  data/raw/202606_Tabulados_Pobreza_EXCEL.xlsx (tabulado del INEC)
 # Outputs: data/final/pobreza_semestral.rds (semestres y cambio),
 #   outputs/tables/pobreza_semestral.csv (pobreza por semestre),
 #   outputs/tables/pobreza_cambio_semestral.csv (prueba del cambio)
@@ -24,7 +22,7 @@ library(readxl)
 library(stringr)
 library(tidyr)
 
-tabulado <- "data/raw/202512_Tabulados_Pobreza_EXCEL.xlsx"
+tabulado <- "data/raw/202606_Tabulados_Pobreza_EXCEL.xlsx"
 
 dir.create("data/final", recursive = TRUE, showWarnings = FALSE)
 dir.create("outputs/tables", recursive = TRUE, showWarnings = FALSE)
@@ -45,18 +43,13 @@ intervalos_raw <- read_excel(
   .name_repair = \(x) str_c("col_", seq_along(x))
 )
 
-junio_2026 <- read_csv(
-  "outputs/tables/pobreza_junio.csv",
-  show_col_types = FALSE
-)
-
 # 2. Prepare data ----
 
 # El año trae notas entre paréntesis, como "2007 (2)". Las filas sin un año
 # de cuatro cifras son encabezados y notas al pie, y se van con el filtro.
 # Desde 2021 todas las celdas tienen un número.
 
-oficial <- intervalos_raw |>
+pobreza_semestral <- intervalos_raw |>
   select(
     mes = col_1,
     anio = col_2,
@@ -80,33 +73,7 @@ oficial <- intervalos_raw |>
     fecha = make_date(anio, if_else(mes == "Junio", 6L, 12L), 1),
     fuente = "Cifra oficial del INEC"
   ) |>
-  select(indicador, fecha, incidencia, inferior, superior, fuente)
-
-# Junio de 2026 se calcula con los microdatos; su intervalo usa el error
-# estándar del diseño muestral, igual que los del INEC.
-
-propia <- junio_2026 |>
-  filter(area == "Nacional") |>
-  transmute(
-    fecha = make_date(2026, 6, 1),
-    Pobreza_incidencia = pobreza_2026,
-    Pobreza_se = pobreza_se_2026,
-    `Pobreza extrema_incidencia` = extrema_2026,
-    `Pobreza extrema_se` = extrema_se_2026
-  ) |>
-  pivot_longer(
-    -fecha,
-    names_to = c("indicador", ".value"),
-    names_sep = "_"
-  ) |>
-  mutate(
-    inferior = incidencia - 1.96 * se,
-    superior = incidencia + 1.96 * se,
-    fuente = "Cálculo propio con los microdatos"
-  ) |>
-  select(-se)
-
-pobreza_semestral <- bind_rows(oficial, propia) |>
+  select(indicador, fecha, incidencia, inferior, superior, fuente) |>
   arrange(indicador, fecha)
 
 # 3. Calculate estimates ----

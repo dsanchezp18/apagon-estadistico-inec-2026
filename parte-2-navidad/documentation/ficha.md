@@ -81,7 +81,7 @@ Los errores mensuales son grandes por el diseño: 9.016 viviendas en 1.288 UPM a
 
 `09_estimate_provincias.R` estima el empleo adecuado y el desempleo por provincia juntando junio a octubre de 2025 y de 2026: cada mes entra con `fexp / 5`, y la UPM y el estrato se separan por mes. La diferencia entre años usa la raíz de la suma de las varianzas y se marca significativa si su valor absoluto supera 1,96 errores estándar. En el empleo adecuado solo Esmeraldas cambia de forma significativa (27,2 % a 21,9 %). En el desempleo bajan de forma significativa El Oro, Galápagos, Los Ríos y Cotopaxi. `22_plot_recorte_provincias.R` dibuja el recorte por provincia.
 
-`08_estimate_pobreza_semestral.R` arma la serie semestral de pobreza y pobreza extrema desde junio de 2021 con los tabulados de pobreza (cifras e intervalos del INEC) y agrega junio de 2026 desde `07_estimate_pobreza_junio.R`. El gráfico 5 la dibuja.
+`08_estimate_pobreza_semestral.R` arma la serie semestral de pobreza y pobreza extrema desde junio de 2021 con el tabulado de pobreza de junio de 2026 (cifras e intervalos del INEC). El INEC lo publicó el 21 de diciembre de 2026, sin anuncio, en su página "Pobreza – junio 2026"; sus tasas de junio de 2026 son las mismas de `07_estimate_pobreza_junio.R`, y sus intervalos difieren en el segundo decimal. El gráfico 5 la dibuja.
 
 `10_estimate_ciudades.R` estima el empleo adecuado y el ingreso laboral mediano de Quito, Guayaquil, Cuenca, Machala y Ambato juntando junio a octubre de 2023 y de 2026, con el mismo método de `09_estimate_provincias.R` (`fexp / 5`, UPM y estrato separados por mes). Los cambios de Cuenca (59,1 % a 65,4 %) y Machala (44,5 % a 49,1 %) son significativos al 95 %. El gráfico 6 los dibuja.
 

@@ -3,8 +3,8 @@
 # Author: Daniel Sanchez
 # Purpose: Graficar la pobreza y la pobreza extrema por ingresos a nivel
 #   nacional, en junio y diciembre de 2021 a 2026, con su intervalo de
-#   confianza al 95 %. Las cifras salen de 08_estimate_pobreza_semestral.R;
-#   junio de 2026 es cálculo propio con los microdatos.
+#   confianza al 95 %. Las cifras oficiales del INEC salen de
+#   08_estimate_pobreza_semestral.R.
 # Inputs:  data/final/pobreza_semestral.rds (pobreza por semestre)
 # Outputs: outputs/graphs/grafico5.png, outputs/graphs/grafico5.svg
 # ============================================================
@@ -44,11 +44,9 @@ grafico5_datos <- pobreza_semestral |>
 
 # 3. Plot ----
 
-# La línea punteada lleva de diciembre de 2025 a junio de 2026, el único
-# punto que no viene del INEC; ese punto va hueco. Cada punto lleva su
-# intervalo de confianza al 95 % y su valor a la derecha, sobre fondo
-# blanco para que no lo tape la línea. El tema no muestra leyenda, así que
-# cada serie lleva su nombre junto a la línea.
+# Cada punto lleva su intervalo de confianza al 95 % y su valor a la
+# derecha, sobre fondo blanco para que no lo tape la línea. El tema no
+# muestra leyenda, así que cada serie lleva su nombre junto a la línea.
 
 grafico5 <- ggplot(
   grafico5_datos,
@@ -59,16 +57,8 @@ grafico5 <- ggplot(
     linewidth = 0.6,
     alpha = 0.5
   ) +
-  geom_line(
-    data = filter(grafico5_datos, fecha <= as.Date("2025-12-01")),
-    linewidth = 1
-  ) +
-  geom_line(
-    data = filter(grafico5_datos, fecha >= as.Date("2025-12-01")),
-    linewidth = 1,
-    linetype = "dashed"
-  ) +
-  geom_point(aes(shape = fuente), size = 2.6, fill = "white", stroke = 1.1) +
+  geom_line(linewidth = 1) +
+  geom_point(size = 2.6) +
   geom_label(
     aes(label = etiqueta),
     hjust = 0,
@@ -89,13 +79,6 @@ grafico5 <- ggplot(
     size = 4
   ) +
   scale_colour_manual(values = indicador_palette, name = NULL) +
-  scale_shape_manual(
-    values = c(
-      "Cifra oficial del INEC" = 16,
-      "Cálculo propio con los microdatos" = 21
-    ),
-    name = NULL
-  ) +
   scale_x_date(
     breaks = unique(grafico5_datos$fecha),
     labels = unique(grafico5_datos$semestre),
