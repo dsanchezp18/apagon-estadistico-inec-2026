@@ -15,7 +15,7 @@ tags:
 - Gobierno
 - Datos públicos
 description: Desde junio, Ecuador no tiene cifras oficiales de empleo. Daniel Sánchez revisa la información pública del INEC y del Banco Mundial para entender por qué las cifras de empleo y pobreza no salen y qué falta saber antes de las elecciones seccionales del 29 de noviembre.
-doc_id: QNT-088B-CE6D-215E
+doc_id: QNT-1610-3E82-59EA
 edition: Julio-Diciembre 2026
 bibliography: references.bib
 csl: citation-es.csl
@@ -89,7 +89,7 @@ Un cambio tan grande deja huellas, y las seguí en los documentos de compras del
 2. **Junio 2025.** Contrata por USD 26.666,67 a la estadística colombiana Hanwen Zhang, que dirigió el empalme de pobreza del DANE, para empalmar la ENEMDU con la ENCIET, la encuesta que, según los términos de referencia, la reemplazaría en el futuro. Según el INEC, buscó a alguien de afuera porque nadie en el instituto tenía experiencia comprobada en un empalme de esa magnitud [@inec2025tdrempalme].
 3. **Agosto 2025.** Dos meses después, el Banco Mundial anota que aún no está decidido si la ENCIET reemplazará a la ENEMDU [@bancomundial2025supervision].
 4. **Diciembre 2025.** El INEC levanta la ENCIET con el cuestionario de la ENEMDU y el marco de 2022, mientras la ENEMDU sigue con el marco de 2010. Con las mismas preguntas y el mismo período, los dos diseños dieron niveles distintos de empleo, pobreza y desigualdad. El INEC advirtió que no se podían comparar directamente las cifras de ambos diseños [@inec2026necesidad].
-5. **Febrero y marzo de 2026.** El Banco Mundial dice que el cambio es "no solo técnico sino también político-institucional" y pide al INEC un informe que justifique "la transición entre encuestas, o la modificación de la actual encuesta" [@bancomundial2026supervision]. Ese informe no se ha publicado.
+5. **Febrero y marzo de 2026.** El Banco Mundial dice que el cambio es "no solo un proceso técnico sino también político-institucional" y pide al INEC un informe que justifique "la transición entre encuestas, o la modificación de la actual encuesta" [@bancomundial2026supervision]. Ese informe no se ha publicado. El 3 de marzo, el propio INEC escribe que el marco de 2010 "ya no representa el contexto de la población actual" [@inec2026necesidad].
 6. **30 de marzo de 2026.** El INEC adjudica por USD 20.000 más impuestos a Hanwen Zhang el proceso EC-INEC-533831-CS-INDV, para reconstruir las series de la propia ENEMDU con el marco de 2022, de diciembre de 2014 a marzo de 2026 [@inec2026resolucion; @inec2026contrato]. Para entonces, el INEC había decidido migrar la ENEMDU al marco nuevo, y su informe de necesidad aclara que el primer contrato no estaba enfocado en esa reconstrucción [@inec2026necesidad].
 7. **20 de abril de 2026.** El INEC y Hanwen Zhang dan por terminado el segundo contrato por mutuo acuerdo. El acta dice que el INEC decidió retomar el diseño basado en el censo de 2010, por lo que ya no necesitaba reconstruir las series por el cambio de marco. No hubo entregables ni pagos [@inec2026actaterminacion].
 8. **22 de junio de 2026.** Sale el informe de mayo [@inec2026enemdu]. Desde entonces, nada.
