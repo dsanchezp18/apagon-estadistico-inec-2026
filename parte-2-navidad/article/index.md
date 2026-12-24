@@ -15,7 +15,7 @@ tags:
 description: El INEC volvió el 20 de diciembre con seis meses de cifras de empleo, un salto del empleo adecuado en noviembre que nadie explica y ninguna palabra sobre el atraso ni sobre el marco muestral que dejó a medio camino.
 draft: false
 thumbnail: images/thumbnail.png
-doc_id: QNT-BD32-D974-B666
+doc_id: QNT-33E8-9C69-0838
 edition: Julio-Diciembre 2026
 ---
 
@@ -33,7 +33,7 @@ Ayer, 20 de diciembre, las cifras llegaron de golpe. Pero es la misma encuesta d
 
 Cuando se habla de empleo, casi todos miramos primero el desempleo. En noviembre bajó a 2,8 %, frente a 3,3 % un año antes, pero esa caída no es estadísticamente significativa. Y en Ecuador el desempleo dice poco, algo que [se ha discutido mucho](https://www.cordes.org/images/publicaciones/otras/Trampa.pdf): sin un seguro de desempleo amplio, la gente acepta el trabajo que haya, y los golpes se ven en el subempleo y la informalidad, no en el desempleo.
 
-Por eso conviene mirar el empleo adecuado: quienes ganan al menos el salario básico con jornada completa. De junio a octubre de 2026, la tasa se movió dentro de lo de siempre, entre 33,8 % y 36,8 %. Y entonces, curiosamente, en noviembre, el mes de las elecciones, saltó a 41,3 %: 6,1 puntos porcentuales más que en octubre. Según nuestra verificación, es un salto estadísticamente significativo: no se explica por la variación aleatoria de la muestra.[^2] Pero su tamaño depende de cuánto pesen unos pocos hogares, como explico más abajo.
+Por eso conviene mirar el empleo adecuado: quienes ganan al menos el salario básico y trabajan 40 horas o más a la semana, o menos sin querer trabajar más. De junio a octubre de 2026, la tasa se movió dentro de lo de siempre, entre 33,8 % y 36,8 %. Y entonces, curiosamente, en noviembre, el mes de las elecciones, saltó a 41,3 %: 6,1 puntos porcentuales más que en octubre. Según nuestra verificación, es un salto estadísticamente significativo: no se explica por la variación aleatoria de la muestra.[^2] Pero su tamaño depende de cuánto pesen unos pocos hogares, como explico más abajo.
 
 El gráfico 1 pone cada año desde 2021 en el mismo calendario, y muestra que un salto así **nunca había pasado**. Ningún mes desde 2021 había superado el 38,6 %, y en los años anteriores noviembre se movió, como mucho, dos puntos frente a octubre. ¿Qué pasó entonces?
 
@@ -58,9 +58,9 @@ Para entender lo que pasó, hay que mirar cómo se calcula la tasa. Divide a las
 
 La PEA más pequeña pesa poco. De los 6,1 puntos que subió la tasa frente a octubre, 5,5 vienen de 487.000 personas más con empleo adecuado en un solo mes, y apenas 0,6 de una PEA con 127.000 personas menos. Frente a noviembre de 2025 el reparto es parecido: 3,9 de los 5,0 puntos vienen de 351.000 personas más con empleo adecuado, y 1,0 de una PEA con 220.000 personas menos y una población inactiva con 404.000 más.
 
-¿De dónde salió casi medio millón de empleos adecuados en un mes, entonces? No de gente que antes no trabajaba: entre octubre y noviembre, el total de personas con trabajo bajó en unas 100.000. Según la encuesta, fueron personas que ya trabajaban y que en noviembre declararon ganar más y trabajar más horas. Es decir, no aparecieron empleos nuevos: cambió la categoría de empleo en la que la encuesta ubica a quienes ya trabajaban.
+¿Qué pasó con el resto del empleo, entonces? Entre octubre y noviembre, el total de personas con trabajo bajó en unas 100.000, pese al aumento de 487.000 en el empleo adecuado.[^cambios-netos]
 
-La ENEMDU reparte a cada persona con trabajo en cajones. Tiene empleo adecuado quien gana al menos el salario básico y trabaja 40 horas o más a la semana. A quien le falta una de esas dos cosas y quiere trabajar más, la encuesta lo cuenta en el subempleo; a quien le falta pero no busca más, en “otro empleo no pleno”. En noviembre, el cajón del empleo adecuado ganó 487.000 personas, y los otros dos perdieron 618.000. Para cambiar de cajón hay que ganar más, trabajar más horas, o las dos cosas. En noviembre pasaron las dos a la vez. La parte de las personas con trabajo que trabajó 40 horas o más subió de 57,6 % a 60,9 %, y el ingreso también subió, como muestra el gráfico 2.
+La ENEMDU reparte a cada persona con trabajo en cajones. Tiene empleo adecuado quien gana al menos el salario básico y trabaja 40 horas o más a la semana, o menos sin querer trabajar más. A quien le falta una de esas dos cosas y quiere trabajar más, la encuesta lo cuenta en el subempleo; a quien le falta pero no busca más, en “otro empleo no pleno”. En noviembre, el cajón del empleo adecuado ganó 487.000 personas, y los otros dos perdieron 618.000. En noviembre, la proporción de ocupados que trabajó 40 horas o más subió de 57,6 % a 60,9 %. También aumentó el número de ocupados con ingresos de al menos el salario básico, como muestra el gráfico 2.
 
 *Gráfico 2: Ocupados por tramo de ingreso laboral mensual, nacional, noviembre de 2025, octubre de 2026 y noviembre de 2026 (miles de personas)*
 
@@ -68,7 +68,7 @@ La ENEMDU reparte a cada persona con trabajo en cajones. Tiene empleo adecuado q
 
 *Fuente: INEC, ENEMDU, microdatos de noviembre de 2025 y de octubre y noviembre de 2026. Cálculos propios con el diseño muestral de la encuesta. Nota: ingreso laboral mensual en dólares corrientes. Solo ocupados con ingreso reportado; los trabajadores no remunerados no reportan ingreso. Los tramos usan el salario básico de 2026, 482 dólares, en los tres meses.*
 
-Entre octubre y noviembre de 2026, los ocupados que ganan menos que el salario básico de 482 dólares bajaron en 660.000, y los que ganan 482 dólares o más subieron en 482.000. Según los microdatos del INEC, medio millón de personas habría cruzado la línea del salario básico en cuatro semanas. Y casi todas habrían quedado apenas por encima de la línea: el tramo de 482 a 599 dólares ganó 292.000 ocupados, seis de cada diez del aumento. La caída, en cambio, no se concentró justo debajo del salario básico: el tramo de 400 a 481 dólares perdió 173.000, pero los de 200 a 399 y de menos de 200 perdieron 250.000 y 236.000.
+Entre octubre y noviembre de 2026, los ocupados que ganan menos que el salario básico de 482 dólares bajaron en 660.000, y los que ganan 482 dólares o más subieron en 482.000. El tramo de 482 a 599 dólares concentró 292.000 ocupados más, seis de cada diez del aumento neto. La caída, en cambio, no se concentró justo debajo del salario básico: el tramo de 400 a 481 dólares perdió 173.000, pero los de 200 a 399 y de menos de 200 perdieron 250.000 y 236.000.
 
 ¿En dónde aparecen? Los jornaleros y peones (asalariados que se contratan por día, por semana o por obra, sobre todo en el campo y la construcción) con empleo adecuado pasaron de 126.000 a 289.000: más del doble en un mes. En construcción hay 125.000 personas más con empleo adecuado, aunque el total de ocupados en esa rama bajó en 105.000. En alojamiento y comidas hay 114.000 más. Y en el sector público el empleo adecuado bajó: todo el aumento está en el sector privado.
 
@@ -222,9 +222,13 @@ Un regalo sin tarjeta siempre se abre con dudas. Para la próxima Navidad, le pe
 - Sánchez Pazmiño, D. (2026). [Apagón estadístico: ¿qué está pasando en el INEC en 2026?](https://elquantificador.org/post/economia/2026-10-09-apagon-estadistico-inec/) El Quantificador.
 - Vistazo (2025, 15 de diciembre). [Salario básico se fija en USD 482 para el 2026](https://www.vistazo.com/amp/actualidad/nacional/2025-12-15-salario-basico-usd-482-2026-ecuador-incremento-dolares-IC10565269).
 
+*Corrección (23 de diciembre de 2026): se ajustó la descripción de los cambios mensuales de empleo e ingresos para distinguir los cambios netos de las trayectorias individuales. Las cifras y los cálculos no cambiaron.*
+
 [^1]: Para quienes no están al día: ghostear (del inglés ghost, fantasma) es cortar la comunicación con alguien de un día para otro, sin avisar ni dar explicaciones. Dejar en visto es leer un mensaje y no responderlo; en WhatsApp se nota porque aparecen los dos vistos azules.
 
 [^2]: La ENEMDU entrevista a una muestra de hogares, no a todo el país, así que cada tasa mensual trae un margen de error. Un cambio es estadísticamente significativo cuando es demasiado grande para explicarse solo por qué hogares le tocaron a la encuesta ese mes. Para verificarlo usamos la prueba del propio INEC, de su documento de pruebas de significancia (2021): se divide la diferencia entre los dos meses para su error estándar y el resultado se compara con 1,96, el umbral del 95 % de confianza. El salto de octubre a noviembre es de 6,1 puntos con un error de 2,6, lo que da 2,4, por encima del umbral. Que los intervalos de confianza de octubre y de noviembre se crucen un poco no cambia la conclusión: el mismo documento advierte que mirar si los intervalos se cruzan no basta. El INEC no publicó esta prueba, porque su boletín solo prueba los cambios del desempleo. El cálculo está en el código de este artículo.
+
+[^cambios-netos]: Notemos, por supuesto, que los microdatos públicos de la ENEMDU son anónimos y no incluyen números de cédula. La encuesta rota las viviendas de la muestra y esta comparación no sigue a las mismas personas de octubre a noviembre. Lo que observamos son cambios netos entre dos meses, no trayectorias individuales.
 
 [^3]: El salto tampoco viene de qué provincias le tocaron a la encuesta ese mes. Si a cada provincia le doy el mismo peso todos los meses (su promedio de junio a noviembre de 2025 y 2026), la tasa igual sube de 36,6 % en octubre a 42,4 % en noviembre. Lo que sí cambió es en qué hogares cayeron las respuestas. El INEC le da a cada encuestado un factor de expansión, que dice a cuántas personas representa. Sin esos factores, la tasa pasa de 42,0 % en octubre a 44,3 % en noviembre, 2,3 puntos más; con ellos, de 35,2 % a 41,3 %, 6,1 puntos más. En noviembre el empleo adecuado subió más entre los encuestados que representan a más personas: en el quinto de la muestra con los factores más altos, que representa a casi siete de cada diez personas de la PEA, pasó de 38,0 % a 42,0 %. La sección sobre el sector de Quevedo explica parte de esa diferencia.
 
