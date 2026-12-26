@@ -15,7 +15,7 @@ tags:
 - Gobierno
 - Datos públicos
 description: Desde junio, Ecuador no tiene cifras oficiales de empleo. Daniel Sánchez revisa la información pública del INEC y del Banco Mundial para entender por qué las cifras de empleo y pobreza no salen y qué falta saber antes de las elecciones seccionales del 29 de noviembre.
-doc_id: QNT-1610-3E82-59EA
+doc_id: QNT-28ED-C77C-673D
 edition: Julio-Diciembre 2026
 bibliography: references.bib
 csl: citation-es.csl
@@ -127,6 +127,8 @@ Creo que lo mínimo que el INEC le debe al país es una explicación. El institu
 > **Nota de corrección, 24 de noviembre de 2026.** Se retiró el Gráfico 2 porque no pudimos reproducir el recuento de puestos con las convocatorias recuperadas. Se enlazaron dos convocatorias verificables y se aclaró que no prueban el trabajo de campo ni la existencia de datos. El Gráfico 4 ahora muestra la terminación por mutuo acuerdo del segundo contrato el 20 de abril de 2026, en lugar del cronograma de una consultoría que no se ejecutó.
 >
 > **Actualización, 27 de noviembre de 2026.** Esta actualización incorpora la decisión del INEC de retomar el diseño basado en el censo de 2010, consignada en el acta de abril, y la actualización parcial de viviendas descrita en la metodología de mayo. Se ajustó el texto para distinguir el cambio de marco que el INEC probó del diseño que documentó para mayo. Sigue sin establecerse la causa del atraso. [Acta de abril, sección 8](https://www.ecuadorencifras.gob.ec/documentos/web-inec/Adquisiciones/Procesos_adquisiciones_Banco_Mundial/2026/enemdu-enciet-533831/2.1_acta_de_terminacion_de_contrato.pdf#page=5) · [Metodología de mayo](https://www.ecuadorencifras.gob.ec/documentos/web-inec/EMPLEO/2026/Mayo_2026/202605_Disenio_Muestral_ENEMDU.pdf#page=8).
+>
+> **Actualización, 25 de diciembre de 2026.** El INEC publicó el 20 de diciembre los resultados de junio a noviembre, sin explicar el atraso. La encuesta sí se levantó, y con el marco de 2010. Los archivos que publicó el instituto muestran, además, que parte de las cifras existía desde antes: [los tabulados de junio](https://www.ecuadorencifras.gob.ec/enemdu-2026/) se guardaron el 22 de julio, el día en que debían salir, y [el boletín del tercer trimestre](https://www.ecuadorencifras.gob.ec/enemdu-trimestral/) se creó el 9 de noviembre, veinte días antes de las elecciones, con las mismas cifras que se difundieron en diciembre. Esas fechas salen de los propios archivos y no dicen quién decidió esperar ni por qué. El análisis de los resultados está en [El INEC nos dejó en visto seis meses y volvió para Navidad: ¿regalo o carbón?](https://elquantificador.org/post/economia/2026-12-21-inec-regalo-o-carbon/).
 
 # Referencias
 
