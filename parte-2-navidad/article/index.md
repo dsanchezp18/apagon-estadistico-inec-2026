@@ -8,6 +8,7 @@ authors:
 - Daniel Sánchez Pazmiño
 categories:
 - Economía
+- Política
 tags:
 - INEC
 - Mercado laboral
@@ -15,7 +16,7 @@ tags:
 description: El INEC volvió el 20 de diciembre con seis meses de cifras de empleo, un salto del empleo adecuado en noviembre que nadie explica y ninguna palabra sobre el atraso ni sobre el marco muestral que dejó a medio camino.
 draft: false
 thumbnail: images/thumbnail.png
-doc_id: QNT-33E8-9C69-0838
+doc_id: QNT-D900-488E-FA4D
 edition: Julio-Diciembre 2026
 ---
 
@@ -223,6 +224,8 @@ Un regalo sin tarjeta siempre se abre con dudas. Para la próxima Navidad, le pe
 - Vistazo (2025, 15 de diciembre). [Salario básico se fija en USD 482 para el 2026](https://www.vistazo.com/amp/actualidad/nacional/2025-12-15-salario-basico-usd-482-2026-ecuador-incremento-dolares-IC10565269).
 
 *Corrección (23 de diciembre de 2026): se ajustó la descripción de los cambios mensuales de empleo e ingresos para distinguir los cambios netos de las trayectorias individuales. Las cifras y los cálculos no cambiaron.*
+
+*Actualización, 25 de diciembre de 2026: revisamos las fechas internas de los archivos del INEC y dos de las preguntas del cierre ya tienen parte de la respuesta. Los [tabulados de empleo de junio](https://www.ecuadorencifras.gob.ec/enemdu-2026/) se guardaron el 22 de julio, el día en que debían publicarse, y el [boletín del tercer trimestre](https://www.ecuadorencifras.gob.ec/enemdu-trimestral/) se creó el 9 de noviembre, veinte días antes de las elecciones, con las mismas cifras que salieron en diciembre. Esas fechas no dicen quién decidió esperar ni por qué. Sobre la población, la ENEMDU de noviembre de 2026 asigna a los menores de 15 años el 28,9 % del total, igual que en 2021, mientras que la [proyección del INEC basada en el censo de 2022](https://www.ecuadorencifras.gob.ec/proyecciones-poblacionales/) les asigna el 24,0 %.*
 
 [^1]: Para quienes no están al día: ghostear (del inglés ghost, fantasma) es cortar la comunicación con alguien de un día para otro, sin avisar ni dar explicaciones. Dejar en visto es leer un mensaje y no responderlo; en WhatsApp se nota porque aparecen los dos vistos azules.
 
